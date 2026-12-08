@@ -40,6 +40,7 @@
 .compare-label.before{left:8px}
 .compare-label.after{right:8px}
 .preview-note{font-size:.9rem;color:var(--muted)}
+#selected-preview:not([hidden]){display:block;max-width:100%;max-height:280px;width:auto;height:auto;margin:10px auto 0;border:1px solid var(--border,#d5dbe7);border-radius:10px}
 input[type="range"].blur-range{width:100%}
 </style>
 <script type="application/ld+json">
@@ -73,6 +74,7 @@ input[type="range"].blur-range{width:100%}
 <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
 </div>
 <p id="file-info" class="preview-note" hidden></p>
+<img id="selected-preview" alt="Selected photo preview" hidden>
 <div class="row" style="margin-top:12px">
 <button class="btn btn-primary" id="remove-btn" type="button" disabled>Blur Background</button>
 <button class="btn btn-secondary" id="reset-btn" type="button">Reset</button>
@@ -179,6 +181,7 @@ import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBl
   var $ = function (id) { return document.getElementById(id); };
   var dropZone = $("drop-zone"), fileInput = $("file-input"), browseBtn = $("browse-btn"),
     removeBtn = $("remove-btn"), resetBtn = $("reset-btn"), fileInfo = $("file-info"),
+    selectedPreview = $("selected-preview"),
     progressWrap = $("progress-wrap"), progressFill = $("progress-fill"), progressLabel = $("progress-label"),
     alertBox = $("alert"), resultBox = $("result"),
     beforeCanvas = $("before-canvas"), afterCanvas = $("after-canvas"),
@@ -212,6 +215,10 @@ import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBl
     resultBox.hidden = true;
     fileInfo.hidden = false;
     fileInfo.textContent = "Selected: " + file.name + " (" + formatBytes(file.size) + ", " + file.type + ")";
+    if (selectedPreview._objUrl) { URL.revokeObjectURL(selectedPreview._objUrl); }
+    selectedPreview._objUrl = URL.createObjectURL(file);
+    selectedPreview.src = selectedPreview._objUrl;
+    selectedPreview.hidden = false;
     removeBtn.disabled = false;
   }
 
@@ -378,6 +385,8 @@ import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBl
     blurredCache = { px: -1, canvas: null };
     fileInput.value = "";
     fileInfo.hidden = true; resultBox.hidden = true; progressWrap.hidden = true;
+    if (selectedPreview._objUrl) { URL.revokeObjectURL(selectedPreview._objUrl); selectedPreview._objUrl = null; }
+    selectedPreview.hidden = true; selectedPreview.removeAttribute("src");
     hideAlert();
     removeBtn.disabled = true;
     blurRange.value = "14"; blurValue.textContent = "14";

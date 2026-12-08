@@ -40,6 +40,7 @@
 .grad-swatch{width:64px;height:40px;border-radius:8px;border:2px solid var(--border);cursor:pointer;padding:0}
 .grad-swatch.active{border-color:var(--primary);outline:2px solid var(--primary)}
 .preview-note{font-size:.9rem;color:var(--muted)}
+#selected-preview:not([hidden]){display:block;max-width:100%;max-height:280px;width:auto;height:auto;margin:10px auto 0;border:1px solid var(--border,#d5dbe7);border-radius:10px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Add Background","url":"https://huain12.github.io/pixel-tools/tools/add-background.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any","description":"Add a new background to your photo for free. Upload a cutout, pick an image or colour background, and download the result in seconds.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
@@ -72,6 +73,7 @@
 <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
 </div>
 <p id="file-info" class="preview-note" hidden></p>
+<img id="selected-preview" alt="Selected photo preview" hidden>
 <div class="row" style="margin-top:12px">
 <button class="btn btn-primary" id="remove-btn" type="button" disabled>Cut Out Subject</button>
 <button class="btn btn-secondary" id="reset-btn" type="button">Reset</button>
@@ -195,6 +197,7 @@ import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBl
   var $ = function (id) { return document.getElementById(id); };
   var dropZone = $("drop-zone"), fileInput = $("file-input"), browseBtn = $("browse-btn"),
     removeBtn = $("remove-btn"), resetBtn = $("reset-btn"), fileInfo = $("file-info"),
+    selectedPreview = $("selected-preview"),
     progressWrap = $("progress-wrap"), progressFill = $("progress-fill"), progressLabel = $("progress-label"),
     alertBox = $("alert"), resultBox = $("result"), previewCanvas = $("preview-canvas"),
     downloadBtn = $("download-btn"), anotherBtn = $("another-btn"), statsBox = $("stats"),
@@ -234,6 +237,10 @@ import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBl
     resultBox.hidden = true;
     fileInfo.hidden = false;
     fileInfo.textContent = "Selected: " + file.name + " (" + formatBytes(file.size) + ", " + file.type + ")";
+    if (selectedPreview._objUrl) { URL.revokeObjectURL(selectedPreview._objUrl); }
+    selectedPreview._objUrl = URL.createObjectURL(file);
+    selectedPreview.src = selectedPreview._objUrl;
+    selectedPreview.hidden = false;
     removeBtn.disabled = false;
   }
 
@@ -371,6 +378,8 @@ import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBl
     state.file = null; state.seg = null; state.bgMode = "image"; state.bgImg = null;
     fileInput.value = ""; bgImageInput.value = "";
     fileInfo.hidden = true; resultBox.hidden = true; progressWrap.hidden = true;
+    if (selectedPreview._objUrl) { URL.revokeObjectURL(selectedPreview._objUrl); selectedPreview._objUrl = null; }
+    selectedPreview.hidden = true; selectedPreview.removeAttribute("src");
     hideAlert();
     removeBtn.disabled = true;
     document.querySelectorAll("#bg-options .bg-option").forEach(function (b) {
