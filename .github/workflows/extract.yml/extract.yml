@@ -1,0 +1,23 @@
+name: Extract preview fix
+
+on:
+  workflow_dispatch:
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract fix and clean up
+        run: |
+          unzip -o pixel-tools-preview-fix.zip
+          ls -l tools/background-remover.html tools/add-background.html tools/background-blur.html tools/background-color-changer.html
+          rm -f pixel-tools-preview-fix.zip .github/workflows/extract.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Extract Preview fix" || echo "Nothing to commit"
+          git push
