@@ -1,0 +1,28 @@
+name: Extract ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Extract ZIP and clean up
+        run: |
+          unzip -o pixel-tools.zip
+          rm pixel-tools.zip
+          rm .github/workflows/extract.yml
+
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract pixel-tools.zip" || echo "Nothing to commit"
+          git push
