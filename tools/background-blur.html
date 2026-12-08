@@ -111,7 +111,7 @@ input[type="range"].blur-range{width:100%}
 <strong>🔒 Private by design:</strong> your photo is processed entirely in this browser — the AI that finds your subject runs on your own device, and the blur is applied locally too. Your image is never uploaded to any server.
 </div>
 <div class="alert alert-warn">
-<strong>Please note — limitations:</strong> the first run downloads the AI model (about 42&nbsp;MB) and the WebAssembly runtime, so it takes longer and needs internet; later runs reuse the cached model. Photos are downscaled to a maximum of 2000&nbsp;px on the longest side before detection. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). Very strong blur can expose a faint halo where the subject meets the background, especially on fine hair.
+<strong>Please note — limitations:</strong> the first run downloads the AI model and the WebAssembly runtime (about 57&nbsp;MB in total), so it takes longer and needs internet — on a slow connection this can take a few minutes, so please keep this tab open; later runs reuse the cached model and take seconds. Photos are downscaled to a maximum of 2000&nbsp;px on the longest side before detection. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). Very strong blur can expose a faint halo where the subject meets the background, especially on fine hair.
 </div>
 </div>
 <h2>How it works</h2>
@@ -125,7 +125,7 @@ input[type="range"].blur-range{width:100%}
 <div class="faq-item"><h3>Will the blur touch my subject too?</h3><p>No. The AI cutout is used as a mask: the blur is applied to a copy of the background only, and your sharp subject is painted back on top of it untouched. If you can see softness on the subject itself, it was already soft in the original photo.</p></div>
 <div class="faq-item"><h3>What blur strength looks most natural?</h3><p>For a phone-portrait look, 10–18 px on a typical photo works well — enough to hide clutter while keeping the scene recognisable. Go above 22 px when you want the background to disappear into pure colour, for example behind a profile picture or a product shot.</p></div>
 <div class="faq-item"><h3>Can I blur the background of a group photo?</h3><p>Yes. The AI detects all the people (or objects) in the foreground, so a group stays sharp while everything behind the group blurs. It works best when the group is clearly separated from the background and nobody is half-hidden behind someone else.</p></div>
-<div class="faq-item"><h3>Is my photo uploaded anywhere?</h3><p>No. Subject detection runs locally in your browser using WebAssembly, and the blur is drawn on a canvas on your device. Only the AI model files (about 42 MB) are downloaded once, from the library provider's CDN, and then cached.</p></div>
+<div class="faq-item"><h3>Is my photo uploaded anywhere?</h3><p>No. Subject detection runs locally in your browser using WebAssembly, and the blur is drawn on a canvas on your device. Only the AI model files (about 57 MB in total) are downloaded once, from the library provider's CDN, and then cached.</p></div>
 <h2>Related tools</h2>
 <div class="related">
 <a href="background-remover.html">🖼️ Free AI Background Remover</a>
@@ -166,7 +166,7 @@ input[type="range"].blur-range{width:100%}
 <div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
 <script src="../js/main.js"></script>
 <script type="module">
-import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlob, MAX_SIDE } from "../js/bg-removal.js";
+import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBlob, downloadBlob, MAX_SIDE } from "../js/bg-removal.js";
 
 (function () {
   "use strict";
@@ -201,6 +201,7 @@ import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlo
     var err = validateImageFile(file);
     if (err) { showAlert(err, "alert-warn"); return; }
     state.file = file;
+    warmUpLibrary(); // start loading the AI library now, so tapping Remove is faster
     state.seg = null;
     resultBox.hidden = true;
     fileInfo.hidden = false;
@@ -325,7 +326,7 @@ import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlo
     hideAlert();
     resultBox.hidden = true;
     blurredCache = { px: -1, canvas: null };
-    setProgress(2, "Starting — loading the AI model (first run downloads about 42 MB)…");
+    setProgress(2, "Starting — loading the AI model (first run downloads about 57 MB)…");
     try {
       var seg = await segmentImage(state.file, function (label, pct) { setProgress(pct, label); });
       state.seg = seg;

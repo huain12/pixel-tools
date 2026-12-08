@@ -134,7 +134,7 @@
 <strong>🔒 Private by design:</strong> your image is processed entirely in this browser by an AI model running on your own device. It is never uploaded to any server — not ours, not anyone's. You can even disconnect from the internet after the model has loaded once and keep removing backgrounds.
 </div>
 <div class="alert alert-warn">
-<strong>Please note — limitations:</strong> the first run downloads the AI model (about 42&nbsp;MB) and the WebAssembly runtime, so it takes longer and needs internet; later runs reuse the cached model. Images are downscaled to a maximum of 2000&nbsp;px on the longest side before processing. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). Very fine hair, fur, glass and semi-transparent objects may not cut out perfectly.
+<strong>Please note — limitations:</strong> the first run downloads the AI model and the WebAssembly runtime (about 57&nbsp;MB in total), so it takes longer and needs internet — on a slow connection this can take a few minutes, so please keep this tab open; later runs reuse the cached model and take seconds. Images are downscaled to a maximum of 2000&nbsp;px on the longest side before processing. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). Very fine hair, fur, glass and semi-transparent objects may not cut out perfectly.
 </div>
 </div>
 <h2>How it works</h2>
@@ -146,8 +146,8 @@
 </ol>
 <h2>Frequently asked questions</h2>
 <div class="faq-item"><h3>Is this background remover really free?</h3><p>Yes — completely free, with no sign-up, no watermark and no limit on how many images you process. The AI runs on your device, so there is no server cost to pass on to you.</p></div>
-<div class="faq-item"><h3>Are my photos uploaded anywhere?</h3><p>No. The AI model runs locally in your browser using WebAssembly. Your photos never leave your device. Only the model files themselves (about 42 MB) are downloaded once, from the library provider's CDN.</p></div>
-<div class="faq-item"><h3>Why does the first image take longer?</h3><p>The first run downloads the AI model and the WebAssembly runtime (about 42 MB plus ~11 MB of runtime files). After that they are cached by your browser, so later images process in seconds.</p></div>
+<div class="faq-item"><h3>Are my photos uploaded anywhere?</h3><p>No. The AI model runs locally in your browser using WebAssembly. Your photos never leave your device. Only the model files themselves (about 57 MB in total) are downloaded once, from the library provider's CDN.</p></div>
+<div class="faq-item"><h3>Why does the first image take longer?</h3><p>The first run downloads the AI model and the WebAssembly runtime (about 57 MB in total). After that they are cached by your browser, so later images only need the AI itself — about 15 seconds per photo.</p></div>
 <div class="faq-item"><h3>What image sizes work best?</h3><p>Photos up to 2000 px on the longest side work best. Larger images are automatically downscaled to 2000 px before processing. Clear subjects with good contrast against the background give the cleanest cutouts.</p></div>
 <h2>Related tools</h2>
 <div class="related">
@@ -189,7 +189,7 @@
 <div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
 <script src="../js/main.js"></script>
 <script type="module">
-import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlob, drawCover, loadImageFromBlob, transparentPercent, cornerAlphas, MAX_SIDE } from "../js/bg-removal.js";
+import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBlob, downloadBlob, drawCover, loadImageFromBlob, transparentPercent, cornerAlphas, MAX_SIDE } from "../js/bg-removal.js";
 
 (function () {
   "use strict";
@@ -224,6 +224,7 @@ import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlo
     var err = validateImageFile(file);
     if (err) { showAlert(err, "alert-warn"); return; }
     state.file = file;
+    warmUpLibrary(); // start loading the AI library now, so tapping Remove is faster
     state.seg = null;
     resultBox.hidden = true;
     fileInfo.hidden = false;
@@ -327,7 +328,7 @@ import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlo
     removeBtn.disabled = true;
     hideAlert();
     resultBox.hidden = true;
-    setProgress(2, "Starting — loading the AI model (first run downloads about 42 MB)…");
+    setProgress(2, "Starting — loading the AI model (first run downloads about 57 MB)…");
     try {
       var seg = await segmentImage(state.file, function (label, pct) { setProgress(pct, label); });
       state.seg = seg;

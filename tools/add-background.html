@@ -127,7 +127,7 @@
 <strong>🔒 Private by design:</strong> both photos are processed entirely in this browser — the AI cutout runs on your own device and neither image is ever uploaded to a server. You can disconnect from the internet after the model has loaded once and keep working.
 </div>
 <div class="alert alert-warn">
-<strong>Please note — limitations:</strong> the first run downloads the AI model (about 42&nbsp;MB) and the WebAssembly runtime, so it takes longer and needs internet; later runs reuse the cached model. Photos are downscaled to a maximum of 2000&nbsp;px on the longest side before the cutout. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). A background photo much smaller than your subject photo will look soft once it is stretched to fill the frame.
+<strong>Please note — limitations:</strong> the first run downloads the AI model and the WebAssembly runtime (about 57&nbsp;MB in total), so it takes longer and needs internet — on a slow connection this can take a few minutes, so please keep this tab open; later runs reuse the cached model and take seconds. Photos are downscaled to a maximum of 2000&nbsp;px on the longest side before the cutout. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). A background photo much smaller than your subject photo will look soft once it is stretched to fill the frame.
 </div>
 </div>
 <h2>How it works</h2>
@@ -141,7 +141,7 @@
 <div class="faq-item"><h3>Can I use any photo as the new background?</h3><p>Yes — any JPG, PNG or WebP photo up to 20 MB. It is fitted to cover the whole frame, so landscape photos work best for landscape subjects and portrait photos for portrait subjects. If the background photo is much smaller than your subject photo it will look soft when stretched.</p></div>
 <div class="faq-item"><h3>Does the new background change the size of my photo?</h3><p>No. The downloaded image keeps your original photo's size and shape (up to the 2000 px processing limit). The background is cropped to fit behind your subject, never the other way round.</p></div>
 <div class="faq-item"><h3>Why does my subject have a faint edge from the old background?</h3><p>That is usually a halo from the original photo — bright or blurred pixels that sat right on the subject's outline. It shows up most on busy or low-contrast backgrounds. A photo with a clean, contrasting background behind the subject gives the tidiest edge.</p></div>
-<div class="faq-item"><h3>Are my photos uploaded anywhere?</h3><p>No. The AI cutout runs locally in your browser using WebAssembly, and your background photo never leaves your device either. Only the AI model files (about 42 MB) are downloaded once, from the library provider's CDN, and then cached.</p></div>
+<div class="faq-item"><h3>Are my photos uploaded anywhere?</h3><p>No. The AI cutout runs locally in your browser using WebAssembly, and your background photo never leaves your device either. Only the AI model files (about 57 MB in total) are downloaded once, from the library provider's CDN, and then cached.</p></div>
 <h2>Related tools</h2>
 <div class="related">
 <a href="background-remover.html">🖼️ Free AI Background Remover</a>
@@ -182,7 +182,7 @@
 <div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
 <script src="../js/main.js"></script>
 <script type="module">
-import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlob, drawCover, loadImageFromBlob, MAX_SIDE } from "../js/bg-removal.js";
+import { segmentImage, warmUpLibrary, validateImageFile, formatBytes, canvasToBlob, downloadBlob, drawCover, loadImageFromBlob, MAX_SIDE } from "../js/bg-removal.js";
 
 (function () {
   "use strict";
@@ -223,6 +223,7 @@ import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlo
     var err = validateImageFile(file);
     if (err) { showAlert(err, "alert-warn"); return; }
     state.file = file;
+    warmUpLibrary(); // start loading the AI library now, so tapping Remove is faster
     state.seg = null;
     resultBox.hidden = true;
     fileInfo.hidden = false;
@@ -320,7 +321,7 @@ import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlo
     removeBtn.disabled = true;
     hideAlert();
     resultBox.hidden = true;
-    setProgress(2, "Starting — loading the AI model (first run downloads about 42 MB)…");
+    setProgress(2, "Starting — loading the AI model (first run downloads about 57 MB)…");
     try {
       var seg = await segmentImage(state.file, function (label, pct) { setProgress(pct, label); });
       state.seg = seg;
