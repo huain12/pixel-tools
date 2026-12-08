@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Filters Online – Instagram Style Filters Free</title>
+<meta name="description" content="Apply beautiful photo filters for free. Vintage, noir, warm, cool and more — preview live and download your filtered photo.">
+<meta name="keywords" content="photo filters online, instagram filters, image filter effects">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-filters.html">
+<meta property="og:title" content="Photo Filters Online – Instagram Style Filters Free">
+<meta property="og:description" content="Apply beautiful photo filters for free. Vintage, noir, warm, cool and more — preview live and download your filtered photo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-filters.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Photo Filters Online – Instagram Style Filters Free">
+<meta name="twitter:description" content="Apply beautiful photo filters for free. Vintage, noir, warm, cool and more — preview live and download your filtered photo.">
+<meta name="pth-tool" content="Image Filters" data-href="/pixel-tools/tools/image-filters.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Filters","url":"https://huain12.github.io/pixel-tools/tools/image-filters.html","applicationCategory":"Photo Effects","operatingSystem":"Any","description":"Apply beautiful photo filters for free. Vintage, noir, warm, cool and more — preview live and download your filtered photo.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Photo Effects","item":"https://huain12.github.io/pixel-tools/categories/photo-effects.html"},{"@type":"ListItem","position":3,"name":"Image Filters","item":"https://huain12.github.io/pixel-tools/tools/image-filters.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/photo-effects.html">Photo Effects</a> &raquo; Image Filters</nav>
+<h1>Image Filters</h1>
+<p class="page-intro">Apply Instagram-style filters to your photos. Pick a look, adjust the intensity, preview it live, and download the result.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="slider-row"><label for="intensity">Intensity</label>
+<input type="range" id="intensity" min="0" max="100" value="100"><output id="intensity-out">100%</output></div>
+<div class="preset-grid" id="presets"></div>
+<div class="row"><button class="btn" id="reset-btn" type="button" disabled>Original</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download filtered image</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Upload a photo, then pick a filter. Click a thumbnail to apply it.</p>
+<div class="canvas-wrap"><canvas id="cv"></canvas></div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload a photo that needs a new mood — a holiday snap, a portrait, a flat-lay.</li><li>Pick a filter from the live thumbnails — Vintage, Noir, Warm, Cool and more.</li><li>Move the intensity slider to soften or strengthen the effect.</li><li>Download your filtered photo as a PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How do the filters work?</h3><p>Each filter is a real set of colour adjustments — sepia, saturation, contrast, brightness and hue — applied to your pixels in the browser, exactly as shown in the preview.</p></div><div class="faq-item"><h3>What does the intensity slider do?</h3><p>It blends the filtered image with the original. At 50% you get half the effect; at 100% the full filter.</p></div><div class="faq-item"><h3>Are the thumbnails live previews?</h3><p>Yes — every thumbnail is rendered from your own photo with that filter applied, so what you see is what you get.</p></div><div class="faq-item"><h3>Will the download look like the preview?</h3><p>Yes. The download is rendered with the same filter and intensity, at full resolution.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="photo-enhancer.html"><span class="tool-icon">✨</span><span class="cat">Photo Effects</span><strong>Photo Enhancer</strong><span>Enhance and upscale your photos with one click.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="vignette-maker.html"><span class="tool-icon">🌑</span><span class="cat">Photo Effects</span><strong>Vignette Maker</strong><span>Add a soft vignette to focus attention on your subject.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-blur-tool.html"><span class="tool-icon">💧</span><span class="cat">Photo Effects</span><strong>Image Blur Tool</strong><span>Add professional blur and pixelate effects.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), cv = document.getElementById('cv'),
+    ctx = cv.getContext('2d'), alertEl = document.getElementById('alert'),
+    statusEl = document.getElementById('status'), presetsEl = document.getElementById('presets'),
+    intEl = document.getElementById('intensity'), intOut = document.getElementById('intensity-out'),
+    resetBtn = document.getElementById('reset-btn'), dlBtn = document.getElementById('dl-btn');
+  var PRESETS = [
+    ['Original', 'none'],
+    ['Vintage', 'sepia(0.6) contrast(0.9) brightness(1.05) saturate(0.8)'],
+    ['Noir', 'grayscale(1) contrast(1.35) brightness(1.05)'],
+    ['Warm', 'sepia(0.35) saturate(1.4) hue-rotate(-12deg) contrast(1.05)'],
+    ['Cool', 'saturate(1.2) hue-rotate(-18deg) brightness(1.06) contrast(1.05)'],
+    ['Sepia', 'sepia(1) contrast(1.05)'],
+    ['Fade', 'contrast(0.85) brightness(1.12) saturate(0.7)'],
+    ['Vivid', 'saturate(1.8) contrast(1.15)'],
+    ['Mono', 'grayscale(1)'],
+    ['Dramatic', 'contrast(1.45) saturate(1.25) brightness(0.95)'],
+    ['Golden', 'sepia(0.5) saturate(1.5) brightness(1.05)'],
+    ['Frost', 'saturate(0.6) brightness(1.15) contrast(0.95) hue-rotate(12deg)']
+  ];
+  var orig = null, fileName = 'image', current = 'none', currentName = 'Original';
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function buildPresets() {
+    PRESETS.forEach(function (p) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.dataset.filter = p[1]; b.dataset.name = p[0];
+      var c = document.createElement('canvas');
+      c.width = 90; c.height = 90;
+      b.appendChild(c);
+      var s = document.createElement('span'); s.textContent = p[0];
+      b.appendChild(s);
+      b.addEventListener('click', function () { applyFilter(p[1], p[0], b); });
+      presetsEl.appendChild(b);
+    });
+  }
+  buildPresets();
+  function thumbDraw() {
+    if (!orig) return;
+    var btns = presetsEl.querySelectorAll('button');
+    btns.forEach(function (b) {
+      var c = b.querySelector('canvas'), cx = c.getContext('2d');
+      var s = Math.max(cv.width / 90, cv.height / 90);
+      var sw = 90 * s, sh = 90 * s;
+      var sx = (cv.width - sw) / 2, sy = (cv.height - sh) / 2;
+      cx.filter = b.dataset.filter === 'none' ? 'none' : b.dataset.filter;
+      cx.drawImage(cv, sx, sy, sw, sh, 0, 0, 90, 90);
+      cx.filter = 'none';
+    });
+  }
+  function loadFile(f) {
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr(); fileName = f.name.replace(/\.[^.]+$/, '');
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      cv.width = img.width; cv.height = img.height;
+      ctx.drawImage(img, 0, 0);
+      orig = ctx.getImageData(0, 0, cv.width, cv.height);
+      current = 'none'; currentName = 'Original';
+      resetBtn.disabled = false; dlBtn.disabled = false;
+      thumbDraw();
+      statusEl.textContent = 'Image loaded (' + img.width + ' x ' + img.height + '). Pick a filter below.';
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    img.src = url;
+  }
+  fileEl.addEventListener('change', function () { loadFile(fileEl.files[0]); });
+  function applyFilter(filter, name, btn) {
+    if (!orig) { showErr('Upload an image first.'); return; }
+    current = filter; currentName = name;
+    presetsEl.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+    render();
+    statusEl.textContent = 'Filter applied: ' + name + ' at ' + intEl.value + '% intensity.';
+  }
+  function render() {
+    if (!orig) return;
+    ctx.putImageData(orig, 0, 0);
+    if (current !== 'none' && +intEl.value > 0) {
+      var tmp = document.createElement('canvas');
+      tmp.width = cv.width; tmp.height = cv.height;
+      var tx = tmp.getContext('2d');
+      tx.filter = current;
+      tx.drawImage(cv, 0, 0);
+      ctx.globalAlpha = +intEl.value / 100;
+      ctx.drawImage(tmp, 0, 0);
+      ctx.globalAlpha = 1;
+    }
+  }
+  intEl.addEventListener('input', function () { intOut.textContent = intEl.value + '%'; render(); });
+  resetBtn.addEventListener('click', function () {
+    current = 'none'; currentName = 'Original';
+    presetsEl.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+    render();
+    statusEl.textContent = 'Back to the original image.';
+  });
+  dlBtn.addEventListener('click', function () {
+    if (!orig) return;
+    cv.toBlob(function (b) {
+      if (!b) { showErr('Could not create the image file.'); return; }
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(b);
+      a.download = fileName + '-' + currentName.toLowerCase().replace(/\s+/g, '-') + '.png'; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    }, 'image/png');
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

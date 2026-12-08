@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Code Reader – Scan QR from Image Online</title>
+<meta name="description" content="Read QR codes from images for free. Upload a photo containing a QR code and see its text or link instantly.">
+<meta name="keywords" content="qr code reader, scan qr from image, decode qr code online">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/qr-code-reader.html">
+<meta property="og:title" content="QR Code Reader – Scan QR from Image Online">
+<meta property="og:description" content="Read QR codes from images for free. Upload a photo containing a QR code and see its text or link instantly.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/qr-code-reader.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="QR Code Reader – Scan QR from Image Online">
+<meta name="twitter:description" content="Read QR codes from images for free. Upload a photo containing a QR code and see its text or link instantly.">
+<meta name="pth-tool" content="QR Code Reader" data-href="/pixel-tools/tools/qr-code-reader.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/vendor/jsQR.min.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"QR Code Reader","url":"https://huain12.github.io/pixel-tools/tools/qr-code-reader.html","applicationCategory":"Advanced Image Utilities","operatingSystem":"Any","description":"Read QR codes from images for free. Upload a photo containing a QR code and see its text or link instantly.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Advanced Image Utilities","item":"https://huain12.github.io/pixel-tools/categories/advanced-image-utilities.html"},{"@type":"ListItem","position":3,"name":"QR Code Reader","item":"https://huain12.github.io/pixel-tools/tools/qr-code-reader.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a> &raquo; QR Code Reader</nav>
+<h1>QR Code Reader</h1>
+<p class="page-intro">Read QR codes from any image you upload.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="qr-file">Upload an image containing a QR code</label><input id="qr-file" type="file" accept="image/*"></div>
+<button class="btn btn-primary" id="qr-scan" type="button">Scan QR code</button>
+<p class="alert" id="qr-msg" hidden></p>
+<p class="note">Tips for a good scan: the QR code should fill a good part of the photo, be in focus, and not be cut off at the edges. The code is decoded in your browser with the jsQR library — nothing is uploaded.</p>
+</div>
+<div>
+<div class="output" id="qr-out" hidden>
+<div class="stat-grid">
+<div class="stat"><strong id="qr-type">–</strong><span>Content type</span></div>
+<div class="stat"><strong id="qr-len">–</strong><span>Characters</span></div>
+</div>
+<div class="field"><label for="qr-text">Decoded content</label><textarea id="qr-text" rows="5" readonly></textarea></div>
+<div class="row"><button class="btn btn-primary" id="qr-open" type="button" disabled>Open link</button>
+<button class="btn btn-secondary" id="qr-copy" type="button">Copy text</button></div>
+</div>
+<div class="canvas-wrap"><img id="qr-img" alt="Uploaded image preview" style="max-width:100%;display:none;"></div>
+</div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload a photo or screenshot that contains a QR code.</li><li>Click Scan QR code.</li><li>Read the decoded text — if it is a web link, you can open it or copy it.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How does the scan work?</h3><p>The image is read in your browser and the jsQR library decodes the QR pattern into text. Your photo is never uploaded to a server.</p></div><div class="faq-item"><h3>Why was no QR code found?</h3><p>The code may be too small, blurry, partly cut off, or too dark. Try a closer, sharper photo, or crop the image so the code fills most of the frame.</p></div><div class="faq-item"><h3>Is it safe to open a scanned link?</h3><p>A QR code can point anywhere, so check the address before you open it — this tool shows you the full link first so you can decide.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-base64-converter.html"><span class="tool-icon">🔢</span><strong>Image Base64 Converter</strong><span>Convert images to Base64 and back again.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-compare-tool.html"><span class="tool-icon">↔️</span><strong>Image Compare Tool</strong><span>Compare two images with a draggable slider.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-combiner.html"><span class="tool-icon">🧩</span><strong>Image Combiner</strong><span>Combine images side by side or stacked.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function tryDecode(img){
+  var maxDim=1600;
+  var s=Math.min(1,maxDim/img.naturalWidth,maxDim/img.naturalHeight);
+  var w=Math.max(1,Math.round(img.naturalWidth*s)),h=Math.max(1,Math.round(img.naturalHeight*s));
+  var c=document.createElement('canvas');c.width=w;c.height=h;
+  var cx=c.getContext('2d');cx.drawImage(img,0,0,w,h);
+  var data=cx.getImageData(0,0,w,h);
+  var opts={inversionAttempts:'attemptBoth'};
+  var code=jsQR(data.data,w,h,opts);
+  if(code)return code.data;
+  var inv=cx.getImageData(0,0,w,h);
+  for(var i=0;i<inv.data.length;i+=4){inv.data[i]=255-inv.data[i];inv.data[i+1]=255-inv.data[i+1];inv.data[i+2]=255-inv.data[i+2];}
+  code=jsQR(inv.data,w,h,opts);
+  return code?code.data:null;
+}
+$('qr-scan').addEventListener('click',function(){
+  var f=$('qr-file').files[0];
+  if(!f){showMsg($('qr-msg'),'Please upload an image first.',false);return;}
+  if(typeof jsQR==='undefined'){showMsg($('qr-msg'),'The QR decoding library could not be loaded. Please reload the page and try again.',false);return;}
+  loadImageFile(f).then(function(img){
+    var pv=$('qr-img');pv.src=img.src;pv.style.display='block';
+    var text=tryDecode(img);
+    if(!text){
+      $('qr-out').hidden=true;
+      showMsg($('qr-msg'),'No QR code found in this image. Try a closer, sharper photo where the code fills most of the frame.',false);
+      return;
+    }
+    $('qr-text').value=text;
+    $('qr-len').textContent=text.length;
+    var isUrl=/^https?:\/\//i.test(text.trim());
+    $('qr-type').textContent=isUrl?'Web link':(/^mailto:/i.test(text)?'Email address':(/^tel:/i.test(text)?'Phone number':(/^WIFI:/i.test(text)?'Wi-Fi details':'Plain text')));
+    $('qr-open').disabled=!isUrl;
+    $('qr-open').onclick=function(){window.open(text.trim(),'_blank','noopener');};
+    $('qr-out').hidden=false;
+    showMsg($('qr-msg'),'QR code decoded.',true);
+  }).catch(function(e){showMsg($('qr-msg'),e.message,false);});
+});
+$('qr-copy').addEventListener('click',function(){
+  var v=$('qr-text').value;
+  if(!v){showMsg($('qr-msg'),'Nothing to copy yet — scan a QR code first.',false);return;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(function(){showMsg($('qr-msg'),'Decoded text copied.',true);},function(){showMsg($('qr-msg'),'Copy did not work in this browser — select the text and copy it manually.',false);});}
+  else{$('qr-text').select();try{document.execCommand('copy');showMsg($('qr-msg'),'Decoded text copied.',true);}catch(e){showMsg($('qr-msg'),'Copy did not work in this browser — select the text and copy it manually.',false);}}
+});
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

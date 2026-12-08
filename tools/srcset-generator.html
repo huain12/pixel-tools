@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srcset Generator – Responsive Image Code Free</title>
+<meta name="description" content="Generate responsive srcset code for free. Upload an image and get ready HTML that serves the right size on every screen.">
+<meta name="keywords" content="srcset generator, responsive image code, image srcset maker">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/srcset-generator.html">
+<meta property="og:title" content="Srcset Generator – Responsive Image Code Free">
+<meta property="og:description" content="Generate responsive srcset code for free. Upload an image and get ready HTML that serves the right size on every screen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/srcset-generator.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Srcset Generator – Responsive Image Code Free">
+<meta name="twitter:description" content="Generate responsive srcset code for free. Upload an image and get ready HTML that serves the right size on every screen.">
+<meta name="pth-tool" content="Srcset Generator" data-href="/pixel-tools/tools/srcset-generator.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Srcset Generator","url":"https://huain12.github.io/pixel-tools/tools/srcset-generator.html","applicationCategory":"Image Optimization","operatingSystem":"Any","description":"Generate responsive srcset code for free. Upload an image and get ready HTML that serves the right size on every screen.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Optimization","item":"https://huain12.github.io/pixel-tools/categories/image-optimization.html"},{"@type":"ListItem","position":3,"name":"Srcset Generator","item":"https://huain12.github.io/pixel-tools/tools/srcset-generator.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-optimization.html">Image Optimization</a> &raquo; Srcset Generator</nav>
+<h1>Srcset Generator</h1>
+<p class="page-intro">Generate responsive image sizes and the ready-to-paste srcset HTML. Upload once, get every width you need, and copy the code straight into your site.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="field"><label>Widths to generate (px)</label>
+<div class="row" id="widths">
+<label><input type="checkbox" value="320"> 320</label>
+<label><input type="checkbox" value="480" checked> 480</label>
+<label><input type="checkbox" value="640"> 640</label>
+<label><input type="checkbox" value="800" checked> 800</label>
+<label><input type="checkbox" value="1024"> 1024</label>
+<label><input type="checkbox" value="1280" checked> 1280</label>
+<label><input type="checkbox" value="1600"> 1600</label>
+<label><input type="checkbox" value="1920"> 1920</label>
+</div></div>
+<div class="field"><label for="base">Base file name (used in the code)</label>
+<input type="text" id="base" value="image" style="width:220px"></div>
+<div class="row"><button class="btn btn-primary" id="gen-btn" type="button" disabled>Generate sizes</button>
+<button class="btn" id="copy-btn" type="button" disabled>Copy HTML</button>
+<button class="btn btn-primary" id="dlall-btn" type="button" disabled>Download all sizes</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Upload an image and pick the widths you need. Widths larger than the original are skipped — upscaling would only add blur.</p>
+<h3>Generated sizes</h3>
+<ul class="file-list" id="list"></ul>
+<h3>HTML code</h3>
+<pre class="codeblock" id="html-out">&lt;!-- Your srcset HTML will appear here. --&gt;</pre>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload the largest version of your website image — the one you want smaller screens to download less of.</li><li>Tick the widths you need for different screen sizes.</li><li>Click Generate sizes — each size is resized for real and listed with its file size.</li><li>Copy the srcset HTML into your page, and download the resized files to your site.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is srcset?</h3><p>An HTML attribute that lists the same image at several widths. The browser downloads only the size that fits the visitor's screen, so pages load faster on phones.</p></div><div class="faq-item"><h3>Why are some widths skipped?</h3><p>Widths larger than the original image are skipped on purpose — scaling up would only make the image blurry and the file bigger.</p></div><div class="faq-item"><h3>What is the sizes attribute for?</h3><p>It tells the browser how wide the image will display, so it can pick the right file from the srcset list before downloading.</p></div><div class="faq-item"><h3>PNG or JPEG output?</h3><p>PNG uploads stay PNG (to keep transparency); JPG and WebP uploads are resized as JPEG at quality 85 for the smallest files.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-sprite-generator.html"><span class="tool-icon">🧩</span><span class="cat">Image Optimization</span><strong>Image Sprite Generator</strong><span>Combine images into one sprite sheet with CSS code.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-format-recommender.html"><span class="tool-icon">💡</span><span class="cat">Image Optimization</span><strong>Image Format Recommender</strong><span>Find the best image format for your picture and use case.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="auto-trim-image.html"><span class="tool-icon">✂️</span><span class="cat">Image Optimization</span><strong>Auto Trim Image</strong><span>Automatically trim empty borders from your images.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), genBtn = document.getElementById('gen-btn'),
+    copyBtn = document.getElementById('copy-btn'), dlAllBtn = document.getElementById('dlall-btn'),
+    baseEl = document.getElementById('base'), listEl = document.getElementById('list'),
+    htmlOut = document.getElementById('html-out'), alertEl = document.getElementById('alert'),
+    statusEl = document.getElementById('status');
+  var img = null, fileName = 'image', mime = 'image/jpeg', ext = 'jpg', results = [];
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function fmtBytes(n) {
+    if (n < 1024) return n + ' B';
+    return (n / 1024).toFixed(1) + ' KB';
+  }
+  fileEl.addEventListener('change', function () {
+    var f = fileEl.files[0];
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr(); fileName = f.name.replace(/\.[^.]+$/, '');
+    baseEl.value = fileName;
+    mime = f.type === 'image/png' ? 'image/png' : 'image/jpeg';
+    ext = f.type === 'image/png' ? 'png' : 'jpg';
+    var url = URL.createObjectURL(f), im = new Image();
+    im.onload = function () {
+      img = im; genBtn.disabled = false;
+      statusEl.textContent = 'Image loaded: ' + im.width + ' x ' + im.height + '. Pick widths and click Generate sizes.';
+      URL.revokeObjectURL(url);
+    };
+    im.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    im.src = url;
+  });
+  function chosenWidths() {
+    var boxes = document.querySelectorAll('#widths input[type=checkbox]:checked');
+    return Array.prototype.map.call(boxes, function (b) { return parseInt(b.value, 10); })
+      .filter(function (w) { return w > 0; }).sort(function (a, b) { return a - b; });
+  }
+  genBtn.addEventListener('click', function () {
+    if (!img) return;
+    var widths = chosenWidths();
+    if (!widths.length) { showErr('Pick at least one width.'); return; }
+    hideErr();
+    var usable = widths.filter(function (w) { return w <= img.width; });
+    if (!usable.length) { showErr('All chosen widths are larger than the original (' + img.width + ' px wide). Pick a smaller width.'); return; }
+    if (usable.length < widths.length) statusEl.textContent = 'Skipped ' + (widths.length - usable.length) + ' width(s) larger than the original image.';
+    results = [];
+    listEl.innerHTML = '';
+    var base = (baseEl.value || 'image').replace(/[^\w\-]+/g, '-');
+    var done = 0;
+    usable.forEach(function (w) {
+      var h = Math.round(img.height * w / img.width);
+      var c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      c.getContext('2d').drawImage(img, 0, 0, w, h);
+      c.toBlob(function (b) {
+        if (!b) { done++; return; }
+        var r = { w: w, h: h, blob: b, name: base + '-' + w + 'w.' + ext };
+        results.push(r);
+        var li = document.createElement('li');
+        var span = document.createElement('span');
+        span.textContent = r.name + ' — ' + w + ' x ' + h + ' — ' + fmtBytes(b.size);
+        var btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'btn btn-small'; btn.textContent = 'Download';
+        btn.addEventListener('click', function () { downloadOne(r); });
+        li.appendChild(span); li.appendChild(btn); listEl.appendChild(li);
+        if (++done === usable.length) finishHtml(base);
+      }, mime, 0.85);
+    });
+  });
+  function downloadOne(r) {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(r.blob); a.download = r.name; a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+  }
+  function finishHtml(base) {
+    results.sort(function (a, b) { return a.w - b.w; });
+    var srcset = results.map(function (r) { return r.name + ' ' + r.w + 'w'; }).join(', ');
+    var smallest = results[0];
+    var code = '<img src="' + smallest.name + '"\n     srcset="' + srcset + '"\n     sizes="(max-width: ' + smallest.w + 'px) 100vw, ' + results[results.length - 1].w + 'px"\n     alt="Describe this image" width="' + img.width + '" height="' + img.height + '">';
+    htmlOut.textContent = code;
+    copyBtn.disabled = false; dlAllBtn.disabled = false;
+    statusEl.textContent = 'Generated ' + results.length + ' size(s). Copy the HTML below, or download the files.';
+  }
+  copyBtn.addEventListener('click', function () {
+    var txt = htmlOut.textContent;
+    function done() { statusEl.textContent = 'HTML copied to clipboard.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done, function () { fallbackCopy(txt); done(); });
+    } else { fallbackCopy(txt); done(); }
+  });
+  function fallbackCopy(txt) {
+    var ta = document.createElement('textarea');
+    ta.value = txt; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) { /* ignore */ }
+    document.body.removeChild(ta);
+  }
+  dlAllBtn.addEventListener('click', function () {
+    if (!results.length) return;
+    results.forEach(function (r, i) {
+      setTimeout(function () { downloadOne(r); }, i * 350);
+    });
+    statusEl.textContent = 'Downloading ' + results.length + ' file(s). Your browser may ask permission for multiple downloads.';
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

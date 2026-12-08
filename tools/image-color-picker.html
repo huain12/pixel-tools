@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Color Picker – Pick Colors from Any Image</title>
+<meta name="description" content="Pick any colour from your image for free. Click a pixel to get its HEX and RGB values instantly, ready to copy.">
+<meta name="keywords" content="image color picker, pick color from image, eyedropper tool online">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-color-picker.html">
+<meta property="og:title" content="Image Color Picker – Pick Colors from Any Image">
+<meta property="og:description" content="Pick any colour from your image for free. Click a pixel to get its HEX and RGB values instantly, ready to copy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-color-picker.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image Color Picker – Pick Colors from Any Image">
+<meta name="twitter:description" content="Pick any colour from your image for free. Click a pixel to get its HEX and RGB values instantly, ready to copy.">
+<meta name="pth-tool" content="Image Color Picker" data-href="/pixel-tools/tools/image-color-picker.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Color Picker","url":"https://huain12.github.io/pixel-tools/tools/image-color-picker.html","applicationCategory":"Image Color Tools","operatingSystem":"Any","description":"Pick any colour from your image for free. Click a pixel to get its HEX and RGB values instantly, ready to copy.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Color Tools","item":"https://huain12.github.io/pixel-tools/categories/image-color-tools.html"},{"@type":"ListItem","position":3,"name":"Image Color Picker","item":"https://huain12.github.io/pixel-tools/tools/image-color-picker.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-color-tools.html">Image Color Tools</a> &raquo; Image Color Picker</nav>
+<h1>Image Color Picker</h1>
+<p class="page-intro">Click any pixel in your image to pick its exact colour. You get the HEX and RGB values instantly, with a zoomed preview so you can hit the exact pixel you want.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="file">Upload an image</label>
+<input type="file" id="file" accept="image/*"></div>
+<div id="err"></div>
+<div class="grid-2">
+<div><canvas id="cv" style="max-width:100%;border:1px solid var(--border);border-radius:8px;cursor:crosshair;display:none"></canvas>
+<p class="hint" id="cvhint" style="display:none">Click anywhere on the image to pick that pixel's colour. Move the mouse to preview the zoom.</p></div>
+<div><div class="field"><label>Zoom preview</label><canvas id="zoom" width="150" height="150" style="border:1px solid var(--border);border-radius:8px;background:#fff"></canvas></div>
+<div class="field"><label>Picked colour</label>
+<div id="sw" style="width:100%;height:64px;border-radius:8px;border:1px solid var(--border);background:#888"></div></div>
+<div class="stat-grid">
+<div class="stat"><strong>HEX</strong><span id="hex">#888888</span></div>
+<div class="stat"><strong>RGB</strong><span id="rgb">rgb(136, 136, 136)</span></div>
+</div>
+<div class="row"><button class="btn btn-primary" id="copyhex" type="button">Copy HEX</button>
+<button class="btn" id="copyrgb" type="button">Copy RGB</button></div>
+<div class="field" style="margin-top:12px"><label>Recent picks</label><div id="history" class="swatch-row"></div></div>
+</div></div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload any image (JPG, PNG, WebP or GIF).</li><li>Move your mouse over the image to see the zoomed preview.</li><li>Click a pixel to pick its exact colour.</li><li>Copy the HEX or RGB value with one click.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Is my image uploaded anywhere?</h3><p>No. The image is drawn on a canvas in your browser and never leaves your device.</p></div>
+<div class="faq-item"><h3>How exact is the picked colour?</h3><p>Exact. The tool reads the real RGBA value of the pixel you click, including from PNG images.</p></div>
+<div class="faq-item"><h3>Can I pick a colour from a photo with transparency?</h3><p>Yes. Transparent pixels are shown against white in the preview, and the RGB value of the pixel itself is reported.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="image-palette-extractor.html">Image Palette Extractor</a><a href="color-replacer.html">Color Replacer</a><a href="hue-saturation-editor.html">Hue Saturation Editor</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var cv = $("cv"), ctx = cv.getContext("2d"), zc = $("zoom"), zctx = zc.getContext("2d");
+  var img = null, lastHex = "#888888", lastRgb = "rgb(136, 136, 136)";
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  function rgbToHex(r, g, b) { function h(n) { var s = n.toString(16); return s.length === 1 ? "0" + s : s; } return "#" + h(r) + h(g) + h(b); }
+  function pick(x, y) {
+    var r = cv.getBoundingClientRect();
+    var px = Math.floor((x - r.left) * (cv.width / r.width));
+    var py = Math.floor((y - r.top) * (cv.height / r.height));
+    if (px < 0 || py < 0 || px >= cv.width || py >= cv.height) return;
+    var d = ctx.getImageData(px, py, 1, 1).data;
+    lastHex = rgbToHex(d[0], d[1], d[2]);
+    lastRgb = "rgb(" + d[0] + ", " + d[1] + ", " + d[2] + ")";
+    $("hex").textContent = lastHex; $("rgb").textContent = lastRgb;
+    $("sw").style.background = lastHex;
+    var s = 15, zx = Math.max(0, Math.min(cv.width - s, px - Math.floor(s / 2))), zy = Math.max(0, Math.min(cv.height - s, py - Math.floor(s / 2)));
+    zctx.imageSmoothingEnabled = false;
+    zctx.clearRect(0, 0, 150, 150);
+    zctx.drawImage(cv, zx, zy, s, s, 0, 0, 150, 150);
+    zctx.strokeStyle = "#ff0000"; zctx.lineWidth = 2;
+    zctx.strokeRect(70, 70, 10, 10);
+  }
+  function addHistory() {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "swatch"; b.title = lastHex;
+    b.style.background = lastHex; b.style.width = "34px"; b.style.height = "34px";
+    b.addEventListener("click", function () { copyText(lastHex, "HEX copied: " + lastHex); });
+    var h = $("history"); h.insertBefore(b, h.firstChild);
+    while (h.children.length > 12) h.removeChild(h.lastChild);
+  }
+  function copyText(t, msg) {
+    function done() { err(""); alert(msg); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done, function () { fallback(); }); }
+    else fallback();
+    function fallback() { var ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(ta); done(); }
+  }
+  $("file").addEventListener("change", function () {
+    var f = this.files && this.files[0]; if (!f) return;
+    if (!f.type || f.type.indexOf("image/") !== 0) { err("Please choose an image file (JPG, PNG, WebP or GIF)."); return; }
+    err("");
+    var url = URL.createObjectURL(f);
+    var im = new Image();
+    im.onload = function () {
+      img = im;
+      var maxW = 900, scale = Math.min(1, maxW / im.naturalWidth);
+      cv.width = Math.round(im.naturalWidth * scale); cv.height = Math.round(im.naturalHeight * scale);
+      ctx.drawImage(im, 0, 0, cv.width, cv.height);
+      cv.style.display = "block"; $("cvhint").style.display = "block";
+      URL.revokeObjectURL(url);
+    };
+    im.onerror = function () { err("That file could not be read as an image. Try a JPG, PNG or WebP file."); URL.revokeObjectURL(url); };
+    im.src = url;
+  });
+  cv.addEventListener("mousemove", function (e) { if (img) pick(e.clientX, e.clientY); });
+  cv.addEventListener("click", function (e) { if (!img) return; pick(e.clientX, e.clientY); addHistory(); });
+  $("copyhex").addEventListener("click", function () { copyText(lastHex, "HEX copied: " + lastHex); });
+  $("copyrgb").addEventListener("click", function () { copyText(lastRgb, "RGB copied: " + lastRgb); });
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

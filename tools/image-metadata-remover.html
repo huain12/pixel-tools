@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Remove Image Metadata Online – Strip EXIF Free</title>
+<meta name="description" content="Remove EXIF and GPS metadata from your images for free. Your photos stay private — everything runs in your browser.">
+<meta name="keywords" content="remove exif data, strip image metadata, remove gps from photo">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-metadata-remover.html">
+<meta property="og:title" content="Remove Image Metadata Online – Strip EXIF Free">
+<meta property="og:description" content="Remove EXIF and GPS metadata from your images for free. Your photos stay private — everything runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-metadata-remover.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Remove Image Metadata Online – Strip EXIF Free">
+<meta name="twitter:description" content="Remove EXIF and GPS metadata from your images for free. Your photos stay private — everything runs in your browser.">
+<meta name="pth-tool" content="Image Metadata Remover" data-href="/pixel-tools/tools/image-metadata-remover.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Metadata Remover","url":"https://huain12.github.io/pixel-tools/tools/image-metadata-remover.html","applicationCategory":"Image Optimization","operatingSystem":"Any","description":"Remove EXIF and GPS metadata from your images for free. Your photos stay private — everything runs in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Optimization","item":"https://huain12.github.io/pixel-tools/categories/image-optimization.html"},{"@type":"ListItem","position":3,"name":"Image Metadata Remover","item":"https://huain12.github.io/pixel-tools/tools/image-metadata-remover.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-optimization.html">Image Optimization</a> &raquo; Image Metadata Remover</nav>
+<h1>Image Metadata Remover</h1>
+<p class="page-intro">Strip EXIF and GPS data from your images before sharing. See exactly what metadata was found, then download a clean copy with nothing hidden inside.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="row"><label for="fmt">Download format</label>
+<select id="fmt"><option value="png">PNG (lossless)</option><option value="jpeg">JPEG (quality 92)</option></select>
+<button class="btn btn-primary" id="strip-btn" type="button" disabled>Strip metadata &amp; download clean image</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<div class="output hidden" id="out">
+<div class="stat-grid" id="stats"></div>
+<h3>Metadata found in this file</h3>
+<div id="meta"></div>
+<p class="hint">Re-encoding the image through a canvas drops all EXIF, GPS and text metadata. The pixels themselves are unchanged (PNG is lossless; JPEG at quality 92 is visually identical).</p>
+</div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload a photo straight from your phone or camera — that is where EXIF and GPS data usually hides.</li><li>The tool reads the file and lists every metadata item it finds — camera, date, GPS and more.</li><li>Choose PNG or JPEG for the clean copy, then click the strip button.</li><li>Download the clean image. The metadata is gone; the picture looks the same.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What metadata can photos contain?</h3><p>Camera make and model, the date and time, exposure settings, and — on phones — GPS coordinates showing exactly where the photo was taken.</p></div><div class="faq-item"><h3>Does stripping metadata change the picture?</h3><p>No. The pixels are re-encoded exactly as they were. PNG is lossless; JPEG at quality 92 is visually identical to the original.</p></div><div class="faq-item"><h3>Is my photo uploaded anywhere?</h3><p>No. The file is read and re-encoded entirely in your browser. Nothing leaves your device.</p></div><div class="faq-item"><h3>What if no metadata is found?</h3><p>Then the file is already clean. You can still download a re-encoded copy, which is useful if you want to be sure nothing is hidden inside.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="auto-trim-image.html"><span class="tool-icon">✂️</span><span class="cat">Image Optimization</span><strong>Auto Trim Image</strong><span>Automatically trim empty borders from your images.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-dpi-changer.html"><span class="tool-icon">🖨️</span><span class="cat">Image Optimization</span><strong>Image DPI Changer</strong><span>Change the DPI of your image for print or web.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-format-recommender.html"><span class="tool-icon">💡</span><span class="cat">Image Optimization</span><strong>Image Format Recommender</strong><span>Find the best image format for your picture and use case.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), stripBtn = document.getElementById('strip-btn'),
+    fmtEl = document.getElementById('fmt'), alertEl = document.getElementById('alert'),
+    outEl = document.getElementById('out'), statsEl = document.getElementById('stats'),
+    metaEl = document.getElementById('meta');
+  var file = null, imgW = 0, imgH = 0, cleanBlob = null, cleanSize = 0;
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function fmtBytes(n) {
+    if (n < 1024) return n + ' B';
+    if (n < 1048576) return (n / 1024).toFixed(1) + ' KB';
+    return (n / 1048576).toFixed(2) + ' MB';
+  }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  var TAGNAMES = { 0x010F: 'Camera make', 0x0110: 'Camera model', 0x0132: 'Date taken', 0x0112: 'Orientation', 0x013B: 'Artist', 0x8298: 'Copyright', 0x829A: 'Exposure time', 0x829D: 'F-number', 0x8822: 'Exposure program', 0x8827: 'ISO speed', 0x9003: 'Date taken (original)', 0x9004: 'Date digitised', 0x9201: 'Shutter speed', 0x9202: 'Aperture', 0x9204: 'Exposure bias', 0x9209: 'Flash', 0x920A: 'Focal length', 0xA434: 'Lens model', 0x0100: 'Image width', 0x0101: 'Image height', 0x010E: 'Image description', 0x0131: 'Software', 0x0213: 'YCbCr positioning' };
+  function readAscii(dv, off, len) {
+    var s = '';
+    for (var i = 0; i < len; i++) { var c = dv.getUint8(off + i); if (c === 0) break; s += String.fromCharCode(c); }
+    return s;
+  }
+  function parseExif(buf, base, entries) {
+    var dv = new DataView(buf);
+    var le = dv.getUint16(base, false) === 0x4949;
+    function u16(o) { return dv.getUint16(o, le); }
+    function u32(o) { return dv.getUint32(o, le); }
+    var ifd0 = base + u32(base + 4);
+    function readIfd(ifd, isGps) {
+      if (ifd < base || ifd + 2 > buf.byteLength) return;
+      var n = u16(ifd);
+      for (var i = 0; i < n; i++) {
+        var e = ifd + 2 + i * 12;
+        if (e + 12 > buf.byteLength) break;
+        var tag = u16(e), type = u16(e + 2), count = u32(e + 4);
+        var sizes = { 1: 1, 2: 1, 3: 2, 4: 4, 5: 8, 7: 1, 9: 4, 10: 8 };
+        var sz = sizes[type] || 1, total = sz * count;
+        var valOff = total <= 4 ? e + 8 : base + u32(e + 8);
+        if (valOff + total > buf.byteLength) continue;
+        if (tag === 0x8825 && !isGps) { readIfd(base + u32(e + 8), true); continue; }
+        var name = isGps ? 'GPS tag 0x' + tag.toString(16) : (TAGNAMES[tag] || ('EXIF tag 0x' + tag.toString(16)));
+        var val;
+        if (type === 2) val = readAscii(dv, valOff, count);
+        else if (type === 3) val = count === 1 ? u16(valOff) : Array.from({ length: count }, function (_, k) { return u16(valOff + k * 2); }).join(', ');
+        else if (type === 4) val = count === 1 ? u32(valOff) : Array.from({ length: count }, function (_, k) { return u32(valOff + k * 4); }).join(', ');
+        else if (type === 5 || type === 10) {
+          var parts = [];
+          for (var k = 0; k < count; k++) {
+            var num = u32(valOff + k * 8), den = u32(valOff + k * 8 + 4);
+            parts.push(den ? (num / den).toFixed(4).replace(/\.?0+$/, '') : num);
+          }
+          val = parts.join(', ');
+        } else continue;
+        if (val === '' || val === null) continue;
+        entries.push([name, String(val)]);
+      }
+    }
+    readIfd(ifd0, false);
+  }
+  function findMetadata(buf, type) {
+    var entries = [];
+    var dv = new DataView(buf);
+    if (type === 'image/jpeg') {
+      var off = 2;
+      while (off + 4 <= buf.byteLength) {
+        if (dv.getUint8(off) !== 0xFF) break;
+        var marker = dv.getUint8(off + 1), len = dv.getUint16(off + 2, false);
+        if (marker === 0xE1 && len > 8) {
+          var head = readAscii(dv, off + 4, 6);
+          if (head.indexOf('Exif') === 0) parseExif(buf, off + 10, entries);
+        }
+        if (marker === 0xDA || marker === 0xD9) break;
+        off += 2 + len;
+      }
+    } else if (type === 'image/png') {
+      var p = 8;
+      while (p + 8 <= buf.byteLength) {
+        var len = dv.getUint32(p, false), name = readAscii(dv, p + 4, 4);
+        if (name === 'tEXt' || name === 'iTXt' || name === 'zTXt') {
+          var raw = readAscii(dv, p + 8, len);
+          var kv = raw.split('\0');
+          entries.push([name + ' chunk', kv.length > 1 ? kv[0] + ': ' + kv.slice(1).join(' ') : raw]);
+        } else if (name === 'eXIf') {
+          entries.push(['PNG eXIf chunk', 'EXIF data embedded in PNG']);
+          try { parseExif(buf, p + 8, entries); } catch (e) { /* ignore */ }
+        } else if (name === 'tIME') {
+          entries.push(['PNG creation time', 'tIME chunk present']);
+        }
+        p += 12 + len;
+        if (name === 'IEND') break;
+      }
+    }
+    return entries;
+  }
+  fileEl.addEventListener('change', function () {
+    file = fileEl.files[0];
+    if (!file) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr();
+    var reader = new FileReader();
+    reader.onload = function () {
+      var buf = reader.result;
+      var entries = findMetadata(buf, file.type);
+      var url = URL.createObjectURL(file), img = new Image();
+      img.onload = function () {
+        imgW = img.width; imgH = img.height;
+        var gps = entries.some(function (e) { return /GPS/i.test(e[0]); });
+        statsEl.innerHTML =
+          '<div class="stat"><strong>File</strong><span>' + esc(file.name) + '</span></div>' +
+          '<div class="stat"><strong>Original size</strong><span>' + fmtBytes(file.size) + '</span></div>' +
+          '<div class="stat"><strong>Dimensions</strong><span>' + imgW + ' x ' + imgH + '</span></div>' +
+          '<div class="stat"><strong>Format</strong><span>' + esc(file.type) + '</span></div>' +
+          '<div class="stat"><strong>Metadata items</strong><span>' + entries.length + '</span></div>' +
+          '<div class="stat"><strong>GPS data</strong><span>' + (gps ? 'Yes — will be removed' : 'Not found') + '</span></div>';
+        if (entries.length) {
+          metaEl.innerHTML = '<table class="meta-table"><tr><th>Field</th><th>Value</th></tr>' +
+            entries.map(function (e) { return '<tr><td>' + esc(e[0]) + '</td><td>' + esc(e[1]) + '</td></tr>'; }).join('') + '</table>';
+        } else {
+          metaEl.innerHTML = '<p class="alert alert-ok">No EXIF, GPS or text metadata was found in this file. You can still download a clean re-encoded copy.</p>';
+        }
+        outEl.classList.remove('hidden');
+        stripBtn.disabled = false;
+        URL.revokeObjectURL(url);
+      };
+      img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+      img.src = url;
+    };
+    reader.onerror = function () { showErr('Could not read the file.'); };
+    reader.readAsArrayBuffer(file);
+  });
+  stripBtn.addEventListener('click', function () {
+    if (!file) return;
+    var url = URL.createObjectURL(file), img = new Image();
+    img.onload = function () {
+      var c = document.createElement('canvas');
+      c.width = imgW; c.height = imgH;
+      var cx = c.getContext('2d');
+      cx.drawImage(img, 0, 0);
+      var mime = fmtEl.value === 'jpeg' ? 'image/jpeg' : 'image/png';
+      c.toBlob(function (b) {
+        if (!b) { showErr('Could not create the clean image.'); return; }
+        cleanBlob = b; cleanSize = b.size;
+        var diff = file.size - b.size;
+        statsEl.innerHTML += '<div class="stat"><strong>Clean size</strong><span>' + fmtBytes(b.size) + ' (' + (diff >= 0 ? '−' : '+') + fmtBytes(Math.abs(diff)) + ')</span></div>';
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(b);
+        a.download = file.name.replace(/\.[^.]+$/, '') + '-clean.' + (fmtEl.value === 'jpeg' ? 'jpg' : 'png');
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+        URL.revokeObjectURL(url);
+      }, mime, 0.92);
+    };
+    img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    img.src = url;
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

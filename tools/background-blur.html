@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blur Photo Background Online – Portrait Blur Free</title>
+<meta name="description" content="Blur the background of your photo for free. Keep your subject sharp while the background melts into a soft professional blur.">
+<meta name="keywords" content="blur photo background, background blur tool, portrait blur effect">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/background-blur.html">
+<meta property="og:title" content="Blur Photo Background Online – Portrait Blur Free">
+<meta property="og:description" content="Blur the background of your photo for free. Keep your subject sharp while the background melts into a soft professional blur.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/background-blur.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Blur Photo Background Online – Portrait Blur Free">
+<meta name="twitter:description" content="Blur the background of your photo for free. Keep your subject sharp while the background melts into a soft professional blur.">
+<meta name="pth-tool" content="Background Blur" data-href="/pixel-tools/tools/background-blur.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+/* Page-local styles for classes not yet in css/style.css (shell-owned file). */
+.drop-zone{border:2px dashed var(--border);border-radius:var(--radius);padding:28px 16px;text-align:center;cursor:pointer;background:var(--surface-2);transition:border-color .15s,background .15s}
+.drop-zone:hover,.drop-zone.drag-over{border-color:var(--primary);background:var(--primary-soft)}
+.drop-zone p{margin:4px 0;color:var(--muted)}
+.progress-bar{height:12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--border);overflow:hidden;margin:10px 0 4px}
+.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--primary),#9333ea);transition:width .2s}
+.compare-wrap{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--border);line-height:0;touch-action:none;user-select:none}
+.compare-wrap>canvas{display:block;width:100%;height:auto}
+.compare-after{position:absolute;inset:0;overflow:hidden;line-height:0}
+.compare-after canvas{display:block;width:auto;max-width:none;height:auto}
+.compare-handle{position:absolute;top:0;bottom:0;width:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.35);pointer-events:none}
+.compare-handle::after{content:"◂ ▸";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#16213a;font-size:11px;line-height:1;padding:7px 6px;border-radius:999px;box-shadow:0 1px 6px rgba(0,0,0,.35);white-space:nowrap}
+.compare-label{position:absolute;top:8px;font-size:.8rem;font-weight:700;line-height:1.3;padding:3px 8px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;pointer-events:none}
+.compare-label.before{left:8px}
+.compare-label.after{right:8px}
+.preview-note{font-size:.9rem;color:var(--muted)}
+input[type="range"].blur-range{width:100%}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Background Blur","url":"https://huain12.github.io/pixel-tools/tools/background-blur.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any","description":"Blur the background of your photo for free. Keep your subject sharp while the background melts into a soft professional blur.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Background Editing","item":"https://huain12.github.io/pixel-tools/categories/background-editing.html"},{"@type":"ListItem","position":3,"name":"Background Blur","item":"https://huain12.github.io/pixel-tools/tools/background-blur.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/background-editing.html">Background Editing</a> &raquo; Background Blur</nav>
+<h1>Blur Photo Background</h1>
+<p class="page-intro">Get the portrait-mode look without a portrait-mode camera. The AI separates your subject from the scene, then only the background is blurred — your subject stays pin-sharp. Slide to choose how soft the background goes, then download. Free, no sign-up, no watermark.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Upload your photo">
+<p style="font-size:2rem;line-height:1">🌫️</p>
+<p><strong>Drag &amp; drop your photo here</strong></p>
+<p>or</p>
+<p><button class="btn btn-primary" id="browse-btn" type="button">Browse Image</button></p>
+<p>JPG, JPEG, PNG or WebP &bull; up to 20 MB &bull; best under 2000 px</p>
+<input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+</div>
+<p id="file-info" class="preview-note" hidden></p>
+<div class="row" style="margin-top:12px">
+<button class="btn btn-primary" id="remove-btn" type="button" disabled>Blur Background</button>
+<button class="btn btn-secondary" id="reset-btn" type="button">Reset</button>
+</div>
+<div id="progress-wrap" hidden>
+<div class="progress-bar" role="progressbar" aria-label="Processing progress"><div class="progress-fill" id="progress-fill"></div></div>
+<p id="progress-label" class="preview-note">Starting…</p>
+</div>
+<div id="alert" class="alert alert-warn" hidden></div>
+
+<div id="result" hidden>
+<h2 style="margin-top:20px">Your blurred background</h2>
+<p class="preview-note">Drag the slider to compare before and after — your subject stays sharp while only the background blurs.</p>
+<div class="compare-wrap" id="compare-wrap">
+<canvas id="before-canvas"></canvas>
+<div class="compare-after" id="compare-after" style="width:50%">
+<canvas id="after-canvas"></canvas>
+</div>
+<div class="compare-handle" id="compare-handle" style="left:50%"></div>
+<span class="compare-label before">Before</span>
+<span class="compare-label after">After</span>
+</div>
+<input type="range" id="compare-range" min="0" max="100" value="50" step="1" aria-label="Before and after comparison slider" style="width:100%;margin-top:10px">
+<div class="field" style="margin-top:14px">
+<label for="blur-range">Blur strength: <span id="blur-value">14</span> px</label>
+<input type="range" class="blur-range" id="blur-range" min="0" max="30" value="14" step="1">
+<p class="preview-note">Low values give a gentle depth-of-field feel; high values melt the background into soft colour. Your subject is never blurred — only what sits behind it.</p>
+</div>
+<div class="field">
+<label for="dim-range">Background dimming: <span id="dim-value">0</span>%</label>
+<input type="range" class="blur-range" id="dim-range" min="0" max="60" value="0" step="5">
+<p class="preview-note">Darken the blurred background a little to make your subject stand out even more — handy for profile photos and thumbnails.</p>
+</div>
+<div class="row">
+<button class="btn btn-primary" id="download-btn" type="button">Download PNG</button>
+<button class="btn btn-secondary" id="another-btn" type="button">Process another image</button>
+</div>
+<div class="stat-grid output" id="stats" style="margin-top:14px"></div>
+</div>
+
+<div class="alert alert-ok" style="margin-top:16px">
+<strong>🔒 Private by design:</strong> your photo is processed entirely in this browser — the AI that finds your subject runs on your own device, and the blur is applied locally too. Your image is never uploaded to any server.
+</div>
+<div class="alert alert-warn">
+<strong>Please note — limitations:</strong> the first run downloads the AI model (about 42&nbsp;MB) and the WebAssembly runtime, so it takes longer and needs internet; later runs reuse the cached model. Photos are downscaled to a maximum of 2000&nbsp;px on the longest side before detection. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). Very strong blur can expose a faint halo where the subject meets the background, especially on fine hair.
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps">
+<li>Upload a portrait or any photo with a clear subject — drag &amp; drop it or click <strong>Browse Image</strong>.</li>
+<li>Click <strong>Blur Background</strong>. The AI works out exactly which pixels belong to your subject and which belong to the background, right in your browser.</li>
+<li>Move the <strong>Blur strength</strong> slider until the background looks the way you want — gentle and natural, or fully melted away. Add a touch of <strong>Background dimming</strong> if you want the subject to pop even more. Drag the before/after slider to compare with the original.</li>
+<li>Click <strong>Download PNG</strong> to save the finished photo. The blur is baked in, so the file looks the same everywhere you share it.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Will the blur touch my subject too?</h3><p>No. The AI cutout is used as a mask: the blur is applied to a copy of the background only, and your sharp subject is painted back on top of it untouched. If you can see softness on the subject itself, it was already soft in the original photo.</p></div>
+<div class="faq-item"><h3>What blur strength looks most natural?</h3><p>For a phone-portrait look, 10–18 px on a typical photo works well — enough to hide clutter while keeping the scene recognisable. Go above 22 px when you want the background to disappear into pure colour, for example behind a profile picture or a product shot.</p></div>
+<div class="faq-item"><h3>Can I blur the background of a group photo?</h3><p>Yes. The AI detects all the people (or objects) in the foreground, so a group stays sharp while everything behind the group blurs. It works best when the group is clearly separated from the background and nobody is half-hidden behind someone else.</p></div>
+<div class="faq-item"><h3>Is my photo uploaded anywhere?</h3><p>No. Subject detection runs locally in your browser using WebAssembly, and the blur is drawn on a canvas on your device. Only the AI model files (about 42 MB) are downloaded once, from the library provider's CDN, and then cached.</p></div>
+<h2>Related tools</h2>
+<div class="related">
+<a href="background-remover.html">🖼️ Free AI Background Remover</a>
+<a href="add-background.html">🌄 Add Background</a>
+<a href="photo-background-eraser.html">🧽 Photo Background Eraser</a>
+</div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script type="module">
+import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlob, MAX_SIDE } from "../js/bg-removal.js";
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var dropZone = $("drop-zone"), fileInput = $("file-input"), browseBtn = $("browse-btn"),
+    removeBtn = $("remove-btn"), resetBtn = $("reset-btn"), fileInfo = $("file-info"),
+    progressWrap = $("progress-wrap"), progressFill = $("progress-fill"), progressLabel = $("progress-label"),
+    alertBox = $("alert"), resultBox = $("result"),
+    beforeCanvas = $("before-canvas"), afterCanvas = $("after-canvas"),
+    compareAfter = $("compare-after"), compareHandle = $("compare-handle"),
+    compareRange = $("compare-range"), compareWrap = $("compare-wrap"),
+    downloadBtn = $("download-btn"), anotherBtn = $("another-btn"), statsBox = $("stats"),
+    blurRange = $("blur-range"), blurValue = $("blur-value"),
+    dimRange = $("dim-range"), dimValue = $("dim-value");
+
+  var state = { file: null, seg: null, blur: 14, dim: 0, busy: false };
+
+  function showAlert(msg, kind) {
+    alertBox.hidden = false;
+    alertBox.textContent = msg;
+    alertBox.className = "alert " + (kind || "alert-warn");
+  }
+  function hideAlert() { alertBox.hidden = true; }
+  function setProgress(pct, label) {
+    progressWrap.hidden = false;
+    progressFill.style.width = Math.max(0, Math.min(100, pct)) + "%";
+    progressLabel.textContent = label;
+  }
+
+  function pickFile(file) {
+    hideAlert();
+    var err = validateImageFile(file);
+    if (err) { showAlert(err, "alert-warn"); return; }
+    state.file = file;
+    state.seg = null;
+    resultBox.hidden = true;
+    fileInfo.hidden = false;
+    fileInfo.textContent = "Selected: " + file.name + " (" + formatBytes(file.size) + ", " + file.type + ")";
+    removeBtn.disabled = false;
+  }
+
+  dropZone.addEventListener("click", function (e) {
+    if (e.target !== browseBtn) fileInput.click();
+  });
+  browseBtn.addEventListener("click", function (e) { e.stopPropagation(); fileInput.click(); });
+  dropZone.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInput.click(); }
+  });
+  ["dragenter", "dragover"].forEach(function (ev) {
+    dropZone.addEventListener(ev, function (e) { e.preventDefault(); dropZone.classList.add("drag-over"); });
+  });
+  ["dragleave", "drop"].forEach(function (ev) {
+    dropZone.addEventListener(ev, function (e) { e.preventDefault(); dropZone.classList.remove("drag-over"); });
+  });
+  dropZone.addEventListener("drop", function (e) {
+    if (e.dataTransfer.files.length) pickFile(e.dataTransfer.files[0]);
+  });
+  fileInput.addEventListener("change", function () {
+    if (fileInput.files.length) pickFile(fileInput.files[0]);
+  });
+
+  /* Blur is applied to a pre-blurred offscreen copy of the original, so
+   * moving the slider only re-composites (fast) instead of re-blurring.
+   * The blur is done on a padded canvas: a Gaussian blur samples outside
+   * the image, so blurring edge-to-edge would fade the canvas border to
+   * semi-transparent (a see-through frame in the downloaded PNG). The
+   * padding is 3x the blur radius (the kernel's effective reach); the
+   * centre is then cropped back out, so the background stays aligned
+   * with the sharp subject drawn on top. */
+  var blurredCache = { px: -1, canvas: null };
+  function blurredBackground(px) {
+    if (blurredCache.px === px && blurredCache.canvas) return blurredCache.canvas;
+    var w = state.seg.width, h = state.seg.height;
+    var o = Math.max(1, Math.ceil(px * 3));
+    var big = document.createElement("canvas");
+    big.width = w + 2 * o; big.height = h + 2 * o;
+    var bctx = big.getContext("2d");
+    /* Edge extension: the padding must be OPAQUE, not transparent — a
+     * blur samples outside the image, so transparent padding would still
+     * fade the border. Stretch the photo to fill the padded canvas, then
+     * paint the sharp photo in the centre; only the centre is cropped
+     * back out, so alignment with the subject is unchanged. */
+    bctx.drawImage(state.seg.origCanvas, 0, 0, big.width, big.height);
+    bctx.drawImage(state.seg.origCanvas, o, o);
+    var blurred = document.createElement("canvas");
+    blurred.width = big.width; blurred.height = big.height;
+    var blctx = blurred.getContext("2d");
+    blctx.filter = "blur(" + px + "px)";
+    blctx.drawImage(big, 0, 0);
+    blctx.filter = "none";
+    var c = document.createElement("canvas");
+    c.width = w; c.height = h;
+    c.getContext("2d").drawImage(blurred, o, o, w, h, 0, 0, w, h);
+    blurredCache = { px: px, canvas: c };
+    return c;
+  }
+
+  function syncAfterWidth() {
+    /* The "after" canvas must display at the full wrap width — if it took
+     * the width of its 50%-wide clipping parent it would look squashed. */
+    if (compareWrap.clientWidth) afterCanvas.style.width = compareWrap.clientWidth + "px";
+  }
+  window.addEventListener("resize", syncAfterWidth);
+
+  function renderPreview() {
+    if (!state.seg) return;
+    var w = state.seg.width, h = state.seg.height;
+    afterCanvas.width = w; afterCanvas.height = h;
+    var ctx = afterCanvas.getContext("2d");
+    if (state.blur > 0) {
+      ctx.drawImage(blurredBackground(state.blur), 0, 0);
+    } else {
+      ctx.drawImage(state.seg.origCanvas, 0, 0, w, h);
+    }
+    if (state.dim > 0) {
+      ctx.fillStyle = "rgba(0,0,0," + (state.dim / 100) + ")";
+      ctx.fillRect(0, 0, w, h);
+    }
+    ctx.drawImage(state.seg.cutoutCanvas, 0, 0);
+    syncAfterWidth();
+  }
+
+  function setCompare(pct) {
+    compareAfter.style.width = pct + "%";
+    compareHandle.style.left = pct + "%";
+    compareRange.value = pct;
+  }
+  compareRange.addEventListener("input", function () { setCompare(Number(compareRange.value)); });
+  compareWrap.addEventListener("pointerdown", function (e) {
+    var rect = compareWrap.getBoundingClientRect();
+    var move = function (ev) {
+      var pct = ((ev.clientX - rect.left) / rect.width) * 100;
+      setCompare(Math.max(0, Math.min(100, Math.round(pct))));
+    };
+    move(e);
+    var up = function () { window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+  });
+
+  blurRange.addEventListener("input", function () {
+    state.blur = Number(blurRange.value);
+    blurValue.textContent = String(state.blur);
+    renderPreview();
+  });
+  dimRange.addEventListener("input", function () {
+    state.dim = Number(dimRange.value);
+    dimValue.textContent = String(state.dim);
+    renderPreview();
+  });
+
+  removeBtn.addEventListener("click", async function () {
+    if (!state.file || state.busy) return;
+    state.busy = true;
+    removeBtn.disabled = true;
+    hideAlert();
+    resultBox.hidden = true;
+    blurredCache = { px: -1, canvas: null };
+    setProgress(2, "Starting — loading the AI model (first run downloads about 42 MB)…");
+    try {
+      var seg = await segmentImage(state.file, function (label, pct) { setProgress(pct, label); });
+      state.seg = seg;
+      beforeCanvas.width = seg.origCanvas.width;
+      beforeCanvas.height = seg.origCanvas.height;
+      beforeCanvas.getContext("2d").drawImage(seg.origCanvas, 0, 0);
+      renderPreview();
+      setCompare(50);
+      statsBox.innerHTML =
+        "<div><strong>Original</strong><br>" + seg.origCanvas.width + " × " + seg.origCanvas.height + " px</div>" +
+        "<div><strong>Result</strong><br>" + seg.width + " × " + seg.height + " px PNG</div>" +
+        "<div><strong>Blur strength</strong><br>" + state.blur + " px (adjustable)</div>" +
+        "<div><strong>Downscaled</strong><br>" + (seg.wasDownscaled ? "Yes — to max " + MAX_SIDE + " px" : "No") + "</div>";
+      progressLabel.textContent = "Done — subject detected. Drag the blur slider to taste, then download.";
+      resultBox.hidden = false;
+      syncAfterWidth();
+      resultBox.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (e) {
+      showAlert(e && e.message ? e.message : "Something went wrong. Please try again.", "alert-bad");
+      progressWrap.hidden = true;
+    } finally {
+      state.busy = false;
+      removeBtn.disabled = false;
+    }
+  });
+
+  downloadBtn.addEventListener("click", async function () {
+    if (!state.seg) return;
+    downloadBtn.disabled = true;
+    try {
+      var blob = await canvasToBlob(afterCanvas, "image/png");
+      var base = (state.file ? state.file.name.replace(/\.[^.]+$/, "") : "image") || "image";
+      downloadBlob(blob, base + "-background-blurred.png");
+    } catch (e) {
+      showAlert("Could not create the download. Please try again.", "alert-bad");
+    } finally {
+      downloadBtn.disabled = false;
+    }
+  });
+
+  function resetAll() {
+    state.file = null; state.seg = null; state.blur = 14; state.dim = 0;
+    blurredCache = { px: -1, canvas: null };
+    fileInput.value = "";
+    fileInfo.hidden = true; resultBox.hidden = true; progressWrap.hidden = true;
+    hideAlert();
+    removeBtn.disabled = true;
+    blurRange.value = "14"; blurValue.textContent = "14";
+    dimRange.value = "0"; dimValue.textContent = "0";
+  }
+  resetBtn.addEventListener("click", resetAll);
+  anotherBtn.addEventListener("click", resetAll);
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

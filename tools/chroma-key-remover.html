@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chroma Key Remover – Green Screen Background Remover</title>
+<meta name="description" content="Remove green-screen and solid-colour backgrounds for free. Pick the colour, adjust tolerance, and download a transparent PNG.">
+<meta name="keywords" content="chroma key remover, green screen remover, remove background by color">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/chroma-key-remover.html">
+<meta property="og:title" content="Chroma Key Remover – Green Screen Background Remover">
+<meta property="og:description" content="Remove green-screen and solid-colour backgrounds for free. Pick the colour, adjust tolerance, and download a transparent PNG.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/chroma-key-remover.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Chroma Key Remover – Green Screen Background Remover">
+<meta name="twitter:description" content="Remove green-screen and solid-colour backgrounds for free. Pick the colour, adjust tolerance, and download a transparent PNG.">
+<meta name="pth-tool" content="Chroma Key Remover" data-href="/pixel-tools/tools/chroma-key-remover.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Chroma Key Remover","url":"https://huain12.github.io/pixel-tools/tools/chroma-key-remover.html","applicationCategory":"Background Editing","operatingSystem":"Any","description":"Remove green-screen and solid-colour backgrounds for free. Pick the colour, adjust tolerance, and download a transparent PNG.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Background Editing","item":"https://huain12.github.io/pixel-tools/categories/background-editing.html"},{"@type":"ListItem","position":3,"name":"Chroma Key Remover","item":"https://huain12.github.io/pixel-tools/tools/chroma-key-remover.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/background-editing.html">Background Editing</a> &raquo; Chroma Key Remover</nav>
+<h1>Chroma Key Remover</h1>
+<p class="page-intro">Remove a green-screen or any solid-colour background in seconds. Click the colour to remove, tune the tolerance, and download a transparent PNG.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="row"><button class="btn btn-primary" id="green-btn" type="button" disabled>Use green-screen preset (#00FF00)</button>
+<button class="btn" id="apply-btn" type="button" disabled>Remove background</button>
+<button class="btn" id="reset-btn" type="button" disabled>Reset</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download transparent PNG</button></div>
+<div class="field"><label>Picked colour: <span id="picked-hex">none yet — click the image</span></label>
+<span id="swatch" style="display:inline-block;width:28px;height:28px;border:1px solid #888;vertical-align:middle;background:#00ff00"></span></div>
+<div class="slider-row"><label for="tol">Tolerance</label>
+<input type="range" id="tol" min="0" max="200" value="60"><output id="tol-out">60</output>
+<span class="hint">Higher tolerance removes more shades of the picked colour.</span></div>
+<div class="slider-row"><label for="feather">Edge softness</label>
+<input type="range" id="feather" min="0" max="40" value="12"><output id="feather-out">12</output></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Upload an image, then click on the background colour in the preview.</p>
+<div class="canvas-wrap checkerboard"><canvas id="cv"></canvas></div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload a photo with a green screen or any solid-colour background.</li><li>Click on the background colour in the preview (or use the green-screen preset).</li><li>Move the tolerance slider until the background is gone but the subject stays intact.</li><li>Download the result as a transparent PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is chroma key removal?</h3><p>It removes every pixel close to one chosen colour — usually the green of a green screen — and makes those pixels transparent, so the subject is left on a clear background.</p></div><div class="faq-item"><h3>What if my subject has green in it?</h3><p>Lower the tolerance, or click a background shade that is further from your subject's colours. The edge-softness slider smooths the border between kept and removed pixels.</p></div><div class="faq-item"><h3>Which file types can I upload?</h3><p>JPG, PNG and WebP. The download is always a PNG, because only PNG keeps the transparent background.</p></div><div class="faq-item"><h3>Does my image leave my browser?</h3><p>No. The whole tool runs locally in your browser — nothing is uploaded to any server.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="background-remover.html"><span class="tool-icon">🖼️</span><span class="cat">Background Editing</span><strong>Free AI Background Remover</strong><span>Remove image backgrounds instantly with AI — free, in your browser.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="background-color-changer.html"><span class="tool-icon">🎨</span><span class="cat">Background Editing</span><strong>Background Color Changer</strong><span>Change your photo background to any solid colour.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="photo-background-eraser.html"><span class="tool-icon">🧽</span><span class="cat">Background Editing</span><strong>Photo Background Eraser</strong><span>Erase the background by hand with an adjustable brush.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), cv = document.getElementById('cv'),
+    ctx = cv.getContext('2d'), alertEl = document.getElementById('alert'),
+    statusEl = document.getElementById('status'), swatch = document.getElementById('swatch'),
+    hexEl = document.getElementById('picked-hex'),
+    tolEl = document.getElementById('tol'), tolOut = document.getElementById('tol-out'),
+    feaEl = document.getElementById('feather'), feaOut = document.getElementById('feather-out'),
+    greenBtn = document.getElementById('green-btn'), applyBtn = document.getElementById('apply-btn'),
+    resetBtn = document.getElementById('reset-btn'), dlBtn = document.getElementById('dl-btn');
+  var orig = null, key = { r: 0, g: 255, b: 0 }, applied = false, fileName = 'image';
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function enable(b) { [greenBtn, applyBtn, resetBtn, dlBtn].forEach(function (x) { x.disabled = !b; }); }
+  tolEl.addEventListener('input', function () { tolOut.textContent = tolEl.value; if (applied) applyKey(); });
+  feaEl.addEventListener('input', function () { feaOut.textContent = feaEl.value; if (applied) applyKey(); });
+  function loadFile(f) {
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr(); fileName = f.name.replace(/\.[^.]+$/, '');
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      cv.width = img.width;
+      cv.height = img.height;
+      ctx.drawImage(img, 0, 0);
+      orig = ctx.getImageData(0, 0, cv.width, cv.height);
+      applied = false; enable(true);
+      statusEl.textContent = 'Image loaded (' + img.width + ' x ' + img.height + '). Click the background colour, or use the green-screen preset.';
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    img.src = url;
+  }
+  fileEl.addEventListener('change', function () { loadFile(fileEl.files[0]); });
+  function hexOf(r, g, b) { return '#' + [r, g, b].map(function (v) { return ('0' + v.toString(16)).slice(-2); }).join('').toUpperCase(); }
+  function setKey(r, g, b) {
+    key = { r: r, g: g, b: b };
+    swatch.style.background = hexOf(r, g, b);
+    hexEl.textContent = hexOf(r, g, b) + '  (rgb ' + r + ', ' + g + ', ' + b + ')';
+  }
+  cv.addEventListener('click', function (e) {
+    if (!orig) { showErr('Upload an image first.'); return; }
+    var rect = cv.getBoundingClientRect();
+    var x = Math.floor((e.clientX - rect.left) * cv.width / rect.width);
+    var y = Math.floor((e.clientY - rect.top) * cv.height / rect.height);
+    var d = orig.data, i = (y * cv.width + x) * 4;
+    setKey(d[i], d[i + 1], d[i + 2]);
+    applyKey();
+  });
+  greenBtn.addEventListener('click', function () { setKey(0, 255, 0); applyKey(); });
+  function applyKey() {
+    if (!orig) return;
+    var tol = +tolEl.value, fea = +feaEl.value;
+    var out = new ImageData(new Uint8ClampedArray(orig.data), orig.width, orig.height);
+    var d = out.data, removed = 0;
+    for (var i = 0; i < d.length; i += 4) {
+      var dr = d[i] - key.r, dg = d[i + 1] - key.g, db = d[i + 2] - key.b;
+      var dist = Math.sqrt(dr * dr + dg * dg + db * db);
+      if (dist <= tol) { d[i + 3] = 0; removed++; }
+      else if (fea > 0 && dist <= tol + fea) { d[i + 3] = Math.round(255 * (dist - tol) / fea); }
+    }
+    ctx.putImageData(out, 0, 0);
+    applied = true;
+    var pct = (100 * removed / (d.length / 4)).toFixed(1);
+    statusEl.textContent = 'Removed ' + removed.toLocaleString() + ' pixels (' + pct + '% of the image) matching ' + hexEl.textContent + '. Adjust tolerance if the subject edges are affected.';
+  }
+  applyBtn.addEventListener('click', applyKey);
+  resetBtn.addEventListener('click', function () { if (orig) { ctx.putImageData(orig, 0, 0); applied = false; statusEl.textContent = 'Reset to the original image.'; } });
+  dlBtn.addEventListener('click', function () {
+    if (!orig) return;
+    cv.toBlob(function (b) {
+      if (!b) { showErr('Could not create the PNG file.'); return; }
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(b); a.download = fileName + '-transparent.png'; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    }, 'image/png');
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

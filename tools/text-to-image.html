@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text to Image – Create Images from Text Free</title>
+<meta name="description" content="Create stunning images from text for free. Pick a font, colours and background, then download your text image in seconds.">
+<meta name="keywords" content="text to image generator, text image maker, create image from text">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/text-to-image.html">
+<meta property="og:title" content="Text to Image – Create Images from Text Free">
+<meta property="og:description" content="Create stunning images from text for free. Pick a font, colours and background, then download your text image in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/text-to-image.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Text to Image – Create Images from Text Free">
+<meta name="twitter:description" content="Create stunning images from text for free. Pick a font, colours and background, then download your text image in seconds.">
+<meta name="pth-tool" content="Text to Image" data-href="/pixel-tools/tools/text-to-image.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Text to Image","url":"https://huain12.github.io/pixel-tools/tools/text-to-image.html","applicationCategory":"Typography &amp; Design","operatingSystem":"Any","description":"Create stunning images from text for free. Pick a font, colours and background, then download your text image in seconds.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Typography &amp; Design","item":"https://huain12.github.io/pixel-tools/categories/typography-design.html"},{"@type":"ListItem","position":3,"name":"Text to Image","item":"https://huain12.github.io/pixel-tools/tools/text-to-image.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/typography-design.html">Typography &amp; Design</a> &raquo; Text to Image</nav>
+<h1>Text to Image</h1>
+<p class="page-intro">Create stunning images from text.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="tti-text">Your text</label><textarea id="tti-text" rows="4">Hello, World!
+Make something beautiful.</textarea></div>
+<div class="row">
+<div class="field"><label for="tti-font">Font</label><select id="tti-font"><option value="Arial">Arial</option><option value="Georgia">Georgia</option><option value="Courier New">Courier New</option><option value="Verdana">Verdana</option><option value="Trebuchet MS">Trebuchet MS</option><option value="Impact">Impact</option><option value="Times New Roman">Times New Roman</option></select></div>
+<div class="field"><label for="tti-size">Font size (px)</label><input id="tti-size" type="number" value="64" min="12" max="300"></div>
+</div>
+<div class="row">
+<div class="field"><label for="tti-color">Text colour</label><input id="tti-color" type="color" value="#ffffff"></div>
+<div class="field"><label for="tti-bg">Background colour</label><input id="tti-bg" type="color" value="#4f46e5"></div>
+<div class="field"><label for="tti-bg2">Gradient colour (optional)</label><input id="tti-bg2" type="color" value="#9333ea"></div>
+</div>
+<div class="row">
+<div class="field"><label for="tti-w">Canvas width</label><select id="tti-w"><option value="1080">1080 (square)</option><option value="1200">1200 (wide)</option><option value="800">800</option><option value="1920">1920 (HD)</option></select></div>
+<div class="field"><label for="tti-h">Canvas height</label><select id="tti-h"><option value="1080">1080 (square)</option><option value="628">628 (wide)</option><option value="800">800</option><option value="1080" selected>1080 (HD)</option></select></div>
+</div>
+<div class="row">
+<div class="field"><label for="tti-align">Alignment</label><select id="tti-align"><option value="center">Centre</option><option value="left">Left</option><option value="right">Right</option></select></div>
+<div class="field"><label for="tti-style">Style</label><select id="tti-style"><option value="">Normal</option><option value="bold">Bold</option><option value="italic">Italic</option><option value="bold italic">Bold italic</option></select></div>
+</div>
+<div class="field check-row"><label><input id="tti-grad" type="checkbox" checked> Use gradient background (second colour)</label></div>
+<div class="row"><button class="btn btn-primary" id="tti-make" type="button">Generate image</button>
+<button class="btn btn-secondary" id="tti-dl" type="button" disabled>Download PNG</button></div>
+<p class="alert" id="tti-msg" hidden></p>
+</div>
+<div><div class="canvas-wrap"><canvas id="tti-canvas" width="1080" height="1080" style="max-width:100%;height:auto;"></canvas></div>
+<p class="note">Preview updates live as you type. The downloaded PNG is the full-size image.</p></div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Type your text and pick a font, size and colours.</li><li>Choose a canvas size and alignment, then click Generate image.</li><li>Download the finished PNG — free, no sign-up, no watermark.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Is the image really generated in my browser?</h3><p>Yes. The text is drawn onto a canvas in your browser and downloaded as a real PNG file. Nothing is uploaded anywhere.</p></div><div class="faq-item"><h3>What sizes can I make?</h3><p>Square 1080×1080, wide 1200×628, 800×800 and full HD 1920×1080 — pick the size that fits where you will use it.</p></div><div class="faq-item"><h3>Can I use a gradient background?</h3><p>Yes — tick the gradient option and pick two colours. Untick it for a single solid background colour.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="quote-maker.html"><span class="tool-icon">💬</span><strong>Quote Maker</strong><span>Turn your favourite quotes into beautiful images.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="text-effects-generator.html"><span class="tool-icon">✨</span><strong>Text Effects Generator</strong><span>Create 3D, shadow and gradient text images.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="logo-maker.html"><span class="tool-icon">🏷️</span><strong>Logo Maker</strong><span>Design a simple logo and download it as PNG or SVG.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var cv=$('tti-canvas'),ctx=cv.getContext('2d');
+function render(){
+  var w=parseInt($('tti-w').value,10),h=parseInt($('tti-h').value,10);
+  cv.width=w;cv.height=h;
+  if($('tti-grad').checked){var g=ctx.createLinearGradient(0,0,w,h);g.addColorStop(0,$('tti-bg').value);g.addColorStop(1,$('tti-bg2').value);ctx.fillStyle=g;}
+  else{ctx.fillStyle=$('tti-bg').value;}
+  ctx.fillRect(0,0,w,h);
+  var size=Math.max(12,Math.min(300,parseInt($('tti-size').value,10)||64));
+  var style=$('tti-style').value?$('tti-style').value+' ':'';
+  ctx.font=style+size+'px '+$('tti-font').value;
+  ctx.fillStyle=$('tti-color').value;
+  ctx.textAlign=$('tti-align').value;ctx.textBaseline='middle';
+  var x=$('tti-align').value==='left'?w*0.08:($('tti-align').value==='right'?w*0.92:w/2);
+  var lines=[];String($('tti-text').value).split('\n').forEach(function(raw){wrapText(ctx,raw,w*0.84).forEach(function(l){lines.push(l);});});
+  var lh=size*1.25,startY=h/2-(lines.length-1)*lh/2;
+  lines.forEach(function(l,i){ctx.fillText(l,x,startY+i*lh);});
+  $('tti-dl').disabled=false;
+}
+['tti-text','tti-font','tti-size','tti-color','tti-bg','tti-bg2','tti-w','tti-h','tti-align','tti-style','tti-grad'].forEach(function(id){$(id).addEventListener('input',render);$(id).addEventListener('change',render);});
+$('tti-make').addEventListener('click',function(){render();showMsg($('tti-msg'),'Image generated. Click Download PNG to save it.',true);});
+$('tti-dl').addEventListener('click',function(){render();downloadCanvas(cv,'text-to-image.png');});
+render();
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

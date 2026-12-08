@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extract Colors from Image – Palette Finder Free</title>
+<meta name="description" content="Extract the dominant colours from any image for free. Upload a photo and get its colour palette with HEX codes to copy.">
+<meta name="keywords" content="extract colors from image, image color palette, dominant colors finder">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-palette-extractor.html">
+<meta property="og:title" content="Extract Colors from Image – Palette Finder Free">
+<meta property="og:description" content="Extract the dominant colours from any image for free. Upload a photo and get its colour palette with HEX codes to copy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-palette-extractor.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Extract Colors from Image – Palette Finder Free">
+<meta name="twitter:description" content="Extract the dominant colours from any image for free. Upload a photo and get its colour palette with HEX codes to copy.">
+<meta name="pth-tool" content="Image Palette Extractor" data-href="/pixel-tools/tools/image-palette-extractor.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Palette Extractor","url":"https://huain12.github.io/pixel-tools/tools/image-palette-extractor.html","applicationCategory":"Image Color Tools","operatingSystem":"Any","description":"Extract the dominant colours from any image for free. Upload a photo and get its colour palette with HEX codes to copy.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Color Tools","item":"https://huain12.github.io/pixel-tools/categories/image-color-tools.html"},{"@type":"ListItem","position":3,"name":"Image Palette Extractor","item":"https://huain12.github.io/pixel-tools/tools/image-palette-extractor.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-color-tools.html">Image Color Tools</a> &raquo; Image Palette Extractor</nav>
+<h1>Image Palette Extractor</h1>
+<p class="page-intro">Upload any image and get its dominant colours as a palette. Click any swatch to copy its HEX code.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="file">Upload an image</label>
+<input type="file" id="file" accept="image/*"></div>
+<div class="row"><div class="field"><label for="count">Palette size</label>
+<select id="count"><option value="5">5 colours</option><option value="6" selected>6 colours</option><option value="8">8 colours</option><option value="10">10 colours</option></select></div>
+<div class="field"><label>&nbsp;</label><button class="btn btn-primary" id="go" type="button">Extract palette</button></div></div>
+<div id="err"></div>
+<div id="out" style="display:none">
+<div class="field"><label>Your palette — click a swatch to copy its HEX</label><div id="palette" class="swatch-row"></div></div>
+<div class="output" id="list"></div>
+<canvas id="cv" style="display:none"></canvas></div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload any image (JPG, PNG or WebP).</li><li>Choose how many colours you want in the palette.</li><li>Click “Extract palette” to analyse the image.</li><li>Click any swatch to copy its HEX code.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How are the colours chosen?</h3><p>The image is sampled and grouped by a median-cut colour quantisation, so the palette reflects the colours that actually dominate the picture.</p></div>
+<div class="faq-item"><h3>Why do near-identical colours sometimes appear?</h3><p>Photos with smooth gradients can produce close shades. Try a smaller palette size for more distinct colours.</p></div>
+<div class="faq-item"><h3>Is my image uploaded anywhere?</h3><p>No. The whole analysis runs in your browser; the image never leaves your device.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="image-color-picker.html">Image Color Picker</a><a href="hue-saturation-editor.html">Hue Saturation Editor</a><a href="grayscale-converter.html">Grayscale Converter</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var img = null;
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  function hex(r, g, b) { function h(n) { var s = n.toString(16); return s.length === 1 ? "0" + s : s; } return "#" + h(r) + h(g) + h(b); }
+  function medianCut(pixels, depth) {
+    if (depth === 0 || pixels.length === 0) {
+      var n = pixels.length, sr = 0, sg = 0, sb = 0;
+      for (var i = 0; i < n; i++) { sr += pixels[i][0]; sg += pixels[i][1]; sb += pixels[i][2]; }
+      if (n === 0) return [];
+      return [[Math.round(sr / n), Math.round(sg / n), Math.round(sb / n), n]];
+    }
+    var rMin = 255, rMax = 0, gMin = 255, gMax = 0, bMin = 255, bMax = 0;
+    for (var i = 0; i < pixels.length; i++) {
+      var p = pixels[i];
+      if (p[0] < rMin) rMin = p[0]; if (p[0] > rMax) rMax = p[0];
+      if (p[1] < gMin) gMin = p[1]; if (p[1] > gMax) gMax = p[1];
+      if (p[2] < bMin) bMin = p[2]; if (p[2] > bMax) bMax = p[2];
+    }
+    var ch = 0, range = rMax - rMin;
+    if (gMax - gMin > range) { ch = 1; range = gMax - gMin; }
+    if (bMax - bMin > range) { ch = 2; }
+    pixels.sort(function (a, b) { return a[ch] - b[ch]; });
+    var mid = Math.floor(pixels.length / 2);
+    return medianCut(pixels.slice(0, mid), depth - 1).concat(medianCut(pixels.slice(mid), depth - 1));
+  }
+  $("file").addEventListener("change", function () {
+    var f = this.files && this.files[0]; if (!f) return;
+    if (!f.type || f.type.indexOf("image/") !== 0) { err("Please choose an image file (JPG, PNG or WebP)."); return; }
+    err(""); $("out").style.display = "none";
+    var url = URL.createObjectURL(f);
+    var im = new Image();
+    im.onload = function () { img = im; URL.revokeObjectURL(url); extract(); };
+    im.onerror = function () { err("That file could not be read as an image."); URL.revokeObjectURL(url); };
+    im.src = url;
+  });
+  $("go").addEventListener("click", extract);
+  function extract() {
+    if (!img) { err("Upload an image first."); return; }
+    err("");
+    var target = parseInt($("count").value, 10);
+    var depth = 0; while (Math.pow(2, depth) < target) depth++;
+    var cv = $("cv"), maxW = 160;
+    var scale = Math.min(1, maxW / img.naturalWidth);
+    cv.width = Math.max(1, Math.round(img.naturalWidth * scale));
+    cv.height = Math.max(1, Math.round(img.naturalHeight * scale));
+    var ctx = cv.getContext("2d");
+    ctx.drawImage(img, 0, 0, cv.width, cv.height);
+    var data = ctx.getImageData(0, 0, cv.width, cv.height).data;
+    var pixels = [];
+    for (var i = 0; i < data.length; i += 4) {
+      if (data[i + 3] < 128) continue;
+      pixels.push([data[i], data[i + 1], data[i + 2]]);
+    }
+    if (pixels.length === 0) { err("No visible pixels found in this image."); return; }
+    var buckets = medianCut(pixels, depth);
+    buckets.sort(function (a, b) { return b[3] - a[3]; });
+    buckets = buckets.slice(0, target);
+    var pal = $("palette"); pal.innerHTML = "";
+    var lines = [];
+    buckets.forEach(function (b) {
+      var h = hex(b[0], b[1], b[2]);
+      var pct = (100 * b[3] / pixels.length).toFixed(1);
+      var sw = document.createElement("button");
+      sw.type = "button"; sw.className = "swatch"; sw.title = h + " — click to copy";
+      sw.style.background = h; sw.style.width = "56px"; sw.style.height = "56px";
+      sw.addEventListener("click", function () {
+        if (navigator.clipboard) navigator.clipboard.writeText(h);
+        sw.textContent = "✓"; setTimeout(function () { sw.textContent = ""; }, 900);
+      });
+      pal.appendChild(sw);
+      lines.push(h + " — rgb(" + b[0] + ", " + b[1] + ", " + b[2] + ") — " + pct + "% of pixels");
+    });
+    $("list").textContent = lines.join("\n");
+    $("out").style.display = "block";
+  }
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

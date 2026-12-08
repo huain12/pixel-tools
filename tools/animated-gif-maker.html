@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated GIF Maker – Images to GIF Online Free</title>
+<meta name="description" content="Make an animated GIF from your images for free. Upload frames, set speed and size, and download your GIF in seconds.">
+<meta name="keywords" content="animated gif maker, images to gif, make gif online free">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/animated-gif-maker.html">
+<meta property="og:title" content="Animated GIF Maker – Images to GIF Online Free">
+<meta property="og:description" content="Make an animated GIF from your images for free. Upload frames, set speed and size, and download your GIF in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/animated-gif-maker.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Animated GIF Maker – Images to GIF Online Free">
+<meta name="twitter:description" content="Make an animated GIF from your images for free. Upload frames, set speed and size, and download your GIF in seconds.">
+<meta name="pth-tool" content="Animated GIF Maker" data-href="/pixel-tools/tools/animated-gif-maker.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Animated GIF Maker","url":"https://huain12.github.io/pixel-tools/tools/animated-gif-maker.html","applicationCategory":"Image Format Tools","operatingSystem":"Any","description":"Make an animated GIF from your images for free. Upload frames, set speed and size, and download your GIF in seconds.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Format Tools","item":"https://huain12.github.io/pixel-tools/categories/image-format-tools.html"},{"@type":"ListItem","position":3,"name":"Animated GIF Maker","item":"https://huain12.github.io/pixel-tools/tools/animated-gif-maker.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-format-tools.html">Image Format Tools</a> &raquo; Animated GIF Maker</nav>
+<h1>Animated GIF Maker</h1>
+<p class="page-intro">Turn your images into a real animated GIF. Add frames in order, set the speed and size, and download the finished GIF.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="files">Upload images (2 or more — they become the frames, in order)</label>
+<input type="file" id="files" accept="image/*" multiple></div>
+<div id="err"></div>
+<div id="frames"></div>
+<div class="row">
+<div class="field"><label for="delay">Frame delay (ms)</label>
+<input type="number" id="delay" min="20" max="5000" value="500"></div>
+<div class="field"><label for="size">GIF width (px)</label>
+<select id="size"><option value="320">320</option><option value="480" selected>480</option><option value="640">640</option><option value="800">800</option></select></div>
+<div class="field"><label for="quality">Quality (lower = better)</label>
+<select id="quality"><option value="10" selected>10 — best</option><option value="15">15</option><option value="20">20 — smaller file</option></select></div></div>
+<div class="row"><button class="btn btn-primary" id="make" type="button">Create GIF</button>
+<button class="btn" id="dl" type="button" disabled>Download GIF</button>
+<button class="btn" id="clear" type="button">Clear all frames</button></div>
+<div class="progress-bar" id="prog" style="display:none;margin-top:12px"><div id="progfill" style="width:0%"></div></div>
+<p class="hint" id="status"></p>
+<div id="preview" style="display:none;margin-top:12px"><p class="hint">Your GIF</p><img id="gifimg" alt="Generated animated GIF" style="max-width:100%;border-radius:8px"></div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload two or more images — they become the frames in the order you pick them.</li><li>Reorder frames with the up/down buttons or remove any frame.</li><li>Set the frame delay, width and quality.</li><li>Click “Create GIF” and download the finished animation.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How many frames can I add?</h3><p>Up to 50 frames. Very large frames are scaled to the width you choose, so the GIF stays a reasonable size.</p></div>
+<div class="faq-item"><h3>Why does creating the GIF take a few seconds?</h3><p>Each frame is colour-quantised in your browser by the gif.js encoder. More frames and larger widths take longer.</p></div>
+<div class="faq-item"><h3>Does the GIF loop forever?</h3><p>Yes. The GIF is set to loop endlessly, like a normal animated GIF.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="gif-frame-extractor.html">GIF Frame Extractor</a><a href="apng-maker.html">APNG Maker</a><a href="image-slideshow-video-maker.html">Image Slideshow Video Maker</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script src="../js/vendor/gif.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var frames = [], gifBlob = null, gifUrl = null;
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  function renderList() {
+    var box = $("frames"); box.innerHTML = "";
+    frames.forEach(function (fr, i) {
+      var row = document.createElement("div");
+      row.className = "row"; row.style.alignItems = "center"; row.style.marginBottom = "8px";
+      var im = document.createElement("img");
+      im.src = fr.url; im.alt = "Frame " + (i + 1); im.style.width = "72px"; im.style.height = "72px"; im.style.objectFit = "cover"; im.style.borderRadius = "6px";
+      var lab = document.createElement("span"); lab.textContent = "Frame " + (i + 1) + " — " + fr.img.naturalWidth + "×" + fr.img.naturalHeight;
+      var up = document.createElement("button"); up.type = "button"; up.className = "btn btn-small"; up.textContent = "↑";
+      up.disabled = i === 0;
+      up.addEventListener("click", function () { var t = frames[i - 1]; frames[i - 1] = frames[i]; frames[i] = t; renderList(); });
+      var dn = document.createElement("button"); dn.type = "button"; dn.className = "btn btn-small"; dn.textContent = "↓";
+      dn.disabled = i === frames.length - 1;
+      dn.addEventListener("click", function () { var t = frames[i + 1]; frames[i + 1] = frames[i]; frames[i] = t; renderList(); });
+      var rm = document.createElement("button"); rm.type = "button"; rm.className = "btn btn-small"; rm.textContent = "Remove";
+      rm.addEventListener("click", function () { URL.revokeObjectURL(fr.url); frames.splice(i, 1); renderList(); });
+      row.appendChild(im); row.appendChild(lab); row.appendChild(up); row.appendChild(dn); row.appendChild(rm);
+      box.appendChild(row);
+    });
+    $("status").textContent = frames.length ? frames.length + " frame(s) ready." : "";
+  }
+  $("files").addEventListener("change", function () {
+    var list = this.files; if (!list || !list.length) return;
+    err("");
+    var pending = 0;
+    for (var k = 0; k < list.length; k++) {
+      (function (f) {
+        if (!f.type || f.type.indexOf("image/") !== 0) { err("Only image files can be used as frames."); return; }
+        if (frames.length + pending >= 50) { err("Maximum 50 frames."); return; }
+        pending++;
+        var url = URL.createObjectURL(f);
+        var im = new Image();
+        im.onload = function () { frames.push({ img: im, url: url }); pending--; renderList(); };
+        im.onerror = function () { pending--; err("One file could not be read as an image."); URL.revokeObjectURL(url); };
+        im.src = url;
+      })(list[k]);
+    }
+    this.value = "";
+  });
+  $("clear").addEventListener("click", function () {
+    frames.forEach(function (fr) { URL.revokeObjectURL(fr.url); });
+    frames = []; renderList();
+    if (gifUrl) { URL.revokeObjectURL(gifUrl); gifUrl = null; }
+    gifBlob = null; $("dl").disabled = true; $("preview").style.display = "none";
+  });
+  $("make").addEventListener("click", function () {
+    if (frames.length < 2) { err("Add at least 2 images to make a GIF."); return; }
+    if (typeof GIF === "undefined") { err("The GIF encoder failed to load. Please reload the page and try again."); return; }
+    err("");
+    var delay = Math.max(20, Math.min(5000, parseInt($("delay").value, 10) || 500));
+    var width = parseInt($("size").value, 10), quality = parseInt($("quality").value, 10);
+    var first = frames[0].img;
+    var height = Math.max(2, Math.round(first.naturalHeight * (width / first.naturalWidth)));
+    if (height % 2) height += 1;
+    var gif = new GIF({ workers: 2, quality: quality, width: width, height: height, workerScript: "../js/vendor/gif.worker.js", repeat: 0 });
+    frames.forEach(function (fr) {
+      var c = document.createElement("canvas"); c.width = width; c.height = height;
+      var cctx = c.getContext("2d");
+      cctx.fillStyle = "#ffffff"; cctx.fillRect(0, 0, width, height);
+      var s = Math.min(width / fr.img.naturalWidth, height / fr.img.naturalHeight);
+      var dw = Math.round(fr.img.naturalWidth * s), dh = Math.round(fr.img.naturalHeight * s);
+      cctx.drawImage(fr.img, Math.round((width - dw) / 2), Math.round((height - dh) / 2), dw, dh);
+      gif.addFrame(c, { delay: delay, copy: true });
+    });
+    $("prog").style.display = "block";
+    $("status").textContent = "Encoding GIF…";
+    gif.on("progress", function (p) { $("progfill").style.width = Math.round(p * 100) + "%"; });
+    gif.on("finished", function (blob) {
+      gifBlob = blob;
+      if (gifUrl) URL.revokeObjectURL(gifUrl);
+      gifUrl = URL.createObjectURL(blob);
+      $("gifimg").src = gifUrl;
+      $("preview").style.display = "block";
+      $("dl").disabled = false;
+      $("status").textContent = "Done — " + (blob.size / 1024).toFixed(1) + " KB, " + width + "×" + height + ", " + frames.length + " frames.";
+      $("prog").style.display = "none";
+    });
+    gif.on("abort", function () { err("GIF creation was stopped."); $("prog").style.display = "none"; });
+    try { gif.render(); } catch (e) { err("Could not create the GIF: " + e.message); $("prog").style.display = "none"; }
+  });
+  $("dl").addEventListener("click", function () {
+    if (!gifBlob) return;
+    var a = document.createElement("a");
+    a.href = gifUrl; a.download = "animated.gif";
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Compare Tool – Before After Slider Free</title>
+<meta name="description" content="Compare two images with a draggable slider for free. Upload a before and after photo and download the comparison.">
+<meta name="keywords" content="compare images slider, before after image comparison, image compare tool">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-compare-tool.html">
+<meta property="og:title" content="Image Compare Tool – Before After Slider Free">
+<meta property="og:description" content="Compare two images with a draggable slider for free. Upload a before and after photo and download the comparison.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-compare-tool.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image Compare Tool – Before After Slider Free">
+<meta name="twitter:description" content="Compare two images with a draggable slider for free. Upload a before and after photo and download the comparison.">
+<meta name="pth-tool" content="Image Compare Tool" data-href="/pixel-tools/tools/image-compare-tool.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Compare Tool","url":"https://huain12.github.io/pixel-tools/tools/image-compare-tool.html","applicationCategory":"Advanced Image Utilities","operatingSystem":"Any","description":"Compare two images with a draggable slider for free. Upload a before and after photo and download the comparison.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Advanced Image Utilities","item":"https://huain12.github.io/pixel-tools/categories/advanced-image-utilities.html"},{"@type":"ListItem","position":3,"name":"Image Compare Tool","item":"https://huain12.github.io/pixel-tools/tools/image-compare-tool.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a> &raquo; Image Compare Tool</nav>
+<h1>Image Compare Tool</h1>
+<p class="page-intro">Compare two images with a draggable slider.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<style>
+.compare-box{position:relative;overflow:hidden;border:1px solid var(--border,#ccc);border-radius:8px;max-width:100%;margin:0 auto;user-select:none;touch-action:none;}
+.compare-box img{display:block;width:100%;height:auto;}
+.compare-top{position:absolute;inset:0;overflow:hidden;}
+.compare-top img{width:100%;height:100%;object-fit:cover;}
+.compare-handle{position:absolute;top:0;bottom:0;width:3px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.6);cursor:ew-resize;}
+.compare-handle::after{content:'\2194';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#111;border-radius:50%;width:38px;height:38px;line-height:38px;text-align:center;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.4);}
+.compare-tag{position:absolute;top:10px;padding:4px 10px;border-radius:4px;background:rgba(0,0,0,.65);color:#fff;font-size:13px;font-weight:bold;}
+.compare-tag.before{left:10px;}
+.compare-tag.after{right:10px;}
+</style>
+<div class="grid-2">
+<div>
+<div class="field"><label for="cp-before">Before image</label><input id="cp-before" type="file" accept="image/*"></div>
+<div class="field"><label for="cp-after">After image</label><input id="cp-after" type="file" accept="image/*"></div>
+<div class="field"><label for="cp-pos">Slider position (%)</label><input id="cp-pos" type="range" min="0" max="100" value="50"><span id="cp-posval">50%</span></div>
+<div class="row"><button class="btn btn-primary" id="cp-dl" type="button" disabled>Download comparison</button></div>
+<p class="alert" id="cp-msg" hidden></p>
+<p class="note">Drag the white handle left and right to compare. The download saves the exact view you see — before on the left, after on the right, with a divider line.</p>
+</div>
+<div>
+<div class="compare-box" id="cp-box" hidden>
+<img id="cp-img-after" alt="After image">
+<div class="compare-top" id="cp-top"><img id="cp-img-before" alt="Before image"></div>
+<div class="compare-handle" id="cp-handle" style="left:50%;"></div>
+<span class="compare-tag before">Before</span><span class="compare-tag after">After</span>
+</div>
+<div class="canvas-wrap" id="cp-empty"><p class="note">Upload a before and an after image to start comparing.</p></div>
+</div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload the before image and the after image.</li><li>Drag the white handle (or move the slider) to wipe between the two.</li><li>Click Download comparison to save the split view as a PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Do the images need to be the same size?</h3><p>No — the after image sets the frame and the before image is fitted to the same frame. For the fairest comparison, use two photos taken from the same spot.</p></div><div class="faq-item"><h3>What does the download contain?</h3><p>One PNG showing the before image on the left and the after image on the right, split exactly where your slider is, with Before/After labels.</p></div><div class="faq-item"><h3>Can I compare more than two images?</h3><p>This tool compares two at a time. Compare a third image by uploading it as the new before or after.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="collage-maker.html"><span class="tool-icon">🖼️</span><strong>Collage Maker</strong><span>Create amazing photo collages in minutes.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-splitter.html"><span class="tool-icon">✂️</span><strong>Image Splitter</strong><span>Split one image into equal tiles or parts.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="qr-code-reader.html"><span class="tool-icon">📷</span><strong>QR Code Reader</strong><span>Read QR codes from any image you upload.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var beforeImg=null,afterImg=null,pos=50;
+function updateSlider(){
+  var box=$('cp-box');
+  if(!beforeImg||!afterImg)return;
+  $('cp-top').style.width=pos+'%';
+  $('cp-handle').style.left=pos+'%';
+  $('cp-pos').value=pos;
+  $('cp-posval').textContent=pos+'%';
+}
+function checkReady(){
+  if(beforeImg&&afterImg){
+    $('cp-box').hidden=false;$('cp-empty').hidden=true;$('cp-dl').disabled=false;
+    updateSlider();
+  }
+}
+function setFromInput(file,which){
+  loadImageFile(file).then(function(im){
+    if(which==='before'){beforeImg=im;$('cp-img-before').src=im.src;}
+    else{afterImg=im;$('cp-img-after').src=im.src;}
+    hideMsg($('cp-msg'));
+    checkReady();
+  }).catch(function(e){showMsg($('cp-msg'),e.message,false);});
+}
+$('cp-before').addEventListener('change',function(){if(this.files[0])setFromInput(this.files[0],'before');});
+$('cp-after').addEventListener('change',function(){if(this.files[0])setFromInput(this.files[0],'after');});
+$('cp-pos').addEventListener('input',function(){pos=parseInt(this.value,10);updateSlider();});
+(function(){
+  var box=$('cp-box'),dragging=false;
+  function fromEvent(e){
+    var r=box.getBoundingClientRect();
+    var x=(e.touches?e.touches[0].clientX:e.clientX)-r.left;
+    pos=Math.max(0,Math.min(100,Math.round(x/r.width*100)));
+    updateSlider();
+  }
+  box.addEventListener('pointerdown',function(e){dragging=true;box.setPointerCapture(e.pointerId);fromEvent(e);});
+  box.addEventListener('pointermove',function(e){if(dragging)fromEvent(e);});
+  box.addEventListener('pointerup',function(){dragging=false;});
+  box.addEventListener('pointercancel',function(){dragging=false;});
+})();
+$('cp-dl').addEventListener('click',function(){
+  if(!beforeImg||!afterImg){showMsg($('cp-msg'),'Please upload both images first.',false);return;}
+  var W=afterImg.naturalWidth,H=afterImg.naturalHeight;
+  var s=Math.min(1,1600/W);
+  var w=Math.max(1,Math.round(W*s)),h=Math.max(1,Math.round(H*s));
+  var c=document.createElement('canvas');c.width=w;c.height=h;
+  var cx=c.getContext('2d');
+  drawCover(cx,afterImg,0,0,w,h);
+  cx.save();cx.beginPath();cx.rect(0,0,Math.round(w*pos/100),h);cx.clip();
+  drawCover(cx,beforeImg,0,0,w,h);cx.restore();
+  cx.fillStyle='#ffffff';cx.fillRect(Math.round(w*pos/100)-2,0,4,h);
+  cx.font='bold '+Math.max(16,Math.round(h*0.035))+'px Arial';
+  function tag(txt,tx){var tw=cx.measureText(txt).width+20;cx.fillStyle='rgba(0,0,0,0.65)';cx.fillRect(tx,12,tw,Math.max(16,Math.round(h*0.035))+16);cx.fillStyle='#ffffff';cx.textBaseline='middle';cx.fillText(txt,tx+10,12+(Math.max(16,Math.round(h*0.035))+16)/2);}
+  tag('Before',12);
+  var aw=cx.measureText('After').width+20;tag('After',w-aw-12);
+  downloadCanvas(c,'comparison.png');
+  showMsg($('cp-msg'),'Comparison downloaded.',true);
+});
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

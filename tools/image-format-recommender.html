@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Image Format Finder – JPEG PNG WebP Guide</title>
+<meta name="description" content="Find the best image format for your picture for free. We analyse your image and recommend JPEG, PNG or WebP for your use case.">
+<meta name="keywords" content="best image format, jpeg vs png vs webp, image format guide">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-format-recommender.html">
+<meta property="og:title" content="Best Image Format Finder – JPEG PNG WebP Guide">
+<meta property="og:description" content="Find the best image format for your picture for free. We analyse your image and recommend JPEG, PNG or WebP for your use case.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-format-recommender.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Best Image Format Finder – JPEG PNG WebP Guide">
+<meta name="twitter:description" content="Find the best image format for your picture for free. We analyse your image and recommend JPEG, PNG or WebP for your use case.">
+<meta name="pth-tool" content="Image Format Recommender" data-href="/pixel-tools/tools/image-format-recommender.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Format Recommender","url":"https://huain12.github.io/pixel-tools/tools/image-format-recommender.html","applicationCategory":"Image Optimization","operatingSystem":"Any","description":"Find the best image format for your picture for free. We analyse your image and recommend JPEG, PNG or WebP for your use case.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Optimization","item":"https://huain12.github.io/pixel-tools/categories/image-optimization.html"},{"@type":"ListItem","position":3,"name":"Image Format Recommender","item":"https://huain12.github.io/pixel-tools/tools/image-format-recommender.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-optimization.html">Image Optimization</a> &raquo; Image Format Recommender</nav>
+<h1>Image Format Recommender</h1>
+<p class="page-intro">Not sure whether to save as JPEG, PNG or WebP? Upload your image and get a real recommendation based on transparency, colours and actual file sizes.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="row"><button class="btn btn-primary" id="go-btn" type="button" disabled>Analyse image</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download recommended format</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<div class="output hidden" id="out">
+<div class="stat-grid" id="stats"></div>
+<h3>Recommendation</h3>
+<div id="rec"></div>
+<h3>Actual encoded sizes (measured in your browser)</h3>
+<div id="sizes"></div>
+</div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload the picture you are unsure how to save — a photo, a logo, a screenshot, anything.</li><li>Click Analyse image. The tool checks transparency, colour count and detail level.</li><li>Read the recommendation and the real encoded sizes for JPEG, PNG and WebP.</li><li>Download the image in the recommended format.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Why is WebP often recommended?</h3><p>WebP compresses photos smaller than JPEG and keeps transparency like PNG, so it wins on size for most images. The only downside is older browsers that do not support it.</p></div><div class="faq-item"><h3>When should I still use JPEG?</h3><p>When you need maximum compatibility — every browser, editor and device opens JPEG. For photos without transparency it is the safe choice.</p></div><div class="faq-item"><h3>When is PNG the right answer?</h3><p>For graphics, logos, screenshots and anything with sharp text or flat colours. PNG is lossless, so edges stay perfectly crisp.</p></div><div class="faq-item"><h3>Are the sizes shown real?</h3><p>Yes. Your image is actually encoded as JPEG, PNG and WebP in your browser and the real byte sizes are shown — nothing is estimated.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-dpi-changer.html"><span class="tool-icon">🖨️</span><span class="cat">Image Optimization</span><strong>Image DPI Changer</strong><span>Change the DPI of your image for print or web.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="srcset-generator.html"><span class="tool-icon">📱</span><span class="cat">Image Optimization</span><strong>Srcset Generator</strong><span>Generate responsive srcset code for your images.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-metadata-remover.html"><span class="tool-icon">🔒</span><span class="cat">Image Optimization</span><strong>Image Metadata Remover</strong><span>Strip EXIF and GPS data from your images before sharing.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), goBtn = document.getElementById('go-btn'),
+    dlBtn = document.getElementById('dl-btn'), alertEl = document.getElementById('alert'),
+    outEl = document.getElementById('out'), statsEl = document.getElementById('stats'),
+    recEl = document.getElementById('rec'), sizesEl = document.getElementById('sizes');
+  var img = null, file = null, rec = null, recBlob = null, recExt = 'jpg';
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function fmtBytes(n) {
+    if (n < 1024) return n + ' B';
+    if (n < 1048576) return (n / 1024).toFixed(1) + ' KB';
+    return (n / 1048576).toFixed(2) + ' MB';
+  }
+  fileEl.addEventListener('change', function () {
+    file = fileEl.files[0];
+    if (!file) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr();
+    var url = URL.createObjectURL(file), im = new Image();
+    im.onload = function () { img = im; goBtn.disabled = false; URL.revokeObjectURL(url); };
+    im.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    im.src = url;
+  });
+  function encode(canvas, mime, q) {
+    return new Promise(function (res) {
+      canvas.toBlob(function (b) { res(b); }, mime, q);
+    });
+  }
+  goBtn.addEventListener('click', function () {
+    if (!img || !file) return;
+    var c = document.createElement('canvas');
+    c.width = img.width; c.height = img.height;
+    var cx = c.getContext('2d');
+    cx.drawImage(img, 0, 0);
+    var d;
+    try { d = cx.getImageData(0, 0, c.width, c.height).data; }
+    catch (e) { showErr('This image could not be analysed (it may be too large for this browser).'); return; }
+    var step = Math.max(1, Math.floor((c.width * c.height) / 200000));
+    var transparent = false, colors = {}, edgeSum = 0, edgeN = 0;
+    var lum = new Float32Array(c.width * c.height);
+    var sampled = 0;
+    for (var i = 0; i < d.length; i += 4 * step) {
+      if (d[i + 3] < 250) transparent = true;
+      var key = ((d[i] >> 4) << 8) | ((d[i + 1] >> 4) << 4) | (d[i + 2] >> 4);
+      colors[key] = 1;
+      var p = i / 4;
+      lum[p] = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+      sampled++;
+    }
+    var unique = Object.keys(colors).length;
+    // edge strength on a downscaled luminance grid
+    var sw = Math.min(100, c.width), sh = Math.round(sw * c.height / c.width) || 1;
+    var sc = document.createElement('canvas');
+    sc.width = sw; sc.height = sh;
+    var sx = sc.getContext('2d');
+    sx.drawImage(img, 0, 0, sw, sh);
+    var sd = sx.getImageData(0, 0, sw, sh).data;
+    for (var y = 1; y < sh - 1; y++) {
+      for (var x = 1; x < sw - 1; x++) {
+        var idx = (y * sw + x) * 4;
+        var gx = sd[idx + 4] - sd[idx - 4];
+        var gy = sd[idx + sw * 4] - sd[idx - sw * 4];
+        edgeSum += Math.abs(gx) + Math.abs(gy); edgeN++;
+      }
+    }
+    var edgeAvg = edgeN ? edgeSum / edgeN : 0;
+    var isGraphic = unique < 900 && edgeAvg < 22;
+    var isPhoto = unique > 3000 || edgeAvg > 35;
+    var reasons = [];
+    var pick, pickName, pickExt, pickMime;
+    if (transparent) {
+      pick = 'webp'; pickName = 'WebP'; pickExt = 'webp'; pickMime = 'image/webp';
+      reasons.push('Your image has transparent pixels — JPEG cannot store transparency, so it is ruled out.');
+      reasons.push('WebP keeps the transparency and is usually much smaller than PNG.');
+    } else if (isGraphic) {
+      pick = 'png'; pickName = 'PNG'; pickExt = 'png'; pickMime = 'image/png';
+      reasons.push('Only about ' + unique.toLocaleString() + ' distinct colours (sampled) — this looks like a graphic, logo or screenshot, not a photo.');
+      reasons.push('PNG is lossless, so flat colours and sharp text edges stay crisp.');
+      reasons.push('WebP is a close second and usually smaller — check the measured sizes below.');
+    } else if (isPhoto) {
+      pick = 'webp'; pickName = 'WebP'; pickExt = 'webp'; pickMime = 'image/webp';
+      reasons.push('Many distinct colours (' + unique.toLocaleString() + ' sampled) and lots of detail — this looks like a photograph.');
+      reasons.push('WebP gives photo quality at a smaller size than JPEG; use JPEG only if you need maximum compatibility.');
+    } else {
+      pick = 'webp'; pickName = 'WebP'; pickExt = 'webp'; pickMime = 'image/webp';
+      reasons.push('A mixed image — WebP handles both photos and graphics well, and the measured sizes below confirm it.');
+    }
+    rec = { pick: pick, name: pickName, ext: pickExt, mime: pickMime };
+    statsEl.innerHTML =
+      '<div class="stat"><strong>Dimensions</strong><span>' + img.width + ' x ' + img.height + '</span></div>' +
+      '<div class="stat"><strong>Original file</strong><span>' + fmtBytes(file.size) + ' (' + file.type.replace('image/', '').toUpperCase() + ')</span></div>' +
+      '<div class="stat"><strong>Transparency</strong><span>' + (transparent ? 'Yes' : 'No') + '</span></div>' +
+      '<div class="stat"><strong>Distinct colours (sampled)</strong><span>' + unique.toLocaleString() + '</span></div>' +
+      '<div class="stat"><strong>Detail level</strong><span>' + (isPhoto ? 'High (photo-like)' : isGraphic ? 'Low (graphic-like)' : 'Medium') + '</span></div>' +
+      '<div class="stat"><strong>Image type</strong><span>' + (transparent ? 'Transparent' : isGraphic ? 'Graphic / logo' : isPhoto ? 'Photograph' : 'Mixed') + '</span></div>';
+    recEl.innerHTML = '<p><strong>Recommended format: ' + pickName + '</strong></p><ul>' +
+      reasons.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul>';
+    outEl.classList.remove('hidden');
+    sizesEl.innerHTML = '<p>Encoding each format — please wait a moment…</p>';
+    Promise.all([
+      encode(c, 'image/jpeg', 0.85),
+      encode(c, 'image/png'),
+      encode(c, 'image/webp', 0.85)
+    ]).then(function (blobs) {
+      var labels = [['JPEG (quality 85)', blobs[0]], ['PNG (lossless)', blobs[1]], ['WebP (quality 85)', blobs[2]]];
+      var rows = labels.map(function (l) {
+        var ok = !!l[1];
+        return '<tr><td>' + l[0] + '</td><td>' + (ok ? fmtBytes(l[1].size) : 'Not supported by this browser') + '</td><td>' +
+          (ok ? Math.round(100 * (1 - l[1].size / file.size)) + '% vs original' : '—') + '</td></tr>';
+      }).join('');
+      sizesEl.innerHTML = '<table class="meta-table"><tr><th>Format</th><th>Encoded size</th><th>Change</th></tr>' + rows + '</table>' +
+        '<p class="hint">Sizes are measured by actually encoding your image in this browser — not estimated. WebP is not supported in very old browsers; if it shows as unsupported, JPEG is the safe fallback.</p>';
+      var map = { jpeg: blobs[0], png: blobs[1], webp: blobs[2] };
+      recBlob = map[rec.pick];
+      dlBtn.disabled = !recBlob;
+      if (recBlob) recExt = rec.ext;
+    });
+  });
+  dlBtn.addEventListener('click', function () {
+    if (!recBlob || !file) return;
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(recBlob);
+    a.download = file.name.replace(/\.[^.]+$/, '') + '-' + rec.pick + '.' + recExt;
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

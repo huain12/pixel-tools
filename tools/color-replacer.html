@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Replace Color in Image – Color Changer Online Free</title>
+<meta name="description" content="Replace one colour in your image with another for free. Pick the colour to change, set tolerance, and download the result.">
+<meta name="keywords" content="replace color in image, color replacer tool, change image color">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/color-replacer.html">
+<meta property="og:title" content="Replace Color in Image – Color Changer Online Free">
+<meta property="og:description" content="Replace one colour in your image with another for free. Pick the colour to change, set tolerance, and download the result.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/color-replacer.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Replace Color in Image – Color Changer Online Free">
+<meta name="twitter:description" content="Replace one colour in your image with another for free. Pick the colour to change, set tolerance, and download the result.">
+<meta name="pth-tool" content="Color Replacer" data-href="/pixel-tools/tools/color-replacer.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Color Replacer","url":"https://huain12.github.io/pixel-tools/tools/color-replacer.html","applicationCategory":"Image Color Tools","operatingSystem":"Any","description":"Replace one colour in your image with another for free. Pick the colour to change, set tolerance, and download the result.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Color Tools","item":"https://huain12.github.io/pixel-tools/categories/image-color-tools.html"},{"@type":"ListItem","position":3,"name":"Color Replacer","item":"https://huain12.github.io/pixel-tools/tools/color-replacer.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-color-tools.html">Image Color Tools</a> &raquo; Color Replacer</nav>
+<h1>Color Replacer</h1>
+<p class="page-intro">Swap one colour for another across your whole image. Click the colour on the photo (or pick it), set how close a match counts, and choose the replacement.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="file">Upload an image</label>
+<input type="file" id="file" accept="image/*"></div>
+<div id="err"></div>
+<div class="row">
+<div class="field"><label for="target">Colour to replace (click the image, or pick)</label>
+<input type="color" id="target" value="#ff0000"> <span id="targethex">#ff0000</span></div>
+<div class="field"><label for="repl">Replacement colour</label>
+<input type="color" id="repl" value="#00aaff"> <span id="replhex">#00aaff</span></div>
+<div class="field"><label for="tol">Tolerance: <span id="tolv">30</span></label>
+<input type="range" id="tol" min="0" max="150" value="30"></div></div>
+<div class="row"><button class="btn btn-primary" id="apply" type="button" disabled>Replace colour</button>
+<button class="btn" id="reset" type="button" disabled>Start over</button>
+<button class="btn" id="dl" type="button" disabled>Download PNG</button></div>
+<p class="hint" id="stat"></p>
+<div class="grid-2"><div><p class="hint">Original — click a colour to select it</p><canvas id="orig" style="max-width:100%;border:1px solid var(--border);border-radius:8px;cursor:crosshair"></canvas></div>
+<div><p class="hint">Result</p><canvas id="cv" style="max-width:100%;border:1px solid var(--border);border-radius:8px"></canvas></div></div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload any image (JPG, PNG or WebP).</li><li>Click the colour on the photo you want to change, or pick it manually.</li><li>Choose the replacement colour and the tolerance.</li><li>Click “Replace colour”, check the result, and download the PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What does tolerance do?</h3><p>It decides how close a pixel must be to the target colour to be replaced. Low values change only near-exact matches; high values catch shades and gradients too.</p></div>
+<div class="faq-item"><h3>Can I replace a colour with transparency?</h3><p>No — this tool replaces one solid colour with another solid colour. For transparency, use the background remover tools.</p></div>
+<div class="faq-item"><h3>Why did some similar areas stay unchanged?</h3><p>Raise the tolerance a little and try again. JPEG compression creates many near-shades of one colour.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="image-color-picker.html">Image Color Picker</a><a href="hue-saturation-editor.html">Hue Saturation Editor</a><a href="invert-colors-tool.html">Invert Colors Tool</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var orig = $("orig"), octx = orig.getContext("2d"), cv = $("cv"), ctx = cv.getContext("2d");
+  var img = null, fname = "image", origData = null;
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  function hexToRgb(h) { return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; }
+  function rgbToHex(r, g, b) { function h(n) { var s = n.toString(16); return s.length === 1 ? "0" + s : s; } return "#" + h(r) + h(g) + h(b); }
+  function replace() {
+    if (!img || !origData) return;
+    var t = hexToRgb($("target").value), rp = hexToRgb($("repl").value), tol = parseInt($("tol").value, 10);
+    var d = new ImageData(new Uint8ClampedArray(origData.data), origData.width, origData.height);
+    var px = d.data, changed = 0;
+    for (var i = 0; i < px.length; i += 4) {
+      var dr = px[i] - t[0], dg = px[i + 1] - t[1], db = px[i + 2] - t[2];
+      if (Math.sqrt(dr * dr + dg * dg + db * db) <= tol) { px[i] = rp[0]; px[i + 1] = rp[1]; px[i + 2] = rp[2]; changed++; }
+    }
+    ctx.putImageData(d, 0, 0);
+    $("stat").textContent = changed.toLocaleString() + " pixels replaced (" + (100 * changed / (px.length / 4)).toFixed(1) + "% of the image).";
+  }
+  $("file").addEventListener("change", function () {
+    var f = this.files && this.files[0]; if (!f) return;
+    if (!f.type || f.type.indexOf("image/") !== 0) { err("Please choose an image file."); return; }
+    err(""); fname = f.name.replace(/\.[^.]+$/, "") || "image";
+    var url = URL.createObjectURL(f);
+    var im = new Image();
+    im.onload = function () {
+      img = im;
+      orig.width = cv.width = im.naturalWidth; orig.height = cv.height = im.naturalHeight;
+      octx.drawImage(im, 0, 0); ctx.drawImage(im, 0, 0);
+      origData = octx.getImageData(0, 0, orig.width, orig.height);
+      $("apply").disabled = false; $("reset").disabled = false; $("dl").disabled = false;
+      $("stat").textContent = "";
+      URL.revokeObjectURL(url);
+    };
+    im.onerror = function () { err("That file could not be read as an image."); URL.revokeObjectURL(url); };
+    im.src = url;
+  });
+  orig.addEventListener("click", function (e) {
+    if (!img) return;
+    var r = orig.getBoundingClientRect();
+    var px = Math.floor((e.clientX - r.left) * (orig.width / r.width));
+    var py = Math.floor((e.clientY - r.top) * (orig.height / r.height));
+    var d = octx.getImageData(px, py, 1, 1).data;
+    var h = rgbToHex(d[0], d[1], d[2]);
+    $("target").value = h; $("targethex").textContent = h;
+  });
+  $("target").addEventListener("input", function () { $("targethex").textContent = this.value; });
+  $("repl").addEventListener("input", function () { $("replhex").textContent = this.value; });
+  $("tol").addEventListener("input", function () { $("tolv").textContent = this.value; });
+  $("apply").addEventListener("click", function () { if (!img) { err("Upload an image first."); return; } replace(); });
+  $("reset").addEventListener("click", function () { if (!img) return; ctx.drawImage(img, 0, 0); $("stat").textContent = ""; });
+  $("dl").addEventListener("click", function () {
+    if (!img) { err("Upload an image first."); return; }
+    cv.toBlob(function (blob) {
+      if (!blob) { err("Could not create the download file."); return; }
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = fname + "-recolored.png";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    }, "image/png");
+  });
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

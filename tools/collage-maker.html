@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collage Maker – Create Photo Collages Online Free</title>
+<meta name="description" content="Create photo collages for free. Pick a grid layout, add your photos, adjust spacing, and download your collage.">
+<meta name="keywords" content="collage maker online, photo collage creator, make collage free">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/collage-maker.html">
+<meta property="og:title" content="Collage Maker – Create Photo Collages Online Free">
+<meta property="og:description" content="Create photo collages for free. Pick a grid layout, add your photos, adjust spacing, and download your collage.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/collage-maker.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Collage Maker – Create Photo Collages Online Free">
+<meta name="twitter:description" content="Create photo collages for free. Pick a grid layout, add your photos, adjust spacing, and download your collage.">
+<meta name="pth-tool" content="Collage Maker" data-href="/pixel-tools/tools/collage-maker.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Collage Maker","url":"https://huain12.github.io/pixel-tools/tools/collage-maker.html","applicationCategory":"Advanced Image Utilities","operatingSystem":"Any","description":"Create photo collages for free. Pick a grid layout, add your photos, adjust spacing, and download your collage.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Advanced Image Utilities","item":"https://huain12.github.io/pixel-tools/categories/advanced-image-utilities.html"},{"@type":"ListItem","position":3,"name":"Collage Maker","item":"https://huain12.github.io/pixel-tools/tools/collage-maker.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a> &raquo; Collage Maker</nav>
+<h1>Collage Maker</h1>
+<p class="page-intro">Create amazing photo collages in minutes.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="cm-files">Upload photos (2–9)</label><input id="cm-files" type="file" accept="image/*" multiple></div>
+<div class="field"><label for="cm-layout">Grid layout</label><select id="cm-layout">
+<option value="2x2">2 × 2 (4 photos)</option><option value="3x3">3 × 3 (9 photos)</option><option value="1x2">1 row × 2</option><option value="2x1">2 rows × 1</option><option value="1x3">1 row × 3</option><option value="3x1">3 rows × 1</option><option value="2x3">2 rows × 3</option><option value="3x2">3 rows × 2</option>
+</select></div>
+<div class="row">
+<div class="field"><label for="cm-gap">Spacing (px)</label><input id="cm-gap" type="number" value="10" min="0" max="60"></div>
+<div class="field"><label for="cm-border">Border / spacing colour</label><input id="cm-border" type="color" value="#ffffff"></div>
+</div>
+<div class="field"><label for="cm-size">Output size</label><select id="cm-size"><option value="1200">1200 × 1200</option><option value="1600">1600 × 1600</option><option value="800">800 × 800</option></select></div>
+<div class="row"><button class="btn btn-primary" id="cm-make" type="button">Build collage</button>
+<button class="btn btn-secondary" id="cm-dl" type="button" disabled>Download collage</button></div>
+<button class="btn btn-secondary" id="cm-clear" type="button">Remove all photos</button>
+<p class="alert" id="cm-msg" hidden></p>
+<div id="cm-list" class="result-list"></div>
+</div>
+<div><div class="canvas-wrap"><canvas id="cm-canvas" width="1200" height="1200" style="max-width:100%;height:auto;"></canvas></div>
+<p class="note">Photos are fitted to their cells (cropped to fill, never stretched). Extra cells stay as the border colour.</p></div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload 2 to 9 photos.</li><li>Pick a grid layout, spacing and output size.</li><li>Click Build collage, then download the finished PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How many photos can I use?</h3><p>2 to 9. If you upload fewer photos than the grid has cells, the empty cells stay as the spacing colour.</p></div><div class="faq-item"><h3>Are my photos stretched?</h3><p>No. Each photo is cropped to fill its cell, keeping its proportions — the same way a photo frame works.</p></div><div class="faq-item"><h3>What size is the collage?</h3><p>Square — 800, 1200 or 1600 pixels on each side. Pick 1200 for social media and 1600 for printing.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-combiner.html"><span class="tool-icon">🧩</span><strong>Image Combiner</strong><span>Combine images side by side or stacked.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-splitter.html"><span class="tool-icon">✂️</span><strong>Image Splitter</strong><span>Split one image into equal tiles or parts.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-compare-tool.html"><span class="tool-icon">↔️</span><strong>Image Compare Tool</strong><span>Compare two images with a draggable slider.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var cv=$('cm-canvas'),ctx=cv.getContext('2d'),photos=[];
+function listPhotos(){
+  var list=$('cm-list');list.innerHTML='';
+  photos.forEach(function(p,i){
+    var row=document.createElement('div');
+    var span=document.createElement('span');span.textContent=(i+1)+'. '+p.name+' ('+p.img.naturalWidth+'×'+p.img.naturalHeight+')';
+    var btn=document.createElement('button');btn.type='button';btn.className='btn btn-small btn-secondary';btn.textContent='Remove';
+    btn.addEventListener('click',function(){photos.splice(i,1);listPhotos();render();});
+    row.appendChild(span);row.appendChild(btn);list.appendChild(row);
+  });
+}
+function render(){
+  var size=parseInt($('cm-size').value,10)||1200;
+  cv.width=size;cv.height=size;
+  var gap=Math.max(0,Math.min(60,parseInt($('cm-gap').value,10)||0));
+  ctx.fillStyle=$('cm-border').value;ctx.fillRect(0,0,size,size);
+  var parts=$('cm-layout').value.split('x');
+  var rows=parseInt(parts[0],10),cols=parseInt(parts[1],10);
+  var cw=(size-gap*(cols+1))/cols,ch=(size-gap*(rows+1))/rows;
+  if(!photos.length){ctx.fillStyle='#64748b';ctx.font='24px Arial';ctx.textAlign='center';ctx.fillText('Upload photos to build a collage',size/2,size/2);$('cm-dl').disabled=true;return;}
+  for(var r=0;r<rows;r++){for(var c=0;c<cols;c++){
+    var idx=r*cols+c;
+    if(idx>=photos.length)continue;
+    drawCover(ctx,photos[idx].img,gap+c*(cw+gap),gap+r*(ch+gap),cw,ch);
+  }}
+  $('cm-dl').disabled=false;
+}
+$('cm-files').addEventListener('change',function(){
+  var files=Array.prototype.slice.call(this.files);
+  if(photos.length+files.length>9){showMsg($('cm-msg'),'A collage holds at most 9 photos. Only the first '+(9-photos.length)+' were added.',false);}
+  var toAdd=files.slice(0,Math.max(0,9-photos.length));
+  var loaded=0;
+  toAdd.forEach(function(f){
+    loadImageFile(f).then(function(im){photos.push({name:f.name,img:im});loaded++;if(loaded===toAdd.length){listPhotos();render();}}).catch(function(){loaded++;});
+  });
+  this.value='';
+});
+$('cm-clear').addEventListener('click',function(){photos=[];listPhotos();render();showMsg($('cm-msg'),'All photos removed.',true);});
+['cm-layout','cm-gap','cm-border','cm-size'].forEach(function(id){$(id).addEventListener('input',render);$(id).addEventListener('change',render);});
+$('cm-make').addEventListener('click',function(){if(photos.length<2){showMsg($('cm-msg'),'Please upload at least 2 photos for a collage.',false);return;}render();showMsg($('cm-msg'),'Collage built from '+photos.length+' photos. Click Download collage to save it.',true);});
+$('cm-dl').addEventListener('click',function(){if(!photos.length)return;render();downloadCanvas(cv,'collage.png');});
+render();
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

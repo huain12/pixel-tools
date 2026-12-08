@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text to SVG Converter – Create SVG Text Free</title>
+<meta name="description" content="Turn text into SVG graphics for free. Pick a font, size and colour, then download your text as a scalable SVG file.">
+<meta name="keywords" content="text to svg, convert text to svg, svg text generator">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/text-to-svg-converter.html">
+<meta property="og:title" content="Text to SVG Converter – Create SVG Text Free">
+<meta property="og:description" content="Turn text into SVG graphics for free. Pick a font, size and colour, then download your text as a scalable SVG file.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/text-to-svg-converter.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Text to SVG Converter – Create SVG Text Free">
+<meta name="twitter:description" content="Turn text into SVG graphics for free. Pick a font, size and colour, then download your text as a scalable SVG file.">
+<meta name="pth-tool" content="Text to SVG Converter" data-href="/pixel-tools/tools/text-to-svg-converter.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Text to SVG Converter","url":"https://huain12.github.io/pixel-tools/tools/text-to-svg-converter.html","applicationCategory":"SVG Tools","operatingSystem":"Any","description":"Turn text into SVG graphics for free. Pick a font, size and colour, then download your text as a scalable SVG file.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"SVG Tools","item":"https://huain12.github.io/pixel-tools/categories/svg-tools.html"},{"@type":"ListItem","position":3,"name":"Text to SVG Converter","item":"https://huain12.github.io/pixel-tools/tools/text-to-svg-converter.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/svg-tools.html">SVG Tools</a> &raquo; Text to SVG Converter</nav>
+<h1>Text to SVG Converter</h1>
+<p class="page-intro">Turn any text into a crisp, scalable SVG graphic. Pick the font, size and colours, preview it live, and download the file.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="text">Your text</label>
+<input type="text" id="text" value="Pixel Tools Hub" maxlength="120"></div>
+<div class="row">
+<div class="field"><label for="font">Font</label>
+<select id="font"><option value="Arial, sans-serif">Arial</option><option value="Georgia, serif">Georgia</option><option value="'Times New Roman', serif">Times New Roman</option><option value="'Courier New', monospace">Courier New</option><option value="Verdana, sans-serif">Verdana</option><option value="Impact, sans-serif">Impact</option><option value="'Trebuchet MS', sans-serif">Trebuchet MS</option></select></div>
+<div class="field"><label for="size">Font size (px)</label>
+<input type="number" id="size" min="12" max="300" value="64"></div>
+<div class="field"><label for="color">Text colour</label>
+<input type="color" id="color" value="#2563eb"></div>
+<div class="field"><label for="bg">Background</label>
+<select id="bg"><option value="transparent" selected>Transparent</option><option value="color">Solid colour</option></select></div>
+<div class="field" id="bgwrap" style="display:none"><label for="bgcolor">Background colour</label>
+<input type="color" id="bgcolor" value="#ffffff"></div></div>
+<div class="row">
+<div class="field"><label for="weight">Weight</label>
+<select id="weight"><option value="400">Regular</option><option value="700" selected>Bold</option></select></div>
+<div class="field"><label for="style">Style</label>
+<select id="style"><option value="normal" selected>Normal</option><option value="italic">Italic</option></select></div>
+<div class="field"><label for="spacing">Letter spacing (px)</label>
+<input type="number" id="spacing" min="0" max="20" value="0"></div>
+<div class="field"><label for="pad">Padding (px)</label>
+<input type="number" id="pad" min="0" max="100" value="16"></div></div>
+<div class="row"><button class="btn btn-primary" id="dl" type="button">Download SVG</button>
+<button class="btn" id="copy" type="button">Copy SVG code</button></div>
+<div id="err"></div>
+<p class="hint" id="status"></p>
+<div class="grid-2"><div><p class="hint">Preview</p><div id="preview" class="checkerboard" style="border-radius:8px;min-height:120px"></div></div>
+<div><div class="field"><label for="code">SVG code</label><textarea id="code" readonly></textarea></div></div></div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Type your text.</li><li>Pick a font, size, colour, weight and background.</li><li>Preview the SVG live.</li><li>Download the .svg file or copy the code.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Will the font look the same everywhere?</h3><p>The SVG uses common system font families (Arial, Georgia, Verdana and others), so it renders the same on almost any device.</p></div>
+<div class="faq-item"><h3>Can I use the SVG as a logo?</h3><p>Yes. It is a standard SVG file you can use on a website, in a document, or open in a vector editor.</p></div>
+<div class="faq-item"><h3>Why is the text not converted to outlines?</h3><p>This tool keeps real <text> in the SVG, so the words stay selectable and searchable. Open it in a vector editor to convert to outlines if you need that.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="image-to-svg.html">Image to SVG</a><a href="svg-color-changer.html">SVG Color Changer</a><a href="svg-embed-code-generator.html">SVG Embed Code Generator</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var svgText = "";
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function build() {
+    var text = $("text").value;
+    if (!text.trim()) { err("Type some text first."); return; }
+    err("");
+    var font = $("font").value, size = Math.max(12, Math.min(300, parseInt($("size").value, 10) || 64));
+    var color = $("color").value, weight = $("weight").value, style = $("style").value;
+    var spacing = Math.max(0, Math.min(20, parseInt($("spacing").value, 10) || 0));
+    var pad = Math.max(0, Math.min(100, parseInt($("pad").value, 10) || 16));
+    var bgMode = $("bg").value, bgColor = $("bgcolor").value;
+    var meas = document.createElement("canvas").getContext("2d");
+    meas.font = style + " " + weight + " " + size + "px " + font;
+    var tw = Math.ceil(meas.measureText(text).width + spacing * Math.max(0, text.length - 1));
+    var w = tw + pad * 2, h = Math.ceil(size * 1.4 + pad * 2);
+    var baseline = pad + size;
+    var parts = [];
+    parts.push('<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '">');
+    if (bgMode === "color") parts.push('<rect width="100%" height="100%" fill="' + bgColor + '"/>');
+    parts.push('<text x="' + pad + '" y="' + baseline + '" font-family="' + esc(font) + '" font-size="' + size + '" font-weight="' + weight + '" font-style="' + style + '" letter-spacing="' + spacing + '" fill="' + color + '">' + esc(text) + '</text>');
+    parts.push('</svg>');
+    svgText = parts.join("");
+    $("code").value = svgText;
+    var pv = $("preview"); pv.innerHTML = "";
+    var holder = document.createElement("div");
+    holder.innerHTML = svgText;
+    var svgEl = holder.querySelector("svg");
+    if (svgEl) { svgEl.style.maxWidth = "100%"; svgEl.style.height = "auto"; pv.appendChild(svgEl); }
+    $("status").textContent = "SVG is " + w + "×" + h + " px.";
+  }
+  ["text", "font", "size", "color", "bgcolor", "weight", "style", "spacing", "pad"].forEach(function (id) {
+    $(id).addEventListener("input", build);
+    $(id).addEventListener("change", build);
+  });
+  $("bg").addEventListener("change", function () { $("bgwrap").style.display = this.value === "color" ? "block" : "none"; build(); });
+  $("dl").addEventListener("click", function () {
+    if (!svgText) { err("Type some text first."); return; }
+    var blob = new Blob([svgText], { type: "image/svg+xml" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "text.svg";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  });
+  $("copy").addEventListener("click", function () {
+    if (!svgText) { err("Type some text first."); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(svgText);
+    $("copy").textContent = "Copied!";
+    setTimeout(function () { $("copy").textContent = "Copy SVG code"; }, 1200);
+  });
+  build();
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

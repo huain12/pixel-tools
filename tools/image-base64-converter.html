@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image to Base64 Converter – Encode Images Free</title>
+<meta name="description" content="Convert images to Base64 for free. Upload an image to get its data URI, or paste Base64 to download the image back.">
+<meta name="keywords" content="image to base64, base64 to image, image base64 encoder">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-base64-converter.html">
+<meta property="og:title" content="Image to Base64 Converter – Encode Images Free">
+<meta property="og:description" content="Convert images to Base64 for free. Upload an image to get its data URI, or paste Base64 to download the image back.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-base64-converter.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image to Base64 Converter – Encode Images Free">
+<meta name="twitter:description" content="Convert images to Base64 for free. Upload an image to get its data URI, or paste Base64 to download the image back.">
+<meta name="pth-tool" content="Image Base64 Converter" data-href="/pixel-tools/tools/image-base64-converter.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Base64 Converter","url":"https://huain12.github.io/pixel-tools/tools/image-base64-converter.html","applicationCategory":"Advanced Image Utilities","operatingSystem":"Any","description":"Convert images to Base64 for free. Upload an image to get its data URI, or paste Base64 to download the image back.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Advanced Image Utilities","item":"https://huain12.github.io/pixel-tools/categories/advanced-image-utilities.html"},{"@type":"ListItem","position":3,"name":"Image Base64 Converter","item":"https://huain12.github.io/pixel-tools/tools/image-base64-converter.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a> &raquo; Image Base64 Converter</nav>
+<h1>Image Base64 Converter</h1>
+<p class="page-intro">Convert images to Base64 and back again.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<h3>Image to Base64</h3>
+<div class="field"><label for="b64-file">Upload an image</label><input id="b64-file" type="file" accept="image/*"></div>
+<div class="field"><label for="b64-out">Base64 data URI</label><textarea id="b64-out" rows="6" readonly placeholder="The Base64 data URI of your image will appear here."></textarea></div>
+<div class="row"><button class="btn btn-primary" id="b64-copy" type="button" disabled>Copy Base64</button>
+<button class="btn btn-secondary" id="b64-txt" type="button" disabled>Download .txt</button></div>
+<p id="b64-info" class="note"></p>
+</div>
+<div>
+<h3>Base64 to image</h3>
+<div class="field"><label for="b64-in">Paste a Base64 string or data URI</label><textarea id="b64-in" rows="6" placeholder="data:image/png;base64,iVBORw0KGgo..."></textarea></div>
+<div class="row"><button class="btn btn-primary" id="b64-decode" type="button">Decode to image</button>
+<button class="btn btn-secondary" id="b64-dl" type="button" disabled>Download image</button></div>
+<p class="alert" id="b64-msg" hidden></p>
+<div class="canvas-wrap"><img id="b64-img" alt="Decoded image preview" style="max-width:100%;display:none;"></div>
+<p id="b64-decinfo" class="note"></p>
+</div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>To encode: upload an image — its Base64 data URI appears, ready to copy or download as a .txt file.</li><li>To decode: paste a Base64 string or data URI and click Decode to image.</li><li>Preview the decoded image and download it as a real image file.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is Base64?</h3><p>A way of writing binary data (like an image) as plain text, so it can be pasted into code, emails or documents. A data URI starts with data:image/png;base64, and can be used directly as an image source.</p></div><div class="faq-item"><h3>Why is the Base64 text so long?</h3><p>Base64 makes the file about 33% bigger than the original image. It is handy for small images in code, but not efficient for large photos.</p></div><div class="faq-item"><h3>What format is the decoded image?</h3><p>The format from the data URI (PNG, JPEG, WebP…). If you paste raw Base64 with no data URI prefix, it is saved as a PNG.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="qr-code-reader.html"><span class="tool-icon">📷</span><strong>QR Code Reader</strong><span>Read QR codes from any image you upload.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-combiner.html"><span class="tool-icon">🧩</span><strong>Image Combiner</strong><span>Combine images side by side or stacked.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-compare-tool.html"><span class="tool-icon">↔️</span><strong>Image Compare Tool</strong><span>Compare two images with a draggable slider.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var decodedBlob=null,decodedMime='image/png',decodedName='decoded-image.png';
+$('b64-file').addEventListener('change',function(){
+  var f=this.files[0];
+  if(!f)return;
+  if(f.type.indexOf('image/')!==0){showMsg($('b64-msg'),'That file is not an image.',false);return;}
+  var r=new FileReader();
+  r.onload=function(){
+    $('b64-out').value=r.result;
+    $('b64-info').textContent='Data URI ready: '+r.result.length.toLocaleString()+' characters for a '+f.name+' ('+f.type+').';
+    $('b64-copy').disabled=false;$('b64-txt').disabled=false;
+    hideMsg($('b64-msg'));
+  };
+  r.onerror=function(){showMsg($('b64-msg'),'Could not read that file.',false);};
+  r.readAsDataURL(f);
+});
+$('b64-copy').addEventListener('click',function(){
+  var v=$('b64-out').value;
+  if(!v)return;
+  function done(){showMsg($('b64-msg'),'Base64 copied to the clipboard.',true);}
+  function fail(){showMsg($('b64-msg'),'Copy did not work in this browser — select the text and copy it manually.',false);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(done,fail);}
+  else{$('b64-out').select();try{document.execCommand('copy');done();}catch(e){fail();}}
+});
+$('b64-txt').addEventListener('click',function(){
+  var v=$('b64-out').value;if(!v)return;
+  downloadBlob(new Blob([v],{type:'text/plain'}),'image-base64.txt');
+});
+function parseB64(input){
+  var s=input.trim();
+  if(!s)throw new Error('Please paste a Base64 string first.');
+  var m=s.match(/^data:([^;,]+)?(;base64)?,(.*)$/s);
+  var mime='image/png',b64;
+  if(m){mime=m[1]||'image/png';b64=m[3];}
+  else{b64=s.replace(/\s+/g,'');}
+  if(!/^[A-Za-z0-9+/=]+$/.test(b64))throw new Error('That does not look like valid Base64 — it should only contain letters, digits, + , / and = padding.');
+  var bin=atob(b64);
+  var bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return {blob:new Blob([bytes],{type:mime}),mime:mime};
+}
+$('b64-decode').addEventListener('click',function(){
+  try{
+    var res=parseB64($('b64-in').value);
+    decodedBlob=res.blob;decodedMime=res.mime;
+    decodedName='decoded-image.'+(res.mime.split('/')[1]||'png').split(';')[0];
+    var url=URL.createObjectURL(res.blob);
+    var pv=$('b64-img');
+    pv.onload=function(){pv.style.display='block';$('b64-decinfo').textContent='Decoded image: '+pv.naturalWidth+' × '+pv.naturalHeight+' px, '+res.mime+', '+(res.blob.size/1024).toFixed(1)+' KB.';$('b64-dl').disabled=false;showMsg($('b64-msg'),'Image decoded. Preview it above, then download it.',true);};
+    pv.onerror=function(){showMsg($('b64-msg'),'The Base64 decoded, but it is not a valid image file.',false);};
+    pv.src=url;
+  }catch(e){showMsg($('b64-msg'),e.message,false);}
+});
+$('b64-dl').addEventListener('click',function(){if(decodedBlob)downloadBlob(decodedBlob,decodedName);});
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

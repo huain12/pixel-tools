@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vignette Maker – Add Vignette Effect to Photos</title>
+<meta name="description" content="Add a vignette to your photos for free. Control darkness and softness to draw the eye to your subject, then download.">
+<meta name="keywords" content="vignette effect, add vignette to photo, photo vignette maker">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/vignette-maker.html">
+<meta property="og:title" content="Vignette Maker – Add Vignette Effect to Photos">
+<meta property="og:description" content="Add a vignette to your photos for free. Control darkness and softness to draw the eye to your subject, then download.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/vignette-maker.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vignette Maker – Add Vignette Effect to Photos">
+<meta name="twitter:description" content="Add a vignette to your photos for free. Control darkness and softness to draw the eye to your subject, then download.">
+<meta name="pth-tool" content="Vignette Maker" data-href="/pixel-tools/tools/vignette-maker.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Vignette Maker","url":"https://huain12.github.io/pixel-tools/tools/vignette-maker.html","applicationCategory":"Photo Effects","operatingSystem":"Any","description":"Add a vignette to your photos for free. Control darkness and softness to draw the eye to your subject, then download.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Photo Effects","item":"https://huain12.github.io/pixel-tools/categories/photo-effects.html"},{"@type":"ListItem","position":3,"name":"Vignette Maker","item":"https://huain12.github.io/pixel-tools/tools/vignette-maker.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/photo-effects.html">Photo Effects</a> &raquo; Vignette Maker</nav>
+<h1>Vignette Maker</h1>
+<p class="page-intro">Add a soft vignette to your photos and draw the eye to your subject. Control the darkness and softness, preview live, and download.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="slider-row"><label for="dark">Darkness</label>
+<input type="range" id="dark" min="0" max="100" value="55"><output id="dark-out">55%</output></div>
+<div class="slider-row"><label for="soft">Softness</label>
+<input type="range" id="soft" min="0" max="100" value="60"><output id="soft-out">60%</output>
+<span class="hint">Higher softness = a gentler fade from the centre.</span></div>
+<div class="slider-row"><label for="shape">Shape</label>
+<select id="shape"><option value="ellipse">Ellipse (matches photo)</option><option value="circle">Circle</option></select></div>
+<div class="row"><button class="btn" id="reset-btn" type="button" disabled>Reset</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download image</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Upload a photo — the vignette previews live as you move the sliders.</p>
+<div class="canvas-wrap"><canvas id="cv"></canvas></div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload a portrait or product shot where the subject sits in the middle.</li><li>Set the darkness — how black the corners get.</li><li>Set the softness — how gently the dark edge fades into the centre.</li><li>Download the vignetted photo as a PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is a vignette?</h3><p>A darkening around the edges of a photo that draws the eye toward the centre subject. It is a classic portrait and product-photo effect.</p></div><div class="faq-item"><h3>What does softness control?</h3><p>How wide the fade is. Low softness gives a hard dark ring; high softness gives a gentle, natural fall-off.</p></div><div class="faq-item"><h3>Ellipse or circle?</h3><p>Ellipse matches a rectangular photo; circle gives a round spotlight look. Both darken the corners — try both and see which suits your photo.</p></div><div class="faq-item"><h3>Does the vignette cover the subject?</h3><p>Only if the subject touches the edges. The centre always stays clear, and the fade starts well away from the middle.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="photo-enhancer.html"><span class="tool-icon">✨</span><span class="cat">Photo Effects</span><strong>Photo Enhancer</strong><span>Enhance and upscale your photos with one click.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-blur-tool.html"><span class="tool-icon">💧</span><span class="cat">Photo Effects</span><strong>Image Blur Tool</strong><span>Add professional blur and pixelate effects.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="pixel-art-maker.html"><span class="tool-icon">🟪</span><span class="cat">Photo Effects</span><strong>Pixel Art Maker</strong><span>Turn any image into retro pixel art.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), cv = document.getElementById('cv'),
+    ctx = cv.getContext('2d'), alertEl = document.getElementById('alert'),
+    statusEl = document.getElementById('status'),
+    darkEl = document.getElementById('dark'), darkOut = document.getElementById('dark-out'),
+    softEl = document.getElementById('soft'), softOut = document.getElementById('soft-out'),
+    shapeEl = document.getElementById('shape'),
+    resetBtn = document.getElementById('reset-btn'), dlBtn = document.getElementById('dl-btn');
+  var orig = null, fileName = 'image';
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function loadFile(f) {
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr(); fileName = f.name.replace(/\.[^.]+$/, '');
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      cv.width = img.width; cv.height = img.height;
+      ctx.drawImage(img, 0, 0);
+      orig = ctx.getImageData(0, 0, cv.width, cv.height);
+      resetBtn.disabled = false; dlBtn.disabled = false;
+      render();
+      statusEl.textContent = 'Image loaded (' + img.width + ' x ' + img.height + '). Move the sliders to adjust the vignette.';
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    img.src = url;
+  }
+  fileEl.addEventListener('change', function () { loadFile(fileEl.files[0]); });
+  function render() {
+    if (!orig) return;
+    ctx.putImageData(orig, 0, 0);
+    var dark = +darkEl.value / 100, soft = +softEl.value / 100;
+    var w = cv.width, h = cv.height;
+    var cx = w / 2, cy = h / 2;
+    // In scaled space (circle mode) or ellipse mode, the gradient is drawn as a
+    // circle of radius maxR centred on the image centre; the ellipse transform
+    // stretches it to match the photo. maxR reaches the far corner.
+    var maxR, inner;
+    ctx.save();
+    if (shapeEl.value === 'ellipse') {
+      ctx.translate(cx, cy);
+      ctx.scale(1, h / w);
+      maxR = Math.sqrt(cx * cx + Math.pow(cy * w / h, 2));
+      inner = maxR * (0.15 + 0.55 * soft);
+      var g2 = ctx.createRadialGradient(0, 0, inner, 0, 0, maxR);
+      g2.addColorStop(0, 'rgba(0,0,0,0)');
+      g2.addColorStop(1, 'rgba(0,0,0,' + dark.toFixed(2) + ')');
+      ctx.fillStyle = g2;
+      ctx.fillRect(-cx, -cy * w / h, w, 2 * cy * w / h);
+    } else {
+      maxR = Math.sqrt(cx * cx + cy * cy);
+      inner = maxR * (0.15 + 0.55 * soft);
+      var g = ctx.createRadialGradient(cx, cy, inner, cx, cy, maxR);
+      g.addColorStop(0, 'rgba(0,0,0,0)');
+      g.addColorStop(1, 'rgba(0,0,0,' + dark.toFixed(2) + ')');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, w, h);
+    }
+    ctx.restore();
+  }
+  darkEl.addEventListener('input', function () { darkOut.textContent = darkEl.value + '%'; render(); });
+  softEl.addEventListener('input', function () { softOut.textContent = softEl.value + '%'; render(); });
+  shapeEl.addEventListener('change', render);
+  resetBtn.addEventListener('click', function () {
+    darkEl.value = 55; darkOut.textContent = '55%';
+    softEl.value = 60; softOut.textContent = '60%';
+    if (orig) { ctx.putImageData(orig, 0, 0); statusEl.textContent = 'Reset to the original image.'; }
+  });
+  dlBtn.addEventListener('click', function () {
+    if (!orig) return;
+    cv.toBlob(function (b) {
+      if (!b) { showErr('Could not create the image file.'); return; }
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(b); a.download = fileName + '-vignette.png'; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    }, 'image/png');
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

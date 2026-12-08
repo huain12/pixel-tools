@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SVG to PNG Converter – Convert SVG to Image Free</title>
+<meta name="description" content="Convert SVG files to PNG for free. Choose any size and background, then download a crisp PNG image today.">
+<meta name="keywords" content="svg to png converter, convert svg to png, svg to image">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/svg-to-png-converter.html">
+<meta property="og:title" content="SVG to PNG Converter – Convert SVG to Image Free">
+<meta property="og:description" content="Convert SVG files to PNG for free. Choose any size and background, then download a crisp PNG image today.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/svg-to-png-converter.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SVG to PNG Converter – Convert SVG to Image Free">
+<meta name="twitter:description" content="Convert SVG files to PNG for free. Choose any size and background, then download a crisp PNG image today.">
+<meta name="pth-tool" content="SVG to PNG Converter" data-href="/pixel-tools/tools/svg-to-png-converter.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"SVG to PNG Converter","url":"https://huain12.github.io/pixel-tools/tools/svg-to-png-converter.html","applicationCategory":"SVG Tools","operatingSystem":"Any","description":"Convert SVG files to PNG for free. Choose any size and background, then download a crisp PNG image today.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"SVG Tools","item":"https://huain12.github.io/pixel-tools/categories/svg-tools.html"},{"@type":"ListItem","position":3,"name":"SVG to PNG Converter","item":"https://huain12.github.io/pixel-tools/tools/svg-to-png-converter.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/svg-tools.html">SVG Tools</a> &raquo; SVG to PNG Converter</nav>
+<h1>SVG to PNG Converter</h1>
+<p class="page-intro">Render any SVG file as a crisp PNG at exactly the size you need — with a transparent or solid background.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="file">Upload an SVG file</label>
+<input type="file" id="file" accept=".svg,image/svg+xml"></div>
+<div class="row">
+<div class="field"><label for="width">PNG width (px)</label>
+<input type="number" id="width" min="16" max="4096" value="1024"></div>
+<div class="field"><label for="bg">Background</label>
+<select id="bg"><option value="transparent" selected>Transparent</option><option value="white">White</option><option value="black">Black</option><option value="custom">Custom colour</option></select></div>
+<div class="field" id="bgwrap" style="display:none"><label for="bgcolor">Custom background</label>
+<input type="color" id="bgcolor" value="#ffffff"></div></div>
+<div class="row"><button class="btn btn-primary" id="convert" type="button" disabled>Convert to PNG</button>
+<button class="btn" id="dl" type="button" disabled>Download PNG</button></div>
+<div id="err"></div>
+<p class="hint" id="status"></p>
+<div class="grid-2"><div><p class="hint">SVG preview</p><div id="preview" class="checkerboard" style="border-radius:8px;min-height:120px"></div></div>
+<div><p class="hint">PNG result</p><canvas id="cv" style="max-width:100%;border:1px solid var(--border);border-radius:8px"></canvas></div></div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload an SVG file.</li><li>Set the PNG width in pixels and pick a background (transparent or solid).</li><li>Click “Convert to PNG” to render it.</li><li>Download the crisp PNG at the exact size you chose.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What size should I choose?</h3><p>The SVG scales perfectly, so pick the exact pixel width you need — 1024 px is a good default for web use, 4096 px for print.</p></div>
+<div class="faq-item"><h3>Does transparency survive?</h3><p>Yes, if you choose the transparent background the PNG keeps the SVG's transparent areas.</p></div>
+<div class="faq-item"><h3>Why does my SVG look different from the browser preview?</h3><p>SVGs that reference external images or web fonts cannot load those inside the converter, so they render with the built-in shapes only.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="image-to-svg.html">Image to SVG</a><a href="svg-color-changer.html">SVG Color Changer</a><a href="svg-embed-code-generator.html">SVG Embed Code Generator</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var cv = $("cv"), ctx = cv.getContext("2d"), svgText = "", fname = "image", svgW = 0, svgH = 0, rendered = false;
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  $("file").addEventListener("change", function () {
+    var f = this.files && this.files[0]; if (!f) return;
+    err(""); fname = f.name.replace(/\.svg$/i, "") || "image";
+    var reader = new FileReader();
+    reader.onload = function () {
+      svgText = String(reader.result);
+      if (svgText.indexOf("<svg") === -1) { err("That file does not look like an SVG (no <svg> tag found)."); return; }
+      var m = svgText.match(/<svg[^>]*>/i);
+      var wm = m ? m[0].match(/width=["']([0-9.]+)/i) : null;
+      var hm = m ? m[0].match(/height=["']([0-9.]+)/i) : null;
+      var vm = m ? m[0].match(/viewBox=["']\s*[0-9.\-]+\s+[0-9.\-]+\s+([0-9.]+)\s+([0-9.]+)/i) : null;
+      if (wm && hm) { svgW = parseFloat(wm[1]); svgH = parseFloat(hm[1]); }
+      else if (vm) { svgW = parseFloat(vm[1]); svgH = parseFloat(vm[2]); }
+      else { svgW = 512; svgH = 512; }
+      var pv = $("preview"); pv.innerHTML = "";
+      var holder = document.createElement("div");
+      holder.innerHTML = svgText;
+      var svgEl = holder.querySelector("svg");
+      if (svgEl) { svgEl.style.maxWidth = "100%"; svgEl.style.height = "auto"; pv.appendChild(svgEl); }
+      else pv.textContent = "Preview unavailable.";
+      $("status").textContent = "SVG detected" + (svgW && svgH ? " (" + svgW + "×" + svgH + ")" : "") + ".";
+      $("convert").disabled = false; rendered = false;
+    };
+    reader.onerror = function () { err("Could not read that file."); };
+    reader.readAsText(f);
+  });
+  $("bg").addEventListener("change", function () { $("bgwrap").style.display = this.value === "custom" ? "block" : "none"; });
+  $("convert").addEventListener("click", function () {
+    if (!svgText) { err("Upload an SVG file first."); return; }
+    var width = Math.max(16, Math.min(4096, parseInt($("width").value, 10) || 1024));
+    var height = Math.max(1, Math.round(width * (svgH / svgW)));
+    var blob = new Blob([svgText], { type: "image/svg+xml;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var im = new Image();
+    im.onload = function () {
+      cv.width = width; cv.height = height;
+      var bg = $("bg").value;
+      if (bg === "white") { ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, width, height); }
+      else if (bg === "black") { ctx.fillStyle = "#000000"; ctx.fillRect(0, 0, width, height); }
+      else if (bg === "custom") { ctx.fillStyle = $("bgcolor").value; ctx.fillRect(0, 0, width, height); }
+      else ctx.clearRect(0, 0, width, height);
+      ctx.drawImage(im, 0, 0, width, height);
+      rendered = true;
+      $("dl").disabled = false;
+      $("status").textContent = "Rendered " + width + "×" + height + " PNG.";
+      URL.revokeObjectURL(url);
+    };
+    im.onerror = function () { err("This SVG could not be rendered. It may reference external files or use unsupported features."); URL.revokeObjectURL(url); };
+    im.src = url;
+  });
+  $("dl").addEventListener("click", function () {
+    if (!rendered) { err("Convert the SVG first."); return; }
+    cv.toBlob(function (blob) {
+      if (!blob) { err("Could not create the PNG file."); return; }
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = fname + "-" + cv.width + "x" + cv.height + ".png";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    }, "image/png");
+  });
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

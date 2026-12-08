@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image to SVG Converter – Raster to Vector Free</title>
+<meta name="description" content="Convert images to SVG vectors for free. Upload a photo or logo and download clean scalable SVG art for any size.">
+<meta name="keywords" content="image to svg converter, raster to vector, jpg to svg online">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-to-svg.html">
+<meta property="og:title" content="Image to SVG Converter – Raster to Vector Free">
+<meta property="og:description" content="Convert images to SVG vectors for free. Upload a photo or logo and download clean scalable SVG art for any size.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-to-svg.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image to SVG Converter – Raster to Vector Free">
+<meta name="twitter:description" content="Convert images to SVG vectors for free. Upload a photo or logo and download clean scalable SVG art for any size.">
+<meta name="pth-tool" content="Image to SVG" data-href="/pixel-tools/tools/image-to-svg.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image to SVG","url":"https://huain12.github.io/pixel-tools/tools/image-to-svg.html","applicationCategory":"SVG Tools","operatingSystem":"Any","description":"Convert images to SVG vectors for free. Upload a photo or logo and download clean scalable SVG art for any size.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"SVG Tools","item":"https://huain12.github.io/pixel-tools/categories/svg-tools.html"},{"@type":"ListItem","position":3,"name":"Image to SVG","item":"https://huain12.github.io/pixel-tools/tools/image-to-svg.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/svg-tools.html">SVG Tools</a> &raquo; Image to SVG</nav>
+<h1>Image to SVG</h1>
+<p class="page-intro">Turn a raster image into real scalable SVG vector art. Logos and simple graphics trace best — photos get a posterised vector look.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="file">Upload an image (logos and simple graphics work best)</label>
+<input type="file" id="file" accept="image/*"></div>
+<div class="row">
+<div class="field"><label for="mode">Trace style</label>
+<select id="mode"><option value="posterized2">Posterised (few colours)</option><option value="posterized3">Posterised (more colours)</option><option value="posterized1">Posterised (2 colours)</option><option value="grayscale">Grayscale</option><option value="detailed">Detailed (many colours)</option></select></div>
+<div class="field"><label for="colors">Colours (for posterised styles)</label>
+<input type="number" id="colors" min="2" max="16" value="6"></div></div>
+<div class="row"><button class="btn btn-primary" id="go" type="button" disabled>Convert to SVG</button>
+<button class="btn" id="dl" type="button" disabled>Download SVG</button>
+<button class="btn" id="copy" type="button" disabled>Copy SVG code</button></div>
+<div id="err"></div>
+<p class="hint" id="status"></p>
+<div class="grid-2"><div><p class="hint">Original</p><img id="orig" alt="Original image" style="max-width:100%;border-radius:8px;display:none"></div>
+<div><p class="hint">SVG preview</p><div id="preview" class="checkerboard" style="border-radius:8px;min-height:120px"></div></div></div>
+<div class="field" style="margin-top:12px"><label for="code">SVG code</label><textarea id="code" readonly placeholder="Your SVG code will appear here…"></textarea></div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload an image — a logo or simple graphic traces cleanest.</li><li>Pick a trace style and the number of colours.</li><li>Click “Convert to SVG” to trace the image into real vector paths.</li><li>Preview the result, then download the .svg file or copy the code.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Is this a real vector trace?</h3><p>Yes. The image is traced into SVG paths with ImageTracer, so the result scales to any size without getting blurry.</p></div>
+<div class="faq-item"><h3>Why do photos look posterised?</h3><p>Vector tracing groups similar colours into flat shapes. Photos become a stylised poster look; flat logos and icons trace almost perfectly.</p></div>
+<div class="faq-item"><h3>Can I edit the SVG afterwards?</h3><p>Yes — the downloaded file is standard SVG. Open it in any vector editor or use the SVG colour changer on this site.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="svg-to-png-converter.html">SVG to PNG Converter</a><a href="svg-minifier.html">SVG Minifier</a><a href="text-to-svg-converter.html">Text to SVG Converter</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script src="../js/vendor/imagetracer_v1.2.6.min.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var img = null, fname = "image", svgText = "";
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  $("file").addEventListener("change", function () {
+    var f = this.files && this.files[0]; if (!f) return;
+    if (!f.type || f.type.indexOf("image/") !== 0) { err("Please choose an image file."); return; }
+    err(""); fname = f.name.replace(/\.[^.]+$/, "") || "image";
+    var url = URL.createObjectURL(f);
+    var im = new Image();
+    im.onload = function () {
+      img = im; $("orig").src = url; $("orig").style.display = "block";
+      $("go").disabled = false;
+      $("preview").innerHTML = ""; $("code").value = ""; svgText = "";
+      $("dl").disabled = true; $("copy").disabled = true; $("status").textContent = "";
+    };
+    im.onerror = function () { err("That file could not be read as an image."); URL.revokeObjectURL(url); };
+    im.src = url;
+  });
+  $("go").addEventListener("click", function () {
+    if (!img) { err("Upload an image first."); return; }
+    if (typeof ImageTracer === "undefined") { err("The tracing library failed to load. Please reload the page and try again."); return; }
+    err(""); $("status").textContent = "Tracing… (large images take a few seconds)";
+    setTimeout(function () {
+      try {
+        var maxW = 800;
+        var scale = Math.min(1, maxW / img.naturalWidth);
+        var w = Math.max(1, Math.round(img.naturalWidth * scale)), h = Math.max(1, Math.round(img.naturalHeight * scale));
+        var cv = document.createElement("canvas"); cv.width = w; cv.height = h;
+        var cctx = cv.getContext("2d");
+        cctx.drawImage(img, 0, 0, w, h);
+        var imgd = cctx.getImageData(0, 0, w, h);
+        var mode = $("mode").value;
+        var opts;
+        if (mode === "grayscale") { opts = "grayscale"; }
+        else if (mode === "posterized1") { opts = { numberofcolors: 2, colorquantization: "sample", ltres: 1, qtres: 1, pathomit: 8, scale: 1 }; }
+        else if (mode === "posterized2") { opts = { numberofcolors: Math.max(2, Math.min(16, parseInt($("colors").value, 10) || 6)), colorquantization: "sample", ltres: 1, qtres: 1, pathomit: 8, scale: 1 }; }
+        else if (mode === "posterized3") { opts = { numberofcolors: Math.max(2, Math.min(16, parseInt($("colors").value, 10) || 6)), colorquantization: "sample", ltres: 1, qtres: 1, pathomit: 4, scale: 1 }; }
+        else { opts = { numberofcolors: 16, colorquantization: "sample", ltres: 0.5, qtres: 0.5, pathomit: 2, scale: 1 }; }
+        svgText = ImageTracer.imagedataToSVG(imgd, opts);
+        $("code").value = svgText;
+        var pv = $("preview"); pv.innerHTML = "";
+        var holder = document.createElement("div");
+        holder.innerHTML = svgText;
+        var svgEl = holder.querySelector("svg");
+        if (svgEl) { svgEl.style.maxWidth = "100%"; svgEl.style.height = "auto"; pv.appendChild(svgEl); }
+        else { pv.textContent = "Preview could not be shown, but the SVG code is ready below."; }
+        $("dl").disabled = false; $("copy").disabled = false;
+        $("status").textContent = "Done — SVG is " + (svgText.length / 1024).toFixed(1) + " KB.";
+      } catch (e) { err("Tracing failed: " + e.message); $("status").textContent = ""; }
+    }, 30);
+  });
+  $("dl").addEventListener("click", function () {
+    if (!svgText) return;
+    var blob = new Blob([svgText], { type: "image/svg+xml" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = fname + ".svg";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  });
+  $("copy").addEventListener("click", function () {
+    if (!svgText) return;
+    if (navigator.clipboard) navigator.clipboard.writeText(svgText);
+    $("copy").textContent = "Copied!";
+    setTimeout(function () { $("copy").textContent = "Copy SVG code"; }, 1200);
+  });
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

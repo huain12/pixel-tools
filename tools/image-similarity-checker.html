@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compare Two Images – Similarity Checker Free</title>
+<meta name="description" content="Compare two images for free. Upload both photos to see a similarity score and find out if they are near-duplicates.">
+<meta name="keywords" content="compare images online, image similarity checker, find duplicate images">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-similarity-checker.html">
+<meta property="og:title" content="Compare Two Images – Similarity Checker Free">
+<meta property="og:description" content="Compare two images for free. Upload both photos to see a similarity score and find out if they are near-duplicates.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-similarity-checker.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Compare Two Images – Similarity Checker Free">
+<meta name="twitter:description" content="Compare two images for free. Upload both photos to see a similarity score and find out if they are near-duplicates.">
+<meta name="pth-tool" content="Image Similarity Checker" data-href="/pixel-tools/tools/image-similarity-checker.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Similarity Checker","url":"https://huain12.github.io/pixel-tools/tools/image-similarity-checker.html","applicationCategory":"Image Analysis","operatingSystem":"Any","description":"Compare two images for free. Upload both photos to see a similarity score and find out if they are near-duplicates.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Analysis","item":"https://huain12.github.io/pixel-tools/categories/image-analysis.html"},{"@type":"ListItem","position":3,"name":"Image Similarity Checker","item":"https://huain12.github.io/pixel-tools/tools/image-similarity-checker.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-analysis.html">Image Analysis</a> &raquo; Image Similarity Checker</nav>
+<h1>Image Similarity Checker</h1>
+<p class="page-intro">Compare two images and see how similar they are.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="sm1-file">First image</label><input id="sm1-file" type="file" accept="image/*"></div>
+<div class="field"><label for="sm2-file">Second image</label><input id="sm2-file" type="file" accept="image/*"></div>
+<button class="btn btn-primary" id="sm1-check" type="button">Compare images</button>
+<p class="alert" id="sm1-msg" hidden></p>
+<p class="note">Both images are shrunk to small grayscale thumbnails in your browser, then compared pixel by pixel and by average hash.</p>
+</div>
+<div>
+<div class="output" id="sm1-out" hidden>
+<div class="stat-grid">
+<div class="stat"><strong id="sm1-sim">–</strong><span>Similarity</span></div>
+<div class="stat"><strong id="sm1-ham">–</strong><span>Hash difference</span></div>
+<div class="stat"><strong id="sm1-pix">–</strong><span>Pixel difference</span></div>
+<div class="stat"><strong id="sm1-verdict">–</strong><span>Verdict</span></div>
+</div>
+<p id="sm1-explain"></p>
+</div>
+<div class="row">
+<div class="canvas-wrap"><img id="sm1-img1" alt="First image preview" style="max-width:48%;display:none;"></div>
+<div class="canvas-wrap"><img id="sm1-img2" alt="Second image preview" style="max-width:48%;display:none;"></div>
+</div>
+</div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload the two images you want to compare.</li><li>Click Compare images.</li><li>Read the similarity score — 100% means identical, under 60% means clearly different.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How is similarity measured?</h3><p>Each image is shrunk to a 64×64 grayscale thumbnail. An average hash compares the pattern of light and dark areas, and a pixel comparison measures the average brightness difference. Both are combined into one score.</p></div><div class="faq-item"><h3>Can it find near-duplicates?</h3><p>Yes — the same photo saved at a different size or quality, or with a small crop, still scores above 90%.</p></div><div class="faq-item"><h3>Why do two different photos score 70%?</h3><p>Photos with similar layouts — same sky, same horizon, same colours — share a lot of pixel values. The hash difference helps here: near-duplicates differ by only a few hash bits.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-quality-checker.html"><span class="tool-icon">🔍</span><strong>Image Quality Checker</strong><span>Check how sharp your image really is.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="exif-viewer.html"><span class="tool-icon">📋</span><strong>EXIF Viewer</strong><span>Read the hidden EXIF data inside your photos.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-dimensions-checker.html"><span class="tool-icon">📏</span><strong>Image Dimensions Checker</strong><span>Check the width, height and size of any image.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function thumb(img){
+  var c=document.createElement('canvas');c.width=64;c.height=64;
+  var cx=c.getContext('2d');cx.drawImage(img,0,0,64,64);
+  var d=cx.getImageData(0,0,64,64).data;
+  var g=new Float32Array(4096),sum=0;
+  for(var i=0;i<4096;i++){g[i]=0.299*d[i*4]+0.587*d[i*4+1]+0.114*d[i*4+2];sum+=g[i];}
+  return {g:g,avg:sum/4096};
+}
+function compare(){
+  var f1=$('sm1-file').files[0],f2=$('sm2-file').files[0];
+  if(!f1||!f2){showMsg($('sm1-msg'),'Please upload both images first.',false);return;}
+  Promise.all([loadImageFile(f1),loadImageFile(f2)]).then(function(imgs){
+    var a=thumb(imgs[0]),b=thumb(imgs[1]);
+    var ham=0,pixDiff=0;
+    for(var i=0;i<4096;i++){
+      if((a.g[i]>=a.avg)!==(b.g[i]>=b.avg))ham++;
+      pixDiff+=Math.abs(a.g[i]-b.g[i]);
+    }
+    pixDiff=pixDiff/4096/255;
+    var hashSim=1-ham/4096;
+    var pixSim=1-Math.min(1,pixDiff*2.5);
+    var sim=Math.round((hashSim*0.6+pixSim*0.4)*100);
+    var verdict,explain;
+    if(sim>=98){verdict='Identical';explain='These two images are effectively the same file — same picture, same pixels.';}
+    else if(sim>=90){verdict='Near-duplicate';explain='Almost the same image — probably the same photo saved at a different size, quality or with a small crop.';}
+    else if(sim>=75){verdict='Very similar';explain='Clearly related images — same scene or subject, with some changes in framing, colour or edits.';}
+    else if(sim>=60){verdict='Somewhat similar';explain='These images share a layout or colour palette, but they are different photos.';}
+    else{verdict='Different';explain='These are different images. Any resemblance is only in broad layout or colours.';}
+    $('sm1-sim').textContent=sim+'%';
+    $('sm1-ham').textContent=ham+' / 4096 bits differ';
+    $('sm1-pix').textContent=(pixDiff*100).toFixed(1)+'% avg. brightness difference';
+    $('sm1-verdict').textContent=verdict;
+    $('sm1-explain').textContent=explain;
+    var p1=$('sm1-img1'),p2=$('sm1-img2');p1.src=imgs[0].src;p2.src=imgs[1].src;p1.style.display='inline-block';p2.style.display='inline-block';
+    $('sm1-out').hidden=false;
+    showMsg($('sm1-msg'),'Comparison complete.',true);
+  }).catch(function(e){showMsg($('sm1-msg'),e.message,false);});
+}
+$('sm1-check').addEventListener('click',compare);
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

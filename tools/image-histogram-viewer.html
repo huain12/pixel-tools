@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Histogram Viewer – RGB Histogram Online</title>
+<meta name="description" content="View the RGB histogram of any image for free. See the tonal distribution of your photo and spot exposure problems.">
+<meta name="keywords" content="image histogram, photo histogram viewer, rgb histogram">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-histogram-viewer.html">
+<meta property="og:title" content="Image Histogram Viewer – RGB Histogram Online">
+<meta property="og:description" content="View the RGB histogram of any image for free. See the tonal distribution of your photo and spot exposure problems.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-histogram-viewer.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image Histogram Viewer – RGB Histogram Online">
+<meta name="twitter:description" content="View the RGB histogram of any image for free. See the tonal distribution of your photo and spot exposure problems.">
+<meta name="pth-tool" content="Image Histogram Viewer" data-href="/pixel-tools/tools/image-histogram-viewer.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Histogram Viewer","url":"https://huain12.github.io/pixel-tools/tools/image-histogram-viewer.html","applicationCategory":"Image Analysis","operatingSystem":"Any","description":"View the RGB histogram of any image for free. See the tonal distribution of your photo and spot exposure problems.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Analysis","item":"https://huain12.github.io/pixel-tools/categories/image-analysis.html"},{"@type":"ListItem","position":3,"name":"Image Histogram Viewer","item":"https://huain12.github.io/pixel-tools/tools/image-histogram-viewer.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-analysis.html">Image Analysis</a> &raquo; Image Histogram Viewer</nav>
+<h1>Image Histogram Viewer</h1>
+<p class="page-intro">See the RGB histogram of any image.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="hg-file">Upload an image</label><input id="hg-file" type="file" accept="image/*"></div>
+<div class="field check-row"><label><input id="hg-r" type="checkbox" checked> Red channel</label></div>
+<div class="field check-row"><label><input id="hg-g" type="checkbox" checked> Green channel</label></div>
+<div class="field check-row"><label><input id="hg-b" type="checkbox" checked> Blue channel</label></div>
+<div class="field check-row"><label><input id="hg-l" type="checkbox"> Luminance (brightness)</label></div>
+<button class="btn btn-primary" id="hg-view" type="button">Show histogram</button>
+<p class="alert" id="hg-msg" hidden></p>
+<p class="note">A histogram bunched to the left means the photo is underexposed; bunched to the right means overexposed. A healthy photo spreads across the middle.</p>
+</div>
+<div>
+<div class="canvas-wrap"><canvas id="hg-canvas" width="640" height="360" style="max-width:100%;height:auto;"></canvas></div>
+<div class="output" id="hg-out" hidden>
+<div class="stat-grid">
+<div class="stat"><strong id="hg-mean">–</strong><span>Mean brightness</span></div>
+<div class="stat"><strong id="hg-dark">–</strong><span>Shadows (&lt;32)</span></div>
+<div class="stat"><strong id="hg-mid">–</strong><span>Midtones</span></div>
+<div class="stat"><strong id="hg-bright">–</strong><span>Highlights (&gt;224)</span></div>
+</div>
+<p id="hg-verdict"></p>
+</div>
+</div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload a photo.</li><li>Choose which channels to show — red, green, blue and/or luminance.</li><li>Read the histogram: left is shadows, right is highlights.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is a histogram?</h3><p>A chart of how many pixels sit at each brightness level, from 0 (black) on the left to 255 (white) on the right — one line per colour channel.</p></div><div class="faq-item"><h3>What does a spike on the right mean?</h3><p>A lot of pixels are pure white — blown highlights with no detail. A spike on the left means crushed blacks.</p></div><div class="faq-item"><h3>Why do the channels look different?</h3><p>Because the photo has more of one colour than another — for example a sunset has a strong red channel and a weak blue one.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-quality-checker.html"><span class="tool-icon">🔍</span><strong>Image Quality Checker</strong><span>Check how sharp your image really is.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-dimensions-checker.html"><span class="tool-icon">📏</span><strong>Image Dimensions Checker</strong><span>Check the width, height and size of any image.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-similarity-checker.html"><span class="tool-icon">👯</span><strong>Image Similarity Checker</strong><span>Compare two images and see how similar they are.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var cv=$('hg-canvas'),ctx=cv.getContext('2d'),img=null,hist=null;
+function drawHist(){
+  ctx.fillStyle='#ffffff';ctx.fillRect(0,0,640,360);
+  ctx.strokeStyle='#cbd5e1';ctx.strokeRect(0.5,0.5,639,319);
+  if(!hist){ctx.fillStyle='#64748b';ctx.font='20px Arial';ctx.textAlign='center';ctx.fillText('Upload an image to see its histogram',320,170);return;}
+  var max=1;['r','g','b','l'].forEach(function(ch){for(var i=0;i<256;i++){if(hist[ch][i]>max)max=hist[ch][i];}});
+  var show={r:$('hg-r').checked,g:$('hg-g').checked,b:$('hg-b').checked,l:$('hg-l').checked};
+  var colors={r:'rgba(239,68,68,0.75)',g:'rgba(34,197,94,0.75)',b:'rgba(59,130,246,0.75)',l:'rgba(15,23,42,0.9)'};
+  ['r','g','b','l'].forEach(function(ch){
+    if(!show[ch])return;
+    ctx.fillStyle=colors[ch];
+    for(var i=0;i<256;i++){var h=hist[ch][i]/max*300;if(h>0)ctx.fillRect(i*2.5,320-h,2.5,h);}
+  });
+  ctx.fillStyle='#334155';ctx.font='13px Arial';ctx.textAlign='left';
+  ctx.fillText('0 (black)',6,345);ctx.textAlign='center';ctx.fillText('128',320,345);ctx.textAlign='right';ctx.fillText('255 (white)',634,345);
+}
+function analyse(){
+  var s=Math.min(1,400/img.naturalWidth,400/img.naturalHeight);
+  var w=Math.max(1,Math.round(img.naturalWidth*s)),h=Math.max(1,Math.round(img.naturalHeight*s));
+  var c=document.createElement('canvas');c.width=w;c.height=h;
+  var cx=c.getContext('2d');cx.drawImage(img,0,0,w,h);
+  var d=cx.getImageData(0,0,w,h).data;
+  hist={r:new Array(256).fill(0),g:new Array(256).fill(0),b:new Array(256).fill(0),l:new Array(256).fill(0)};
+  var sum=0,dark=0,mid=0,bright=0,n=w*h;
+  for(var i=0;i<d.length;i+=4){
+    hist.r[d[i]]++;hist.g[d[i+1]]++;hist.b[d[i+2]]++;
+    var lum=Math.round(0.2126*d[i]+0.7152*d[i+1]+0.0722*d[i+2]);hist.l[lum]++;sum+=lum;
+    if(lum<32)dark++;else if(lum>224)bright++;else mid++;
+  }
+  $('hg-mean').textContent=(sum/n).toFixed(1)+' / 255';
+  $('hg-dark').textContent=(dark/n*100).toFixed(1)+'%';
+  $('hg-mid').textContent=(mid/n*100).toFixed(1)+'%';
+  $('hg-bright').textContent=(bright/n*100).toFixed(1)+'%';
+  var mean=sum/n,verdict;
+  if(dark/n>0.4)verdict='This photo is mostly shadows — it looks underexposed. Try brightening it or re-shooting with more light.';
+  else if(bright/n>0.25)verdict='A large part of this photo is near-white — highlights may be blown out. Reduce exposure next time.';
+  else if(mean<70)verdict='Overall a dark image, but the tones are spread out — there is still detail to recover in editing.';
+  else if(mean>200)verdict='Overall a very bright image. Check that the highlights still hold detail.';
+  else verdict='The tones are well spread across shadows, midtones and highlights — a balanced exposure.';
+  $('hg-verdict').textContent=verdict;
+  $('hg-out').hidden=false;
+  drawHist();
+}
+$('hg-file').addEventListener('change',function(){hideMsg($('hg-msg'));loadImageFile(this.files[0]).then(function(im){img=im;hist=null;analyse();}).catch(function(e){showMsg($('hg-msg'),e.message,false);});});
+['hg-r','hg-g','hg-b','hg-l'].forEach(function(id){$(id).addEventListener('change',drawHist);});
+$('hg-view').addEventListener('click',function(){if(!img){showMsg($('hg-msg'),'Please upload an image first.',false);return;}analyse();showMsg($('hg-msg'),'Histogram drawn from the real pixels of your image.',true);});
+drawHist();
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

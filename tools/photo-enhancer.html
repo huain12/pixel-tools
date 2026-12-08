@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Enhancer – Improve Image Quality Online Free</title>
+<meta name="description" content="Enhance your photos for free. Auto-fix brightness, contrast and sharpness in one click, or fine-tune every setting yourself.">
+<meta name="keywords" content="photo enhancer, enhance image quality, improve photo online">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/photo-enhancer.html">
+<meta property="og:title" content="Photo Enhancer – Improve Image Quality Online Free">
+<meta property="og:description" content="Enhance your photos for free. Auto-fix brightness, contrast and sharpness in one click, or fine-tune every setting yourself.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/photo-enhancer.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Photo Enhancer – Improve Image Quality Online Free">
+<meta name="twitter:description" content="Enhance your photos for free. Auto-fix brightness, contrast and sharpness in one click, or fine-tune every setting yourself.">
+<meta name="pth-tool" content="Photo Enhancer" data-href="/pixel-tools/tools/photo-enhancer.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Photo Enhancer","url":"https://huain12.github.io/pixel-tools/tools/photo-enhancer.html","applicationCategory":"Photo Effects","operatingSystem":"Any","description":"Enhance your photos for free. Auto-fix brightness, contrast and sharpness in one click, or fine-tune every setting yourself.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Photo Effects","item":"https://huain12.github.io/pixel-tools/categories/photo-effects.html"},{"@type":"ListItem","position":3,"name":"Photo Enhancer","item":"https://huain12.github.io/pixel-tools/tools/photo-enhancer.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/photo-effects.html">Photo Effects</a> &raquo; Photo Enhancer</nav>
+<h1>Photo Enhancer</h1>
+<p class="page-intro">Enhance your photos in one click. Auto-fix brightness, contrast and sharpness, or fine-tune every setting yourself with live sliders.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="row"><button class="btn btn-primary" id="auto-btn" type="button" disabled>Auto enhance</button>
+<button class="btn" id="reset-btn" type="button" disabled>Reset</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download enhanced image</button></div>
+<div class="slider-row"><label for="bri">Brightness</label><input type="range" id="bri" min="-60" max="60" value="0"><output id="bri-out">0</output></div>
+<div class="slider-row"><label for="con">Contrast</label><input type="range" id="con" min="-60" max="60" value="0"><output id="con-out">0</output></div>
+<div class="slider-row"><label for="sat">Saturation</label><input type="range" id="sat" min="-100" max="100" value="0"><output id="sat-out">0</output></div>
+<div class="slider-row"><label for="shp">Sharpness</label><input type="range" id="shp" min="0" max="100" value="0"><output id="shp-out">0</output></div>
+<div class="row"><button class="btn" id="hold-btn" type="button" disabled>Hold to see original</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Upload a photo, then click Auto enhance or move the sliders.</p>
+<div class="canvas-wrap"><canvas id="cv"></canvas></div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload a dull, dark or washed-out photo that needs a lift.</li><li>Click Auto enhance — the tool measures the real brightness range of your photo and corrects it.</li><li>Fine-tune brightness, contrast, saturation and sharpness with the sliders.</li><li>Hold the 'see original' button to compare, then download the enhanced image.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What does Auto enhance actually do?</h3><p>It reads the brightness histogram of your photo, stretches the dark and light ends, adds a little contrast and colour, and applies a gentle sharpening pass.</p></div><div class="faq-item"><h3>Will enhancing reduce quality?</h3><p>No — the download is a lossless PNG at the original resolution. Nothing is upscaled or recompressed.</p></div><div class="faq-item"><h3>Can I undo the auto enhance?</h3><p>Yes — Reset restores the original image and zeroes every slider.</p></div><div class="faq-item"><h3>Does this work on dark photos?</h3><p>Yes, dark and washed-out photos improve the most, because the auto levels stretch fixes exactly that problem.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-filters.html"><span class="tool-icon">🌈</span><span class="cat">Photo Effects</span><strong>Image Filters</strong><span>Apply stunning Instagram-style filters to photos.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-to-cartoon.html"><span class="tool-icon">🎭</span><span class="cat">Photo Effects</span><strong>Image to Cartoon</strong><span>Turn your photos into cartoon art.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="vignette-maker.html"><span class="tool-icon">🌑</span><span class="cat">Photo Effects</span><strong>Vignette Maker</strong><span>Add a soft vignette to focus attention on your subject.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), cv = document.getElementById('cv'),
+    ctx = cv.getContext('2d'), alertEl = document.getElementById('alert'),
+    statusEl = document.getElementById('status'),
+    autoBtn = document.getElementById('auto-btn'), resetBtn = document.getElementById('reset-btn'),
+    dlBtn = document.getElementById('dl-btn'), holdBtn = document.getElementById('hold-btn');
+  var sliders = {};
+  ['bri', 'con', 'sat', 'shp'].forEach(function (id) {
+    sliders[id] = { el: document.getElementById(id), out: document.getElementById(id + '-out') };
+    sliders[id].el.addEventListener('input', function () { sliders[id].out.textContent = sliders[id].el.value; render(); });
+  });
+  var orig = null, fileName = 'image';
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function loadFile(f) {
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr(); fileName = f.name.replace(/\.[^.]+$/, '');
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      cv.width = img.width; cv.height = img.height;
+      ctx.drawImage(img, 0, 0);
+      orig = ctx.getImageData(0, 0, cv.width, cv.height);
+      autoBtn.disabled = false; resetBtn.disabled = false; dlBtn.disabled = false; holdBtn.disabled = false;
+      statusEl.textContent = 'Image loaded (' + img.width + ' x ' + img.height + '). Click Auto enhance or adjust the sliders.';
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    img.src = url;
+  }
+  fileEl.addEventListener('change', function () { loadFile(fileEl.files[0]); });
+  function render() {
+    if (!orig) return;
+    var w = orig.width, h = orig.height;
+    var bri = +sliders.bri.el.value, con = +sliders.con.el.value,
+      sat = +sliders.sat.el.value, shp = +sliders.shp.el.value;
+    var out = new ImageData(new Uint8ClampedArray(orig.data), w, h);
+    var d = out.data;
+    var cF = (259 * (con + 255)) / (255 * (259 - con));
+    var sF = 1 + sat / 100;
+    for (var i = 0; i < d.length; i += 4) {
+      var r = d[i], g = d[i + 1], b = d[i + 2];
+      r = cF * (r - 128) + 128 + bri;
+      g = cF * (g - 128) + 128 + bri;
+      b = cF * (b - 128) + 128 + bri;
+      var lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      d[i] = lum + (r - lum) * sF;
+      d[i + 1] = lum + (g - lum) * sF;
+      d[i + 2] = lum + (b - lum) * sF;
+    }
+    if (shp > 0) {
+      var amt = shp / 100;
+      var src = new Uint8ClampedArray(d);
+      for (var y = 1; y < h - 1; y++) {
+        for (var x = 1; x < w - 1; x++) {
+          var idx = (y * w + x) * 4;
+          for (var ch = 0; ch < 3; ch++) {
+            var lap = 4 * src[idx + ch] - src[idx - 4 + ch] - src[idx + 4 + ch] - src[idx - w * 4 + ch] - src[idx + w * 4 + ch];
+            d[idx + ch] = src[idx + ch] + amt * lap;
+          }
+        }
+      }
+    }
+    ctx.putImageData(out, 0, 0);
+  }
+  autoBtn.addEventListener('click', function () {
+    if (!orig) return;
+    var d = orig.data, hist = new Uint32Array(256);
+    for (var i = 0; i < d.length; i += 16) {
+      var l = Math.round(0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]);
+      hist[l]++;
+    }
+    var total = 0; for (var k = 0; k < 256; k++) total += hist[k];
+    var lo = 0, hi = 255, acc = 0;
+    for (var a = 0; a < 256; a++) { acc += hist[a]; if (acc > total * 0.01) { lo = a; break; } }
+    acc = 0;
+    for (var b = 255; b >= 0; b--) { acc += hist[b]; if (acc > total * 0.01) { hi = b; break; } }
+    var mid = (lo + hi) / 2;
+    var briV = Math.max(-40, Math.min(40, Math.round((128 - mid) * 0.35)));
+    var range = hi - lo;
+    var conV = range < 200 ? Math.round((200 - range) * 0.18) : 0;
+    conV = Math.max(-20, Math.min(30, conV));
+    sliders.bri.el.value = briV; sliders.bri.out.textContent = briV;
+    sliders.con.el.value = conV; sliders.con.out.textContent = conV;
+    sliders.sat.el.value = 18; sliders.sat.out.textContent = 18;
+    sliders.shp.el.value = 30; sliders.shp.out.textContent = 30;
+    render();
+    statusEl.textContent = 'Auto enhance applied (brightness ' + briV + ', contrast ' + conV + ', saturation +18, sharpness 30). Fine-tune with the sliders.';
+  });
+  resetBtn.addEventListener('click', function () {
+    ['bri', 'con', 'sat', 'shp'].forEach(function (id) { sliders[id].el.value = 0; sliders[id].out.textContent = 0; });
+    if (orig) ctx.putImageData(orig, 0, 0);
+    statusEl.textContent = 'Reset to the original image.';
+  });
+  holdBtn.addEventListener('pointerdown', function () { if (orig) ctx.putImageData(orig, 0, 0); });
+  holdBtn.addEventListener('pointerup', render);
+  holdBtn.addEventListener('pointerleave', render);
+  dlBtn.addEventListener('click', function () {
+    if (!orig) return;
+    cv.toBlob(function (b) {
+      if (!b) { showErr('Could not create the image file.'); return; }
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(b); a.download = fileName + '-enhanced.png'; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    }, 'image/png');
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

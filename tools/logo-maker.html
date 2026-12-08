@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logo Maker – Design a Logo Online Free</title>
+<meta name="description" content="Design a simple logo for free. Pick a shape, text and colours, then download your logo as PNG or SVG.">
+<meta name="keywords" content="logo maker online, free logo creator, simple logo design">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/logo-maker.html">
+<meta property="og:title" content="Logo Maker – Design a Logo Online Free">
+<meta property="og:description" content="Design a simple logo for free. Pick a shape, text and colours, then download your logo as PNG or SVG.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/logo-maker.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Logo Maker – Design a Logo Online Free">
+<meta name="twitter:description" content="Design a simple logo for free. Pick a shape, text and colours, then download your logo as PNG or SVG.">
+<meta name="pth-tool" content="Logo Maker" data-href="/pixel-tools/tools/logo-maker.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Logo Maker","url":"https://huain12.github.io/pixel-tools/tools/logo-maker.html","applicationCategory":"Typography &amp; Design","operatingSystem":"Any","description":"Design a simple logo for free. Pick a shape, text and colours, then download your logo as PNG or SVG.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Typography &amp; Design","item":"https://huain12.github.io/pixel-tools/categories/typography-design.html"},{"@type":"ListItem","position":3,"name":"Logo Maker","item":"https://huain12.github.io/pixel-tools/tools/logo-maker.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/typography-design.html">Typography &amp; Design</a> &raquo; Logo Maker</nav>
+<h1>Logo Maker</h1>
+<p class="page-intro">Design a simple logo and download it as PNG or SVG.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="lg-text">Brand / logo text</label><input id="lg-text" type="text" value="Pixel Studio"></div>
+<div class="field"><label for="lg-tag">Tagline (optional)</label><input id="lg-tag" type="text" value="DESIGN THAT SHINES"></div>
+<div class="field"><label for="lg-shape">Shape</label><select id="lg-shape">
+<option value="circle">Circle badge</option><option value="rounded">Rounded square</option><option value="hex">Hexagon</option><option value="shield">Shield</option><option value="none">No shape — text only</option>
+</select></div>
+<div class="row">
+<div class="field"><label for="lg-shape-c">Shape colour</label><input id="lg-shape-c" type="color" value="#4f46e5"></div>
+<div class="field"><label for="lg-text-c">Text colour</label><input id="lg-text-c" type="color" value="#ffffff"></div>
+<div class="field"><label for="lg-bg">Background</label><input id="lg-bg" type="color" value="#0f172a"></div>
+</div>
+<div class="row">
+<div class="field"><label for="lg-font">Font</label><select id="lg-font"><option value="Arial">Arial</option><option value="Georgia">Georgia</option><option value="Courier New">Courier New</option><option value="Verdana">Verdana</option><option value="Trebuchet MS">Trebuchet MS</option><option value="Impact">Impact</option><option value="Times New Roman">Times New Roman</option></select></div>
+<div class="field"><label for="lg-size">Text size (px)</label><input id="lg-size" type="number" value="72" min="24" max="160"></div>
+</div>
+<div class="field check-row"><label><input id="lg-trans" type="checkbox"> Transparent background (PNG only)</label></div>
+<div class="row"><button class="btn btn-primary" id="lg-make" type="button">Generate logo</button>
+<button class="btn btn-secondary" id="lg-png" type="button" disabled>Download PNG</button>
+<button class="btn btn-secondary" id="lg-svg" type="button" disabled>Download SVG</button></div>
+<p class="alert" id="lg-msg" hidden></p>
+</div>
+<div><div class="canvas-wrap"><canvas id="lg-canvas" width="1000" height="1000" style="max-width:100%;height:auto;"></canvas></div>
+<p class="note">PNG is 1000×1000 — good for profiles and posts. SVG scales to any size without losing sharpness.</p></div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Type your brand name and an optional tagline.</li><li>Pick a shape and colours — the preview updates live.</li><li>Download the logo as a PNG or as a scalable SVG file.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is the difference between PNG and SVG?</h3><p>PNG is a fixed-size image (1000×1000 here). SVG is vector code that stays sharp at any size — best for websites and print.</p></div><div class="faq-item"><h3>Can I use the logo commercially?</h3><p>Yes — it is your text and your colours, generated in your browser. There are no watermarks or licence fees.</p></div><div class="faq-item"><h3>How do I get a transparent logo?</h3><p>Tick the transparent background box before downloading the PNG. The SVG always has a transparent background.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="text-effects-generator.html"><span class="tool-icon">✨</span><strong>Text Effects Generator</strong><span>Create 3D, shadow and gradient text images.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="watermark-adder.html"><span class="tool-icon">©️</span><strong>Watermark Adder</strong><span>Add a text or image watermark to protect photos.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="text-to-image.html"><span class="tool-icon">🔤</span><strong>Text to Image</strong><span>Create stunning images from text.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var cv=$('lg-canvas'),ctx=cv.getContext('2d');
+function shapePath(c,x,y,r,shape){
+  c.beginPath();
+  if(shape==='circle'){c.arc(x,y,r,0,Math.PI*2);}
+  else if(shape==='rounded'){var w=r*1.7,h=r*1.7,rad=40;c.moveTo(x-w/2+rad,y-h/2);c.arcTo(x+w/2,y-h/2,x+w/2,y+h/2,rad);c.arcTo(x+w/2,y+h/2,x-w/2,y+h/2,rad);c.arcTo(x-w/2,y+h/2,x-w/2,y-h/2,rad);c.arcTo(x-w/2,y-h/2,x+w/2,y-h/2,rad);c.closePath();}
+  else if(shape==='hex'){for(var i=0;i<6;i++){var a=Math.PI/3*i-Math.PI/6;var px=x+r*Math.cos(a),py=y+r*Math.sin(a);if(i===0)c.moveTo(px,py);else c.lineTo(px,py);}c.closePath();}
+  else if(shape==='shield'){c.moveTo(x,y-r);c.lineTo(x+r*0.85,y-r*0.5);c.lineTo(x+r*0.85,y+r*0.3);c.quadraticCurveTo(x+r*0.85,y+r*0.85,x,y+r);c.quadraticCurveTo(x-r*0.85,y+r*0.85,x-r*0.85,y+r*0.3);c.lineTo(x-r*0.85,y-r*0.5);c.closePath();}
+}
+function render(){
+  cv.width=1000;cv.height=1000;ctx.clearRect(0,0,1000,1000);
+  if(!$('lg-trans').checked){ctx.fillStyle=$('lg-bg').value;ctx.fillRect(0,0,1000,1000);}
+  var shape=$('lg-shape').value,cy=500;
+  if(shape!=='none'){shapePath(ctx,500,cy,330,shape);ctx.fillStyle=$('lg-shape-c').value;ctx.fill();}
+  var size=Math.max(24,Math.min(160,parseInt($('lg-size').value,10)||72));
+  ctx.fillStyle=$('lg-text-c').value;ctx.textAlign='center';ctx.textBaseline='middle';
+  ctx.font='bold '+size+'px '+$('lg-font').value;
+  var lines=wrapText(ctx,$('lg-text').value||'Logo',shape==='none'?880:560);
+  var lh=size*1.15,startY=cy-(lines.length-1)*lh/2;
+  lines.forEach(function(l,i){ctx.fillText(l,500,startY+i*lh);});
+  var tag=($('lg-tag').value||'').trim();
+  if(tag){ctx.font='28px '+$('lg-font').value;ctx.globalAlpha=0.85;ctx.fillText(tag.toUpperCase(),500,startY+lines.length*lh+30);ctx.globalAlpha=1;}
+  $('lg-png').disabled=false;$('lg-svg').disabled=false;
+}
+function svgText(){
+  var shape=$('lg-shape').value,shapeSvg='';
+  var sc=esc($('lg-shape-c').value),tc=esc($('lg-text-c').value),bg=esc($('lg-bg').value);
+  if(shape==='circle')shapeSvg='<circle cx="500" cy="500" r="330" fill="'+sc+'"/>';
+  else if(shape==='rounded')shapeSvg='<rect x="219" y="219" width="562" height="562" rx="40" fill="'+sc+'"/>';
+  else if(shape==='hex')shapeSvg='<polygon points="786,335 786,665 500,830 214,665 214,335 500,170" fill="'+sc+'"/>';
+  else if(shape==='shield')shapeSvg='<path d="M500 170 L780 335 L780 605 Q780 780 500 830 Q220 780 220 605 L220 335 Z" fill="'+sc+'"/>';
+  var bgSvg=$('lg-trans').checked?'':'<rect width="1000" height="1000" fill="'+bg+'"/>';
+  var size=Math.max(24,Math.min(160,parseInt($('lg-size').value,10)||72));
+  var font=esc($('lg-font').value);
+  var txt=esc($('lg-text').value||'Logo');
+  var tag=esc(($('lg-tag').value||'').trim().toUpperCase());
+  var tagSvg=tag?'<text x="500" y="640" font-family="'+font+'" font-size="28" fill="'+tc+'" text-anchor="middle" opacity="0.85">'+tag+'</text>':'';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">'+bgSvg+shapeSvg+'<text x="500" y="500" font-family="'+font+'" font-size="'+size+'" font-weight="bold" fill="'+tc+'" text-anchor="middle" dominant-baseline="middle">'+txt+'</text>'+tagSvg+'</svg>';
+}
+['lg-text','lg-tag','lg-shape','lg-shape-c','lg-text-c','lg-bg','lg-font','lg-size','lg-trans'].forEach(function(id){$(id).addEventListener('input',render);$(id).addEventListener('change',render);});
+$('lg-make').addEventListener('click',function(){render();showMsg($('lg-msg'),'Logo generated. Download it as PNG or SVG.',true);});
+$('lg-png').addEventListener('click',function(){render();downloadCanvas(cv,'logo.png');});
+$('lg-svg').addEventListener('click',function(){downloadBlob(new Blob([svgText()],{type:'image/svg+xml'}),'logo.svg');});
+render();
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

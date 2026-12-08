@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Change Image DPI Online – DPI Converter Free</title>
+<meta name="description" content="Change your image DPI for free. Set the print resolution you need and download the updated image without losing quality.">
+<meta name="keywords" content="change image dpi, dpi converter, image dpi changer">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-dpi-changer.html">
+<meta property="og:title" content="Change Image DPI Online – DPI Converter Free">
+<meta property="og:description" content="Change your image DPI for free. Set the print resolution you need and download the updated image without losing quality.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-dpi-changer.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Change Image DPI Online – DPI Converter Free">
+<meta name="twitter:description" content="Change your image DPI for free. Set the print resolution you need and download the updated image without losing quality.">
+<meta name="pth-tool" content="Image DPI Changer" data-href="/pixel-tools/tools/image-dpi-changer.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image DPI Changer","url":"https://huain12.github.io/pixel-tools/tools/image-dpi-changer.html","applicationCategory":"Image Optimization","operatingSystem":"Any","description":"Change your image DPI for free. Set the print resolution you need and download the updated image without losing quality.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Optimization","item":"https://huain12.github.io/pixel-tools/categories/image-optimization.html"},{"@type":"ListItem","position":3,"name":"Image DPI Changer","item":"https://huain12.github.io/pixel-tools/tools/image-dpi-changer.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-optimization.html">Image Optimization</a> &raquo; Image DPI Changer</nav>
+<h1>Image DPI Changer</h1>
+<p class="page-intro">Change the DPI stored in your PNG or JPEG without touching a single pixel. Set the print resolution you need and download the updated image.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (PNG or JPEG)</label>
+<input type="file" id="file" accept="image/png,image/jpeg"></div>
+<div class="output hidden" id="out"><div class="stat-grid" id="stats"></div></div>
+<div class="slider-row"><label for="dpi">New DPI</label>
+<input type="number" id="dpi" min="1" max="1200" value="300" style="width:90px">
+<span class="hint">Common values: 72 (screen), 150 (office print), 300 (print).</span></div>
+<div class="row"><button class="btn btn-primary" id="go-btn" type="button" disabled>Change DPI &amp; download</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Upload a PNG or JPEG to see its current DPI. Only the DPI metadata changes — no pixel is resized or recompressed.</p>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload the PNG or JPEG you need to print — the one whose print size looks wrong.</li><li>Check the current DPI shown — some files store none at all.</li><li>Enter the DPI you need (72 for screen, 300 for print).</li><li>Download the updated file. The pixels are untouched; only the DPI value changes.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is DPI?</h3><p>Dots per inch — the print resolution stored in the file. It tells a printer how large the image should print, but it does not change the pixels or the on-screen size.</p></div><div class="faq-item"><h3>Will changing DPI resize my image?</h3><p>No. The width and height in pixels stay exactly the same. Only the metadata value that printers read is changed.</p></div><div class="faq-item"><h3>Why is WebP not supported?</h3><p>WebP files do not have a standard place to store DPI, so there is nothing meaningful to change. PNG and JPEG do.</p></div><div class="faq-item"><h3>My file says no DPI stored — is that a problem?</h3><p>Not at all. Many tools simply do not write a DPI value. This tool adds one for you.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-metadata-remover.html"><span class="tool-icon">🔒</span><span class="cat">Image Optimization</span><strong>Image Metadata Remover</strong><span>Strip EXIF and GPS data from your images before sharing.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-format-recommender.html"><span class="tool-icon">💡</span><span class="cat">Image Optimization</span><strong>Image Format Recommender</strong><span>Find the best image format for your picture and use case.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="srcset-generator.html"><span class="tool-icon">📱</span><span class="cat">Image Optimization</span><strong>Srcset Generator</strong><span>Generate responsive srcset code for your images.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), dpiEl = document.getElementById('dpi'),
+    goBtn = document.getElementById('go-btn'), alertEl = document.getElementById('alert'),
+    outEl = document.getElementById('out'), statsEl = document.getElementById('stats'),
+    statusEl = document.getElementById('status');
+  var buf = null, file = null, curDpi = null, kind = '';
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function readPngDpi(dv) {
+    var p = 8;
+    while (p + 8 <= dv.byteLength) {
+      var len = dv.getUint32(p, false), name = '';
+      for (var i = 0; i < 4; i++) name += String.fromCharCode(dv.getUint8(p + 4 + i));
+      if (name === 'pHYs') {
+        var ppm = dv.getUint32(p + 8, false), unit = dv.getUint8(p + 16);
+        if (unit === 1) return Math.round(ppm / 39.3701);
+        return null;
+      }
+      p += 12 + len;
+      if (name === 'IEND') break;
+    }
+    return null;
+  }
+  function readJpegDpi(dv) {
+    var off = 2;
+    while (off + 4 <= dv.byteLength) {
+      if (dv.getUint8(off) !== 0xFF) break;
+      var marker = dv.getUint8(off + 1), len = dv.getUint16(off + 2, false);
+      if (marker === 0xE0 && len >= 16) {
+        var id = '';
+        for (var i = 0; i < 5; i++) id += String.fromCharCode(dv.getUint8(off + 4 + i));
+        if (id.indexOf('JFIF') === 0) {
+          var unit = dv.getUint8(off + 11), xd = dv.getUint16(off + 12, false), yd = dv.getUint16(off + 14, false);
+          if (unit === 1) return xd;
+          if (unit === 2) return Math.round(xd * 2.54);
+          return null;
+        }
+      }
+      if (marker === 0xDA || marker === 0xD9) break;
+      off += 2 + len;
+    }
+    return null;
+  }
+  fileEl.addEventListener('change', function () {
+    file = fileEl.files[0];
+    if (!file) return;
+    if (!/^image\/(png|jpeg)$/.test(file.type)) { showErr('Please choose a PNG or JPEG image. WebP does not store DPI, so it is not supported here.'); return; }
+    hideErr();
+    kind = file.type === 'image/png' ? 'png' : 'jpeg';
+    var reader = new FileReader();
+    reader.onload = function () {
+      buf = reader.result;
+      var dv = new DataView(buf);
+      curDpi = kind === 'png' ? readPngDpi(dv) : readJpegDpi(dv);
+      statsEl.innerHTML =
+        '<div class="stat"><strong>File</strong><span>' + file.name + '</span></div>' +
+        '<div class="stat"><strong>Format</strong><span>' + kind.toUpperCase() + '</span></div>' +
+        '<div class="stat"><strong>Current DPI</strong><span>' + (curDpi ? curDpi + ' DPI' : 'Not stored in file') + '</span></div>' +
+        '<div class="stat"><strong>File size</strong><span>' + (file.size / 1024).toFixed(1) + ' KB</span></div>';
+      outEl.classList.remove('hidden');
+      goBtn.disabled = false;
+      statusEl.textContent = curDpi ? 'Current DPI is ' + curDpi + '. Enter a new DPI and download.' : 'This file stores no DPI value yet. Enter a DPI and the tool will add one.';
+    };
+    reader.onerror = function () { showErr('Could not read the file.'); };
+    reader.readAsArrayBuffer(file);
+  });
+  function buildPng(dpi) {
+    var ppm = Math.round(dpi * 39.3701);
+    var dv = new DataView(buf);
+    var chunks = [], p = 8, physIdx = -1;
+    chunks.push(new Uint8Array(buf.slice(0, 8)));
+    while (p + 8 <= dv.byteLength) {
+      var len = dv.getUint32(p, false);
+      var name = '';
+      for (var i = 0; i < 4; i++) name += String.fromCharCode(dv.getUint8(p + 4 + i));
+      var chunk = new Uint8Array(buf.slice(p, p + 12 + len));
+      if (name === 'pHYs') physIdx = chunks.length;
+      chunks.push(chunk);
+      p += 12 + len;
+      if (name === 'IEND') break;
+    }
+    var data = new Uint8Array(9);
+    var ddv = new DataView(data.buffer);
+    ddv.setUint32(0, ppm, false); ddv.setUint32(4, ppm, false); data[8] = 1;
+    var phys = makeChunk('pHYs', data);
+    if (physIdx >= 0) chunks[physIdx] = phys;
+    else {
+      var idat = -1;
+      for (var i = 0; i < chunks.length; i++) {
+        var nm = String.fromCharCode(chunks[i][4], chunks[i][5], chunks[i][6], chunks[i][7]);
+        if (nm === 'IDAT') { idat = i; break; }
+      }
+      chunks.splice(idat >= 0 ? idat : chunks.length, 0, phys);
+    }
+    var total = chunks.reduce(function (a, c) { return a + c.length; }, 0);
+    var out = new Uint8Array(total), o = 0;
+    chunks.forEach(function (c) { out.set(c, o); o += c.length; });
+    return out.buffer;
+  }
+  function crc32(bytes) {
+    var table = crc32.table;
+    if (!table) {
+      table = crc32.table = new Int32Array(256);
+      for (var n = 0; n < 256; n++) {
+        var c = n;
+        for (var k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+        table[n] = c;
+      }
+    }
+    var crc = 0xFFFFFFFF;
+    for (var i = 0; i < bytes.length; i++) crc = table[(crc ^ bytes[i]) & 0xFF] ^ (crc >>> 8);
+    return (crc ^ 0xFFFFFFFF) >>> 0;
+  }
+  function makeChunk(name, data) {
+    var out = new Uint8Array(12 + data.length);
+    var dv = new DataView(out.buffer);
+    dv.setUint32(0, data.length, false);
+    for (var i = 0; i < 4; i++) out[4 + i] = name.charCodeAt(i);
+    out.set(data, 8);
+    var crcInput = new Uint8Array(4 + data.length);
+    crcInput.set(out.subarray(4, 8), 0); crcInput.set(data, 4);
+    dv.setUint32(8 + data.length, crc32(crcInput), false);
+    return out;
+  }
+  function buildJpeg(dpi) {
+    var src = new Uint8Array(buf);
+    var dv = new DataView(buf);
+    var off = 2, app0 = -1, app0Len = 0;
+    while (off + 4 <= dv.byteLength) {
+      if (dv.getUint8(off) !== 0xFF) break;
+      var marker = dv.getUint8(off + 1), len = dv.getUint16(off + 2, false);
+      if (marker === 0xE0) {
+        var id = '';
+        for (var i = 0; i < 5; i++) id += String.fromCharCode(dv.getUint8(off + 4 + i));
+        if (id.indexOf('JFIF') === 0) { app0 = off; app0Len = len; break; }
+      }
+      if (marker === 0xDA || marker === 0xD9) break;
+      off += 2 + len;
+    }
+    var jfif = new Uint8Array(20);
+    jfif.set([0xFF, 0xD8, 0xFF, 0xE0, 0, 16, 74, 70, 73, 70, 0, 1, 1, 1, 0, 1, 0, 1, 0, 0], 0);
+    var jdv = new DataView(jfif.buffer);
+    jdv.setUint16(14, dpi, false); jdv.setUint16(16, dpi, false);
+    if (app0 >= 0) {
+      var out = new Uint8Array(src.length);
+      out.set(src);
+      var odv = new DataView(out.buffer);
+      odv.setUint8(app0 + 11, 1);
+      odv.setUint16(app0 + 12, dpi, false);
+      odv.setUint16(app0 + 14, dpi, false);
+      return out.buffer;
+    }
+    var head = src.slice(0, 2), rest = src.slice(2);
+    var merged = new Uint8Array(2 + jfif.length + rest.length);
+    merged.set(head, 0); merged.set(jfif, 2); merged.set(rest, 2 + jfif.length);
+    return merged.buffer;
+  }
+  goBtn.addEventListener('click', function () {
+    if (!buf) return;
+    var dpi = parseInt(dpiEl.value, 10);
+    if (!dpi || dpi < 1 || dpi > 1200) { showErr('Enter a DPI between 1 and 1200.'); return; }
+    hideErr();
+    var outBuf = kind === 'png' ? buildPng(dpi) : buildJpeg(dpi);
+    var blob = new Blob([outBuf], { type: file.type });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = file.name.replace(/\.[^.]+$/, '') + '-' + dpi + 'dpi.' + (kind === 'png' ? 'png' : 'jpg');
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    statusEl.textContent = 'Downloaded with DPI set to ' + dpi + ' (was ' + (curDpi || 'not stored') + '). Image pixels were not changed.';
+    curDpi = dpi;
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

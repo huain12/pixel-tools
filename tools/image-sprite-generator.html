@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Sprite Generator – Make CSS Sprites Free</title>
+<meta name="description" content="Combine images into a sprite sheet for free. Upload your images, get one sprite file plus the ready-to-use CSS code.">
+<meta name="keywords" content="image sprite generator, css sprite maker, sprite sheet generator">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-sprite-generator.html">
+<meta property="og:title" content="Image Sprite Generator – Make CSS Sprites Free">
+<meta property="og:description" content="Combine images into a sprite sheet for free. Upload your images, get one sprite file plus the ready-to-use CSS code.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-sprite-generator.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Image Sprite Generator – Make CSS Sprites Free">
+<meta name="twitter:description" content="Combine images into a sprite sheet for free. Upload your images, get one sprite file plus the ready-to-use CSS code.">
+<meta name="pth-tool" content="Image Sprite Generator" data-href="/pixel-tools/tools/image-sprite-generator.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Sprite Generator","url":"https://huain12.github.io/pixel-tools/tools/image-sprite-generator.html","applicationCategory":"Image Optimization","operatingSystem":"Any","description":"Combine images into a sprite sheet for free. Upload your images, get one sprite file plus the ready-to-use CSS code.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Optimization","item":"https://huain12.github.io/pixel-tools/categories/image-optimization.html"},{"@type":"ListItem","position":3,"name":"Image Sprite Generator","item":"https://huain12.github.io/pixel-tools/tools/image-sprite-generator.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-optimization.html">Image Optimization</a> &raquo; Image Sprite Generator</nav>
+<h1>Image Sprite Generator</h1>
+<p class="page-intro">Combine several images into one sprite sheet and get the CSS code to use it. Fewer image requests means a faster website.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="files">Upload images (JPG, PNG or WebP — at least 2)</label>
+<input type="file" id="files" accept="image/jpeg,image/png,image/webp" multiple></div>
+<ul class="file-list" id="list"></ul>
+<div class="slider-row"><label for="cols">Columns</label>
+<input type="number" id="cols" min="1" max="8" value="4" style="width:70px">
+<label for="gap">Spacing (px)</label>
+<input type="number" id="gap" min="0" max="50" value="0" style="width:70px">
+<label for="bg">Background</label>
+<select id="bg"><option value="transparent">Transparent</option><option value="white">White</option><option value="black">Black</option></select></div>
+<div class="row"><button class="btn btn-primary" id="gen-btn" type="button" disabled>Generate sprite sheet</button>
+<button class="btn" id="clear-btn" type="button" disabled>Clear all</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download sprite PNG</button>
+<button class="btn" id="copy-btn" type="button" disabled>Copy CSS</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Add at least 2 images to build a sprite sheet.</p>
+<div class="canvas-wrap checkerboard"><canvas id="cv"></canvas></div>
+<h3>CSS code</h3>
+<pre class="codeblock" id="css-out">/* The CSS for your sprite sheet will appear here. */</pre>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload two or more icons, buttons or small graphics to combine into one sheet.</li><li>Choose the number of columns, spacing and background.</li><li>Click Generate sprite sheet to build the combined image and its CSS.</li><li>Download the sprite PNG and copy the CSS into your stylesheet.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What is a sprite sheet?</h3><p>One image file that contains many smaller images. Your CSS shows each piece with background-position, so a page loads one file instead of many.</p></div><div class="faq-item"><h3>Why are some cells bigger than the image inside?</h3><p>Every cell is sized to the largest image, so the grid stays aligned. For the smallest file, upload images that are already the same size.</p></div><div class="faq-item"><h3>Can I use the sprite with a transparent background?</h3><p>Yes — choose Transparent. The download is a PNG, which keeps transparency.</p></div><div class="faq-item"><h3>What should I name the sprite file?</h3><p>The CSS refers to it as sprite.png. If you rename the file, update the url() in the CSS to match.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="srcset-generator.html"><span class="tool-icon">📱</span><span class="cat">Image Optimization</span><strong>Srcset Generator</strong><span>Generate responsive srcset code for your images.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="auto-trim-image.html"><span class="tool-icon">✂️</span><span class="cat">Image Optimization</span><strong>Auto Trim Image</strong><span>Automatically trim empty borders from your images.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-format-recommender.html"><span class="tool-icon">💡</span><span class="cat">Image Optimization</span><strong>Image Format Recommender</strong><span>Find the best image format for your picture and use case.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var filesEl = document.getElementById('files'), listEl = document.getElementById('list'),
+    cv = document.getElementById('cv'), ctx = cv.getContext('2d'),
+    colsEl = document.getElementById('cols'), gapEl = document.getElementById('gap'),
+    bgEl = document.getElementById('bg'), genBtn = document.getElementById('gen-btn'),
+    clearBtn = document.getElementById('clear-btn'), dlBtn = document.getElementById('dl-btn'),
+    copyBtn = document.getElementById('copy-btn'), alertEl = document.getElementById('alert'),
+    statusEl = document.getElementById('status'), cssOut = document.getElementById('css-out');
+  var imgs = [], spriteName = 'sprite';
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  function refreshList() {
+    listEl.innerHTML = '';
+    imgs.forEach(function (it, i) {
+      var li = document.createElement('li');
+      var span = document.createElement('span');
+      span.textContent = (i + 1) + '. ' + it.name + ' (' + it.img.width + ' x ' + it.img.height + ')';
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'btn btn-small'; b.textContent = 'Remove';
+      b.addEventListener('click', function () { imgs.splice(i, 1); refreshList(); });
+      li.appendChild(span); li.appendChild(b); listEl.appendChild(li);
+    });
+    var ok = imgs.length >= 2;
+    genBtn.disabled = !ok; clearBtn.disabled = imgs.length === 0;
+    statusEl.textContent = imgs.length === 0 ? 'Add at least 2 images to build a sprite sheet.'
+      : imgs.length === 1 ? 'Add at least one more image.'
+      : imgs.length + ' images ready. Click "Generate sprite sheet".';
+  }
+  filesEl.addEventListener('change', function () {
+    hideErr();
+    var files = Array.prototype.slice.call(filesEl.files || []);
+    var bad = files.filter(function (f) { return !/^image\/(jpeg|png|webp)$/.test(f.type); });
+    if (bad.length) { showErr('Skipped ' + bad.length + ' file(s) — only JPG, PNG and WebP are supported.'); }
+    var good = files.filter(function (f) { return /^image\/(jpeg|png|webp)$/.test(f.type); });
+    if (!good.length) return;
+    if (!imgs.length) spriteName = good[0].name.replace(/\.[^.]+$/, '');
+    var pending = good.length;
+    good.forEach(function (f) {
+      var url = URL.createObjectURL(f), img = new Image();
+      img.onload = function () {
+        imgs.push({ name: f.name, img: img });
+        URL.revokeObjectURL(url);
+        if (--pending === 0) refreshList();
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); if (--pending === 0) refreshList(); };
+      img.src = url;
+    });
+    filesEl.value = '';
+  });
+  clearBtn.addEventListener('click', function () {
+    imgs = []; refreshList();
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    cv.width = 0; cv.height = 0;
+    cssOut.textContent = '/* The CSS for your sprite sheet will appear here. */';
+    dlBtn.disabled = true; copyBtn.disabled = true;
+  });
+  genBtn.addEventListener('click', function () {
+    if (imgs.length < 2) { showErr('Add at least 2 images first.'); return; }
+    var cols = Math.max(1, Math.min(8, parseInt(colsEl.value, 10) || 4));
+    var gap = Math.max(0, Math.min(50, parseInt(gapEl.value, 10) || 0));
+    var cellW = 0, cellH = 0;
+    imgs.forEach(function (it) { cellW = Math.max(cellW, it.img.width); cellH = Math.max(cellH, it.img.height); });
+    var rows = Math.ceil(imgs.length / cols);
+    cv.width = cols * cellW + (cols - 1) * gap;
+    cv.height = rows * cellH + (rows - 1) * gap;
+    if (bgEl.value === 'white') { ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, cv.width, cv.height); }
+    else if (bgEl.value === 'black') { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, cv.width, cv.height); }
+    else ctx.clearRect(0, 0, cv.width, cv.height);
+    var lines = ['/* Sprite sheet: ' + cv.width + ' x ' + cv.height + 'px, ' + imgs.length + ' images */',
+      '.sprite { background-image: url("sprite.png"); background-repeat: no-repeat; display: inline-block; }'];
+    imgs.forEach(function (it, i) {
+      var col = i % cols, row = Math.floor(i / cols);
+      var x = col * (cellW + gap), y = row * (cellH + gap);
+      ctx.drawImage(it.img, x, y);
+      var cls = 'sprite-' + (i + 1);
+      lines.push('.' + cls + ' { width: ' + it.img.width + 'px; height: ' + it.img.height + 'px; background-position: -' + x + 'px -' + y + 'px; }  /* ' + it.name + ' */');
+    });
+    var css = lines.join('\n');
+    cssOut.textContent = css;
+    dlBtn.disabled = false; copyBtn.disabled = false;
+    statusEl.textContent = 'Sprite sheet ready: ' + cv.width + ' x ' + cv.height + ' px, ' + rows + ' row(s) x ' + cols + ' column(s). Copy the CSS below or download the PNG.';
+  });
+  dlBtn.addEventListener('click', function () {
+    if (!cv.width) return;
+    cv.toBlob(function (b) {
+      if (!b) { showErr('Could not create the sprite PNG.'); return; }
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(b); a.download = 'sprite.png'; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    }, 'image/png');
+  });
+  copyBtn.addEventListener('click', function () {
+    var txt = cssOut.textContent;
+    function done() { statusEl.textContent = 'CSS copied to clipboard.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done, function () { fallbackCopy(txt); done(); });
+    } else { fallbackCopy(txt); done(); }
+  });
+  function fallbackCopy(txt) {
+    var ta = document.createElement('textarea');
+    ta.value = txt; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) { /* ignore */ }
+    document.body.removeChild(ta);
+  }
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

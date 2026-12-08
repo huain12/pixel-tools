@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Background to Photo – Change Background Online Free</title>
+<meta name="description" content="Add a new background to your photo for free. Upload a cutout, pick an image or colour background, and download the result in seconds.">
+<meta name="keywords" content="add background to photo, change photo background, photo background changer">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/add-background.html">
+<meta property="og:title" content="Add Background to Photo – Change Background Online Free">
+<meta property="og:description" content="Add a new background to your photo for free. Upload a cutout, pick an image or colour background, and download the result in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/add-background.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Add Background to Photo – Change Background Online Free">
+<meta name="twitter:description" content="Add a new background to your photo for free. Upload a cutout, pick an image or colour background, and download the result in seconds.">
+<meta name="pth-tool" content="Add Background" data-href="/pixel-tools/tools/add-background.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+/* Page-local styles for classes not yet in css/style.css (shell-owned file). */
+.drop-zone{border:2px dashed var(--border);border-radius:var(--radius);padding:28px 16px;text-align:center;cursor:pointer;background:var(--surface-2);transition:border-color .15s,background .15s}
+.drop-zone:hover,.drop-zone.drag-over{border-color:var(--primary);background:var(--primary-soft)}
+.drop-zone p{margin:4px 0;color:var(--muted)}
+.checkerboard{background-image:conic-gradient(#c9d2e0 0 25%,#ffffff 0 50%,#c9d2e0 0 75%,#ffffff 0);background-size:20px 20px}
+[data-theme="dark"] .checkerboard{background-image:conic-gradient(#2a3a58 0 25%,#16223a 0 50%,#2a3a58 0 75%,#16223a 0)}
+.progress-bar{height:12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--border);overflow:hidden;margin:10px 0 4px}
+.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--primary),#9333ea);transition:width .2s}
+.preview-canvas{border:1px solid var(--border);border-radius:var(--radius);display:block;width:100%;height:auto;background:var(--surface-2)}
+.bg-option{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--border);border-radius:999px;background:var(--surface);cursor:pointer;font-size:.92rem}
+.bg-option.active{border-color:var(--primary);background:var(--primary-soft);font-weight:700}
+.swatch{width:26px;height:26px;border-radius:50%;border:2px solid var(--border);cursor:pointer;padding:0}
+.swatch.active{border-color:var(--primary);outline:2px solid var(--primary)}
+.grad-swatch{width:64px;height:40px;border-radius:8px;border:2px solid var(--border);cursor:pointer;padding:0}
+.grad-swatch.active{border-color:var(--primary);outline:2px solid var(--primary)}
+.preview-note{font-size:.9rem;color:var(--muted)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Add Background","url":"https://huain12.github.io/pixel-tools/tools/add-background.html","applicationCategory":"MultimediaApplication","operatingSystem":"Any","description":"Add a new background to your photo for free. Upload a cutout, pick an image or colour background, and download the result in seconds.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Background Editing","item":"https://huain12.github.io/pixel-tools/categories/background-editing.html"},{"@type":"ListItem","position":3,"name":"Add Background","item":"https://huain12.github.io/pixel-tools/tools/add-background.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/background-editing.html">Background Editing</a> &raquo; Add Background</nav>
+<h1>Add Background to Photo</h1>
+<p class="page-intro">Give your photo a brand-new setting. This tool first cuts your subject out with AI, then places it onto a background you choose — one of your own photos, a solid colour, or a ready-made gradient. Free, no sign-up, no watermark.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Upload your photo">
+<p style="font-size:2rem;line-height:1">🌄</p>
+<p><strong>Drag &amp; drop your photo here</strong></p>
+<p>or</p>
+<p><button class="btn btn-primary" id="browse-btn" type="button">Browse Image</button></p>
+<p>JPG, JPEG, PNG or WebP &bull; up to 20 MB &bull; best under 2000 px</p>
+<input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+</div>
+<p id="file-info" class="preview-note" hidden></p>
+<div class="row" style="margin-top:12px">
+<button class="btn btn-primary" id="remove-btn" type="button" disabled>Cut Out Subject</button>
+<button class="btn btn-secondary" id="reset-btn" type="button">Reset</button>
+</div>
+<div id="progress-wrap" hidden>
+<div class="progress-bar" role="progressbar" aria-label="Processing progress"><div class="progress-fill" id="progress-fill"></div></div>
+<p id="progress-label" class="preview-note">Starting…</p>
+</div>
+<div id="alert" class="alert alert-warn" hidden></div>
+
+<div id="result" hidden>
+<h2 style="margin-top:20px">Your new background</h2>
+<canvas id="preview-canvas" class="preview-canvas checkerboard"></canvas>
+<div class="field" style="margin-top:14px">
+<label>Choose a background</label>
+<div class="row" id="bg-options">
+<button class="bg-option active" type="button" data-bg="image">My own photo</button>
+<button class="bg-option" type="button" data-bg="color">Solid colour</button>
+<button class="bg-option" type="button" data-bg="gradient">Gradient</button>
+</div>
+</div>
+<div class="field" id="bg-image-field">
+<label for="bg-image-input">Background photo</label>
+<input type="file" id="bg-image-input" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+<p class="preview-note">The background photo is cover-fitted behind your cutout — it fills the frame and any excess is cropped, so pick a photo at least as large as your subject photo for the sharpest result.</p>
+</div>
+<div class="field" id="color-field" hidden>
+<label for="bg-color">Background colour</label>
+<div class="row" style="align-items:center">
+<input type="color" id="bg-color" value="#2563eb" style="width:56px;height:40px;padding:2px">
+<button class="swatch" type="button" data-color="#ffffff" style="background:#ffffff" aria-label="White"></button>
+<button class="swatch" type="button" data-color="#000000" style="background:#000000" aria-label="Black"></button>
+<button class="swatch" type="button" data-color="#2563eb" style="background:#2563eb" aria-label="Blue"></button>
+<button class="swatch" type="button" data-color="#16a34a" style="background:#16a34a" aria-label="Green"></button>
+<button class="swatch" type="button" data-color="#dc2626" style="background:#dc2626" aria-label="Red"></button>
+<button class="swatch" type="button" data-color="#f59e0b" style="background:#f59e0b" aria-label="Orange"></button>
+<button class="swatch" type="button" data-color="#9333ea" style="background:#9333ea" aria-label="Purple"></button>
+<button class="swatch" type="button" data-color="#ec4899" style="background:#ec4899" aria-label="Pink"></button>
+</div>
+</div>
+<div class="field" id="gradient-field" hidden>
+<label>Gradient background</label>
+<div class="row" style="align-items:center">
+<button class="grad-swatch" type="button" data-grad="sunset" style="background:linear-gradient(135deg,#f59e0b,#dc2626,#7c3aed)" aria-label="Sunset gradient"></button>
+<button class="grad-swatch" type="button" data-grad="ocean" style="background:linear-gradient(135deg,#06b6d4,#2563eb,#1e1b4b)" aria-label="Ocean gradient"></button>
+<button class="grad-swatch" type="button" data-grad="forest" style="background:linear-gradient(135deg,#a3e635,#16a34a,#14532d)" aria-label="Forest gradient"></button>
+<button class="grad-swatch" type="button" data-grad="lavender" style="background:linear-gradient(135deg,#fbcfe8,#a78bfa,#6366f1)" aria-label="Lavender gradient"></button>
+<button class="grad-swatch" type="button" data-grad="mono" style="background:linear-gradient(135deg,#f8fafc,#94a3b8,#334155)" aria-label="Silver gradient"></button>
+</div>
+</div>
+<div class="row">
+<button class="btn btn-primary" id="download-btn" type="button">Download PNG</button>
+<button class="btn btn-secondary" id="another-btn" type="button">Process another image</button>
+</div>
+<div class="stat-grid output" id="stats" style="margin-top:14px"></div>
+</div>
+
+<div class="alert alert-ok" style="margin-top:16px">
+<strong>🔒 Private by design:</strong> both photos are processed entirely in this browser — the AI cutout runs on your own device and neither image is ever uploaded to a server. You can disconnect from the internet after the model has loaded once and keep working.
+</div>
+<div class="alert alert-warn">
+<strong>Please note — limitations:</strong> the first run downloads the AI model (about 42&nbsp;MB) and the WebAssembly runtime, so it takes longer and needs internet; later runs reuse the cached model. Photos are downscaled to a maximum of 2000&nbsp;px on the longest side before the cutout. You need a modern browser with WebAssembly (recent Chrome, Edge, Firefox or Safari). A background photo much smaller than your subject photo will look soft once it is stretched to fill the frame.
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps">
+<li>Upload the photo whose background you want to replace — drag &amp; drop it or click <strong>Browse Image</strong>.</li>
+<li>Click <strong>Cut Out Subject</strong>. The AI finds the main person or object and separates it from its old background, right in your browser.</li>
+<li>Pick your new setting: upload one of your own photos, choose a solid colour, or tap a ready-made gradient. The preview updates instantly, and your own photo is cover-fitted so it always fills the frame.</li>
+<li>Happy with the scene? Click <strong>Download PNG</strong>. You can switch backgrounds and download again as many times as you like — the cutout is only done once.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Can I use any photo as the new background?</h3><p>Yes — any JPG, PNG or WebP photo up to 20 MB. It is fitted to cover the whole frame, so landscape photos work best for landscape subjects and portrait photos for portrait subjects. If the background photo is much smaller than your subject photo it will look soft when stretched.</p></div>
+<div class="faq-item"><h3>Does the new background change the size of my photo?</h3><p>No. The downloaded image keeps your original photo's size and shape (up to the 2000 px processing limit). The background is cropped to fit behind your subject, never the other way round.</p></div>
+<div class="faq-item"><h3>Why does my subject have a faint edge from the old background?</h3><p>That is usually a halo from the original photo — bright or blurred pixels that sat right on the subject's outline. It shows up most on busy or low-contrast backgrounds. A photo with a clean, contrasting background behind the subject gives the tidiest edge.</p></div>
+<div class="faq-item"><h3>Are my photos uploaded anywhere?</h3><p>No. The AI cutout runs locally in your browser using WebAssembly, and your background photo never leaves your device either. Only the AI model files (about 42 MB) are downloaded once, from the library provider's CDN, and then cached.</p></div>
+<h2>Related tools</h2>
+<div class="related">
+<a href="background-remover.html">🖼️ Free AI Background Remover</a>
+<a href="background-color-changer.html">🎨 Background Color Changer</a>
+<a href="background-blur.html">🌫️ Background Blur</a>
+</div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script type="module">
+import { segmentImage, validateImageFile, formatBytes, canvasToBlob, downloadBlob, drawCover, loadImageFromBlob, MAX_SIDE } from "../js/bg-removal.js";
+
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var dropZone = $("drop-zone"), fileInput = $("file-input"), browseBtn = $("browse-btn"),
+    removeBtn = $("remove-btn"), resetBtn = $("reset-btn"), fileInfo = $("file-info"),
+    progressWrap = $("progress-wrap"), progressFill = $("progress-fill"), progressLabel = $("progress-label"),
+    alertBox = $("alert"), resultBox = $("result"), previewCanvas = $("preview-canvas"),
+    downloadBtn = $("download-btn"), anotherBtn = $("another-btn"), statsBox = $("stats"),
+    bgColorInput = $("bg-color"), colorField = $("color-field"),
+    bgImageField = $("bg-image-field"), bgImageInput = $("bg-image-input"),
+    gradientField = $("gradient-field");
+
+  var GRADIENTS = {
+    sunset: ["#f59e0b", "#dc2626", "#7c3aed"],
+    ocean: ["#06b6d4", "#2563eb", "#1e1b4b"],
+    forest: ["#a3e635", "#16a34a", "#14532d"],
+    lavender: ["#fbcfe8", "#a78bfa", "#6366f1"],
+    mono: ["#f8fafc", "#94a3b8", "#334155"]
+  };
+
+  var state = { file: null, seg: null, bgMode: "image", bgColor: "#2563eb", bgImg: null, grad: "sunset", busy: false };
+
+  function showAlert(msg, kind) {
+    alertBox.hidden = false;
+    alertBox.textContent = msg;
+    alertBox.className = "alert " + (kind || "alert-warn");
+  }
+  function hideAlert() { alertBox.hidden = true; }
+  function setProgress(pct, label) {
+    progressWrap.hidden = false;
+    progressFill.style.width = Math.max(0, Math.min(100, pct)) + "%";
+    progressLabel.textContent = label;
+  }
+
+  function pickFile(file) {
+    hideAlert();
+    var err = validateImageFile(file);
+    if (err) { showAlert(err, "alert-warn"); return; }
+    state.file = file;
+    state.seg = null;
+    resultBox.hidden = true;
+    fileInfo.hidden = false;
+    fileInfo.textContent = "Selected: " + file.name + " (" + formatBytes(file.size) + ", " + file.type + ")";
+    removeBtn.disabled = false;
+  }
+
+  dropZone.addEventListener("click", function (e) {
+    if (e.target !== browseBtn) fileInput.click();
+  });
+  browseBtn.addEventListener("click", function (e) { e.stopPropagation(); fileInput.click(); });
+  dropZone.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileInput.click(); }
+  });
+  ["dragenter", "dragover"].forEach(function (ev) {
+    dropZone.addEventListener(ev, function (e) { e.preventDefault(); dropZone.classList.add("drag-over"); });
+  });
+  ["dragleave", "drop"].forEach(function (ev) {
+    dropZone.addEventListener(ev, function (e) { e.preventDefault(); dropZone.classList.remove("drag-over"); });
+  });
+  dropZone.addEventListener("drop", function (e) {
+    if (e.dataTransfer.files.length) pickFile(e.dataTransfer.files[0]);
+  });
+  fileInput.addEventListener("change", function () {
+    if (fileInput.files.length) pickFile(fileInput.files[0]);
+  });
+
+  function renderPreview() {
+    if (!state.seg) return;
+    var w = state.seg.width, h = state.seg.height;
+    previewCanvas.width = w; previewCanvas.height = h;
+    var ctx = previewCanvas.getContext("2d");
+    if (state.bgMode === "color") {
+      ctx.fillStyle = state.bgColor; ctx.fillRect(0, 0, w, h);
+    } else if (state.bgMode === "gradient") {
+      var cols = GRADIENTS[state.grad] || GRADIENTS.sunset;
+      var g = ctx.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, cols[0]); g.addColorStop(0.55, cols[1]); g.addColorStop(1, cols[2]);
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    } else if (state.bgImg) {
+      drawCover(ctx, state.bgImg, w, h);
+    } else {
+      ctx.clearRect(0, 0, w, h);
+    }
+    ctx.drawImage(state.seg.cutoutCanvas, 0, 0);
+  }
+
+  document.querySelectorAll("#bg-options .bg-option").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("#bg-options .bg-option").forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      state.bgMode = btn.getAttribute("data-bg");
+      colorField.hidden = state.bgMode !== "color";
+      bgImageField.hidden = state.bgMode !== "image";
+      gradientField.hidden = state.bgMode !== "gradient";
+      if (state.bgMode === "image" && !state.bgImg) {
+        showAlert("Choose a background photo below — or pick a solid colour or gradient instead.", "alert-warn");
+      } else { hideAlert(); }
+      renderPreview();
+    });
+  });
+  bgColorInput.addEventListener("input", function () { state.bgColor = bgColorInput.value; renderPreview(); });
+  document.querySelectorAll(".swatch").forEach(function (s) {
+    s.addEventListener("click", function () {
+      document.querySelectorAll(".swatch").forEach(function (x) { x.classList.remove("active"); });
+      s.classList.add("active");
+      state.bgColor = s.getAttribute("data-color");
+      bgColorInput.value = state.bgColor;
+      renderPreview();
+    });
+  });
+  document.querySelectorAll(".grad-swatch").forEach(function (s) {
+    s.addEventListener("click", function () {
+      document.querySelectorAll(".grad-swatch").forEach(function (x) { x.classList.remove("active"); });
+      s.classList.add("active");
+      state.grad = s.getAttribute("data-grad");
+      renderPreview();
+    });
+  });
+  bgImageInput.addEventListener("change", function () {
+    var f = bgImageInput.files[0];
+    if (!f) return;
+    var err = validateImageFile(f);
+    if (err) { showAlert(err, "alert-warn"); return; }
+    loadImageFromBlob(f).then(function (img) {
+      state.bgImg = img;
+      hideAlert();
+      renderPreview();
+    }).catch(function (e) { showAlert(e.message, "alert-bad"); });
+  });
+
+  removeBtn.addEventListener("click", async function () {
+    if (!state.file || state.busy) return;
+    state.busy = true;
+    removeBtn.disabled = true;
+    hideAlert();
+    resultBox.hidden = true;
+    setProgress(2, "Starting — loading the AI model (first run downloads about 42 MB)…");
+    try {
+      var seg = await segmentImage(state.file, function (label, pct) { setProgress(pct, label); });
+      state.seg = seg;
+      renderPreview();
+      statsBox.innerHTML =
+        "<div><strong>Subject photo</strong><br>" + seg.origCanvas.width + " × " + seg.origCanvas.height + " px</div>" +
+        "<div><strong>Result</strong><br>" + seg.width + " × " + seg.height + " px PNG</div>" +
+        "<div><strong>Background</strong><br>" + (state.bgImg ? "Your photo" : state.bgMode === "color" ? "Solid colour" : state.bgMode === "gradient" ? "Gradient" : "Not chosen yet") + "</div>" +
+        "<div><strong>Downscaled</strong><br>" + (seg.wasDownscaled ? "Yes — to max " + MAX_SIDE + " px" : "No") + "</div>";
+      progressLabel.textContent = "Done — subject cut out. Now pick a background above and download.";
+      resultBox.hidden = false;
+      resultBox.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (e) {
+      showAlert(e && e.message ? e.message : "Something went wrong. Please try again.", "alert-bad");
+      progressWrap.hidden = true;
+    } finally {
+      state.busy = false;
+      removeBtn.disabled = false;
+    }
+  });
+
+  downloadBtn.addEventListener("click", async function () {
+    if (!state.seg) return;
+    if (state.bgMode === "image" && !state.bgImg) {
+      showAlert("Please choose a background photo first — or switch to a solid colour or gradient.", "alert-warn");
+      return;
+    }
+    downloadBtn.disabled = true;
+    try {
+      var blob = await canvasToBlob(previewCanvas, "image/png");
+      var base = (state.file ? state.file.name.replace(/\.[^.]+$/, "") : "image") || "image";
+      downloadBlob(blob, base + "-new-background.png");
+    } catch (e) {
+      showAlert("Could not create the download. Please try again.", "alert-bad");
+    } finally {
+      downloadBtn.disabled = false;
+    }
+  });
+
+  function resetAll() {
+    state.file = null; state.seg = null; state.bgMode = "image"; state.bgImg = null;
+    fileInput.value = ""; bgImageInput.value = "";
+    fileInfo.hidden = true; resultBox.hidden = true; progressWrap.hidden = true;
+    hideAlert();
+    removeBtn.disabled = true;
+    document.querySelectorAll("#bg-options .bg-option").forEach(function (b) {
+      b.classList.toggle("active", b.getAttribute("data-bg") === "image");
+    });
+    colorField.hidden = true; gradientField.hidden = true; bgImageField.hidden = false;
+  }
+  resetBtn.addEventListener("click", resetAll);
+  anotherBtn.addEventListener("click", resetAll);
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

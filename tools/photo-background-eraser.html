@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Background Eraser – Erase Background by Hand</title>
+<meta name="description" content="Erase your photo background by hand for free. Brush away what you do not need with an adjustable eraser and download a transparent PNG.">
+<meta name="keywords" content="erase photo background, background eraser tool, manual background remover">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/photo-background-eraser.html">
+<meta property="og:title" content="Photo Background Eraser – Erase Background by Hand">
+<meta property="og:description" content="Erase your photo background by hand for free. Brush away what you do not need with an adjustable eraser and download a transparent PNG.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/photo-background-eraser.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Photo Background Eraser – Erase Background by Hand">
+<meta name="twitter:description" content="Erase your photo background by hand for free. Brush away what you do not need with an adjustable eraser and download a transparent PNG.">
+<meta name="pth-tool" content="Photo Background Eraser" data-href="/pixel-tools/tools/photo-background-eraser.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Photo Background Eraser","url":"https://huain12.github.io/pixel-tools/tools/photo-background-eraser.html","applicationCategory":"Background Editing","operatingSystem":"Any","description":"Erase your photo background by hand for free. Brush away what you do not need with an adjustable eraser and download a transparent PNG.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Background Editing","item":"https://huain12.github.io/pixel-tools/categories/background-editing.html"},{"@type":"ListItem","position":3,"name":"Photo Background Eraser","item":"https://huain12.github.io/pixel-tools/tools/photo-background-eraser.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/background-editing.html">Background Editing</a> &raquo; Photo Background Eraser</nav>
+<h1>Photo Background Eraser</h1>
+<p class="page-intro">Erase the background by hand with an adjustable brush. Paint over the parts you do not want, undo any stroke, and download a transparent PNG.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="row"><button class="btn" id="undo-btn" type="button" disabled>Undo stroke</button>
+<button class="btn" id="reset-btn" type="button" disabled>Reset image</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download transparent PNG</button></div>
+<div class="slider-row"><label for="brush">Brush size</label>
+<input type="range" id="brush" min="4" max="140" value="40"><output id="brush-out">40 px</output>
+<span class="hint">Drag on the image to erase. Use a small brush near edges.</span></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<p class="hint" id="status">Upload an image to start erasing its background by hand.</p>
+<div class="canvas-wrap checkerboard"><canvas id="cv"></canvas></div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload the photo you want to clean up.</li><li>Choose a brush size — big for open areas, small near the edges of your subject.</li><li>Drag over the background to erase it. The checkerboard shows what is now transparent.</li><li>Undo any stroke you do not like, then download a transparent PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>When should I erase by hand instead of using a remover?</h3><p>When the background is busy or similar in colour to your subject. A hand eraser gives you full control over exactly what stays and what goes.</p></div><div class="faq-item"><h3>How many undo steps are there?</h3><p>Up to 25 strokes. Reset restores the original image completely.</p></div><div class="faq-item"><h3>Will the download keep the transparency?</h3><p>Yes — the download is a PNG with a real alpha channel, so it stays transparent in other editors and on websites.</p></div><div class="faq-item"><h3>Can I erase part of the subject by mistake?</h3><p>Yes, so work slowly near edges with a small brush. Undo removes only the last stroke, so small mistakes are cheap to fix.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="background-remover.html"><span class="tool-icon">🖼️</span><span class="cat">Background Editing</span><strong>Free AI Background Remover</strong><span>Remove image backgrounds instantly with AI — free, in your browser.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="background-blur.html"><span class="tool-icon">🌫️</span><span class="cat">Background Editing</span><strong>Background Blur</strong><span>Blur the background while keeping your subject sharp.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="chroma-key-remover.html"><span class="tool-icon">🟢</span><span class="cat">Background Editing</span><strong>Chroma Key Remover</strong><span>Remove a green-screen or any solid-colour background.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), cv = document.getElementById('cv'),
+    ctx = cv.getContext('2d'), alertEl = document.getElementById('alert'),
+    statusEl = document.getElementById('status'),
+    brushEl = document.getElementById('brush'), brushOut = document.getElementById('brush-out'),
+    undoBtn = document.getElementById('undo-btn'), resetBtn = document.getElementById('reset-btn'),
+    dlBtn = document.getElementById('dl-btn');
+  var orig = null, drawing = false, last = null, stack = [], fileName = 'image', erased = 0;
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  brushEl.addEventListener('input', function () { brushOut.textContent = brushEl.value + ' px'; });
+  function loadFile(f) {
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr(); fileName = f.name.replace(/\.[^.]+$/, '');
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      cv.width = img.width;
+      cv.height = img.height;
+      ctx.drawImage(img, 0, 0);
+      orig = ctx.getImageData(0, 0, cv.width, cv.height);
+      stack = []; erased = 0;
+      undoBtn.disabled = true; resetBtn.disabled = false; dlBtn.disabled = false;
+      statusEl.textContent = 'Image loaded (' + img.width + ' x ' + img.height + '). Drag on the image to erase the background.';
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    img.src = url;
+  }
+  fileEl.addEventListener('change', function () { loadFile(fileEl.files[0]); });
+  function pos(e) {
+    var rect = cv.getBoundingClientRect();
+    return { x: (e.clientX - rect.left) * cv.width / rect.width, y: (e.clientY - rect.top) * cv.height / rect.height };
+  }
+  function snapshot() {
+    stack.push(ctx.getImageData(0, 0, cv.width, cv.height));
+    if (stack.length > 25) stack.shift();
+    undoBtn.disabled = false;
+  }
+  cv.addEventListener('pointerdown', function (e) {
+    if (!orig) { showErr('Upload an image first.'); return; }
+    e.preventDefault(); snapshot(); drawing = true; last = pos(e); eraseAt(last);
+  });
+  cv.addEventListener('pointermove', function (e) {
+    if (!drawing) return;
+    var p = pos(e);
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.strokeStyle = 'rgba(0,0,0,1)'; ctx.lineWidth = +brushEl.value; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke();
+    ctx.globalCompositeOperation = 'source-over';
+    erased += Math.abs(p.x - last.x) + Math.abs(p.y - last.y);
+    last = p;
+  });
+  function eraseAt(p) {
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.fillStyle = 'rgba(0,0,0,1)';
+    ctx.beginPath(); ctx.arc(p.x, p.y, +brushEl.value / 2, 0, Math.PI * 2); ctx.fill();
+    ctx.globalCompositeOperation = 'source-over';
+  }
+  function endStroke() {
+    if (!drawing) return;
+    drawing = false;
+    statusEl.textContent = 'Erased a stroke. Undo is available (' + stack.length + ' step' + (stack.length === 1 ? '' : 's') + ' stored).';
+  }
+  cv.addEventListener('pointerup', endStroke);
+  cv.addEventListener('pointerleave', endStroke);
+  undoBtn.addEventListener('click', function () {
+    var s = stack.pop();
+    if (s) ctx.putImageData(s, 0, 0);
+    undoBtn.disabled = stack.length === 0;
+    statusEl.textContent = stack.length ? 'Undid the last stroke.' : 'Undid the last stroke — nothing left to undo.';
+  });
+  resetBtn.addEventListener('click', function () {
+    if (orig) { ctx.putImageData(orig, 0, 0); stack = []; undoBtn.disabled = true; statusEl.textContent = 'Reset to the original image.'; }
+  });
+  dlBtn.addEventListener('click', function () {
+    if (!orig) return;
+    cv.toBlob(function (b) {
+      if (!b) { showErr('Could not create the PNG file.'); return; }
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(b); a.download = fileName + '-erased.png'; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    }, 'image/png');
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

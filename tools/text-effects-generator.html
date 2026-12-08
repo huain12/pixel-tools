@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Effects Generator – 3D & Gradient Text Free</title>
+<meta name="description" content="Create fancy text effects for free. Make 3D, shadow and gradient text images and download them as PNG files.">
+<meta name="keywords" content="text effects generator, 3d text maker, fancy text image">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/text-effects-generator.html">
+<meta property="og:title" content="Text Effects Generator – 3D &amp; Gradient Text Free">
+<meta property="og:description" content="Create fancy text effects for free. Make 3D, shadow and gradient text images and download them as PNG files.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/text-effects-generator.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Text Effects Generator – 3D &amp; Gradient Text Free">
+<meta name="twitter:description" content="Create fancy text effects for free. Make 3D, shadow and gradient text images and download them as PNG files.">
+<meta name="pth-tool" content="Text Effects Generator" data-href="/pixel-tools/tools/text-effects-generator.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Text Effects Generator","url":"https://huain12.github.io/pixel-tools/tools/text-effects-generator.html","applicationCategory":"Typography &amp; Design","operatingSystem":"Any","description":"Create fancy text effects for free. Make 3D, shadow and gradient text images and download them as PNG files.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Typography &amp; Design","item":"https://huain12.github.io/pixel-tools/categories/typography-design.html"},{"@type":"ListItem","position":3,"name":"Text Effects Generator","item":"https://huain12.github.io/pixel-tools/tools/text-effects-generator.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/typography-design.html">Typography &amp; Design</a> &raquo; Text Effects Generator</nav>
+<h1>Text Effects Generator</h1>
+<p class="page-intro">Create 3D, shadow and gradient text images.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="te-text">Your text</label><input id="te-text" type="text" value="AWESOME"></div>
+<div class="field"><label for="te-effect">Effect</label><select id="te-effect">
+<option value="3d">3D extrude</option><option value="shadow">Long shadow</option><option value="gradient">Gradient fill</option><option value="neon">Neon glow</option><option value="outline">Outline only</option><option value="emboss">Emboss</option>
+</select></div>
+<div class="row">
+<div class="field"><label for="te-font">Font</label><select id="te-font"><option value="Arial">Arial</option><option value="Georgia">Georgia</option><option value="Courier New">Courier New</option><option value="Verdana">Verdana</option><option value="Trebuchet MS">Trebuchet MS</option><option value="Impact">Impact</option><option value="Times New Roman">Times New Roman</option></select></div>
+<div class="field"><label for="te-size">Font size (px)</label><input id="te-size" type="number" value="110" min="24" max="260"></div>
+</div>
+<div class="row">
+<div class="field"><label for="te-c1">Main colour</label><input id="te-c1" type="color" value="#facc15"></div>
+<div class="field"><label for="te-c2">Second colour</label><input id="te-c2" type="color" value="#db2777"></div>
+<div class="field"><label for="te-bg">Background</label><input id="te-bg" type="color" value="#0f172a"></div>
+</div>
+<div class="field"><label for="te-depth">Effect depth (px)</label><input id="te-depth" type="number" value="12" min="2" max="40"></div>
+<div class="row"><button class="btn btn-primary" id="te-make" type="button">Generate effect</button>
+<button class="btn btn-secondary" id="te-dl" type="button" disabled>Download PNG</button></div>
+<p class="alert" id="te-msg" hidden></p>
+</div>
+<div><div class="canvas-wrap"><canvas id="te-canvas" width="1200" height="630" style="max-width:100%;height:auto;"></canvas></div>
+<p class="note">1200×630 — the same size as a social media link preview, so it looks great when shared.</p></div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Type your text and pick an effect — 3D, shadow, gradient, neon, outline or emboss.</li><li>Choose the font, size and colours.</li><li>Generate the effect and download it as a PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Which effect works best for thumbnails?</h3><p>3D extrude and neon glow stand out best on small screens. Gradient fill is the cleanest for headers and banners.</p></div><div class="faq-item"><h3>Can I use a transparent background?</h3><p>This tool uses a solid background colour so the glow and shadow effects look right. Pick a background that matches where the image will be used.</p></div><div class="faq-item"><h3>What size is the download?</h3><p>1200×630 pixels — the standard size for link previews on social media.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="text-to-image.html"><span class="tool-icon">🔤</span><strong>Text to Image</strong><span>Create stunning images from text.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="logo-maker.html"><span class="tool-icon">🏷️</span><strong>Logo Maker</strong><span>Design a simple logo and download it as PNG or SVG.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="quote-maker.html"><span class="tool-icon">💬</span><strong>Quote Maker</strong><span>Turn your favourite quotes into beautiful images.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var cv=$('te-canvas'),ctx=cv.getContext('2d');
+function render(){
+  cv.width=1200;cv.height=630;
+  ctx.fillStyle=$('te-bg').value;ctx.fillRect(0,0,1200,630);
+  var size=Math.max(24,Math.min(260,parseInt($('te-size').value,10)||110));
+  var depth=Math.max(2,Math.min(40,parseInt($('te-depth').value,10)||12));
+  ctx.font='bold '+size+'px '+$('te-font').value;ctx.textAlign='center';ctx.textBaseline='middle';
+  var txt=$('te-text').value||'Text';
+  var lines=wrapText(ctx,txt,1080);var lh=size*1.15,startY=315-(lines.length-1)*lh/2;
+  var eff=$('te-effect').value,c1=$('te-c1').value,c2=$('te-c2').value;
+  lines.forEach(function(l,i){
+    var y=startY+i*lh;
+    if(eff==='3d'){
+      ctx.fillStyle=c2;for(var d=depth;d>0;d--){ctx.fillText(l,600+d, y+d);}
+      ctx.fillStyle=c1;ctx.fillText(l,600,y);
+    }else if(eff==='shadow'){
+      ctx.fillStyle=c2;ctx.globalAlpha=0.35;for(var s2=1;s2<=depth;s2++){ctx.fillText(l,600+s2*3,y+s2*3);}
+      ctx.globalAlpha=1;ctx.fillStyle=c1;ctx.fillText(l,600,y);
+    }else if(eff==='gradient'){
+      var g=ctx.createLinearGradient(600-ctx.measureText(l).width/2,0,600+ctx.measureText(l).width/2,0);
+      g.addColorStop(0,c1);g.addColorStop(1,c2);ctx.fillStyle=g;ctx.fillText(l,600,y);
+    }else if(eff==='neon'){
+      ctx.shadowColor=c1;ctx.shadowBlur=30;ctx.fillStyle=c1;ctx.fillText(l,600,y);ctx.fillText(l,600,y);
+      ctx.shadowBlur=0;ctx.fillStyle='#ffffff';ctx.fillText(l,600,y);
+    }else if(eff==='outline'){
+      ctx.lineWidth=4;ctx.strokeStyle=c1;ctx.strokeText(l,600,y);
+    }else if(eff==='emboss'){
+      ctx.fillStyle=c2;ctx.fillText(l,600+3,y+3);
+      ctx.fillStyle='#ffffff';ctx.globalAlpha=0.6;ctx.fillText(l,600-2,y-2);ctx.globalAlpha=1;
+      ctx.fillStyle=c1;ctx.fillText(l,600,y);
+    }
+  });
+  $('te-dl').disabled=false;
+}
+['te-text','te-effect','te-font','te-size','te-c1','te-c2','te-bg','te-depth'].forEach(function(id){$(id).addEventListener('input',render);$(id).addEventListener('change',render);});
+$('te-make').addEventListener('click',function(){render();showMsg($('te-msg'),'Text effect generated. Click Download PNG to save it.',true);});
+$('te-dl').addEventListener('click',function(){render();downloadCanvas(cv,'text-effect.png');});
+render();
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

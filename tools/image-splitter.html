@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Split Image Online – Image Splitter Free</title>
+<meta name="description" content="Split an image into equal parts for free. Choose rows and columns, then download every tile as a separate image.">
+<meta name="keywords" content="split image online, image splitter tool, cut image into parts">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-splitter.html">
+<meta property="og:title" content="Split Image Online – Image Splitter Free">
+<meta property="og:description" content="Split an image into equal parts for free. Choose rows and columns, then download every tile as a separate image.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-splitter.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Split Image Online – Image Splitter Free">
+<meta name="twitter:description" content="Split an image into equal parts for free. Choose rows and columns, then download every tile as a separate image.">
+<meta name="pth-tool" content="Image Splitter" data-href="/pixel-tools/tools/image-splitter.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Splitter","url":"https://huain12.github.io/pixel-tools/tools/image-splitter.html","applicationCategory":"Advanced Image Utilities","operatingSystem":"Any","description":"Split an image into equal parts for free. Choose rows and columns, then download every tile as a separate image.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Advanced Image Utilities","item":"https://huain12.github.io/pixel-tools/categories/advanced-image-utilities.html"},{"@type":"ListItem","position":3,"name":"Image Splitter","item":"https://huain12.github.io/pixel-tools/tools/image-splitter.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a> &raquo; Image Splitter</nav>
+<h1>Image Splitter</h1>
+<p class="page-intro">Split one image into equal tiles or parts.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="grid-2">
+<div>
+<div class="field"><label for="sp-file">Upload an image</label><input id="sp-file" type="file" accept="image/*"></div>
+<div class="row">
+<div class="field"><label for="sp-rows">Rows</label><input id="sp-rows" type="number" value="2" min="1" max="10"></div>
+<div class="field"><label for="sp-cols">Columns</label><input id="sp-cols" type="number" value="2" min="1" max="10"></div>
+</div>
+<div class="row"><button class="btn btn-primary" id="sp-split" type="button">Split image</button>
+<button class="btn btn-secondary" id="sp-all" type="button" disabled>Download all tiles</button></div>
+<p class="alert" id="sp-msg" hidden></p>
+<div id="sp-tiles" class="result-list"></div>
+<p class="note">Tiles are cut at full resolution — a 2000×2000 image split 2×2 gives four 1000×1000 tiles.</p>
+</div>
+<div><div class="canvas-wrap"><canvas id="sp-canvas" width="800" height="600" style="max-width:100%;height:auto;"></canvas></div>
+<p class="note">The preview shows the cut lines. Each tile downloads as its own PNG file.</p></div>
+</div>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload an image.</li><li>Choose how many rows and columns to cut it into (1–10 each).</li><li>Click Split image, then download any tile — or all of them at once.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What are image tiles used for?</h3><p>Instagram grids, puzzles, printing a large image on several pages, and splitting a photo across multiple posts.</p></div><div class="faq-item"><h3>Do the tiles keep full quality?</h3><p>Yes. The image is cut at its original resolution — nothing is resized or recompressed before the cut.</p></div><div class="faq-item"><h3>Why does Download all trigger several downloads?</h3><p>Browsers download one file at a time, so each tile is saved separately. Your browser may ask you to allow multiple downloads — click Allow.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="collage-maker.html"><span class="tool-icon">🖼️</span><strong>Collage Maker</strong><span>Create amazing photo collages in minutes.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-combiner.html"><span class="tool-icon">🧩</span><strong>Image Combiner</strong><span>Combine images side by side or stacked.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-compare-tool.html"><span class="tool-icon">↔️</span><strong>Image Compare Tool</strong><span>Compare two images with a draggable slider.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#10011;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+function $(id){return document.getElementById(id);}
+function showMsg(el,msg,ok){if(!el)return;el.textContent=msg;el.className='alert '+(ok?'alert-ok':'alert-warn');el.hidden=false;}
+function hideMsg(el){if(el)el.hidden=true;}
+function loadImageFile(file){return new Promise(function(res,rej){if(!file){rej(new Error('Please choose an image file.'));return;}if(file.type.indexOf('image/')!==0){rej(new Error('That file is not an image. Please choose a JPG, PNG, WebP or GIF file.'));return;}var r=new FileReader();r.onload=function(){var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error('Could not read that image file.'));};img.src=r.result;};r.onerror=function(){rej(new Error('Could not read that file.'));};r.readAsDataURL(file);});}
+function downloadCanvas(canvas,name){canvas.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);},'image/png');}
+function downloadBlob(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},800);}
+function drawCover(ctx,img,x,y,w,h){var s=Math.max(w/img.naturalWidth,h/img.naturalHeight);var dw=img.naturalWidth*s,dh=img.naturalHeight*s;ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+function wrapText(ctx,text,maxW){var words=String(text).split(/\s+/).filter(function(w){return w.length;});var lines=[],line='';for(var i=0;i<words.length;i++){var t=line?line+' '+words[i]:words[i];if(ctx.measureText(t).width>maxW&&line){lines.push(line);line=words[i];}else{line=t;}}if(line)lines.push(line);return lines.length?lines:[''];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var cv=$('sp-canvas'),ctx=cv.getContext('2d'),img=null,tiles=[];
+function render(){
+  if(!img){ctx.fillStyle='#e2e8f0';ctx.fillRect(0,0,cv.width,cv.height);ctx.fillStyle='#475569';ctx.font='24px Arial';ctx.textAlign='center';ctx.fillText('Upload an image to start',cv.width/2,cv.height/2);return;}
+  var s=Math.min(1,800/img.naturalWidth,600/img.naturalHeight);
+  cv.width=Math.max(1,Math.round(img.naturalWidth*s));cv.height=Math.max(1,Math.round(img.naturalHeight*s));
+  ctx.drawImage(img,0,0,cv.width,cv.height);
+  var rows=Math.max(1,Math.min(10,parseInt($('sp-rows').value,10)||2));
+  var cols=Math.max(1,Math.min(10,parseInt($('sp-cols').value,10)||2));
+  ctx.strokeStyle='#ef4444';ctx.lineWidth=2;ctx.setLineDash([8,6]);
+  for(var r=1;r<rows;r++){ctx.beginPath();ctx.moveTo(0,r*cv.height/rows);ctx.lineTo(cv.width,r*cv.height/rows);ctx.stroke();}
+  for(var c=1;c<cols;c++){ctx.beginPath();ctx.moveTo(c*cv.width/cols,0);ctx.lineTo(c*cv.width/cols,cv.height);ctx.stroke();}
+  ctx.setLineDash([]);
+}
+function split(){
+  if(!img){showMsg($('sp-msg'),'Please upload an image first.',false);return;}
+  var rows=Math.max(1,Math.min(10,parseInt($('sp-rows').value,10)||2));
+  var cols=Math.max(1,Math.min(10,parseInt($('sp-cols').value,10)||2));
+  if(rows*cols>100){showMsg($('sp-msg'),'That would make more than 100 tiles. Please use fewer rows or columns.',false);return;}
+  tiles=[];
+  var tw=Math.floor(img.naturalWidth/cols),th=Math.floor(img.naturalHeight/rows);
+  var list=$('sp-tiles');list.innerHTML='';
+  for(var r=0;r<rows;r++){for(var c=0;c<cols;c++){
+    var x=c*tw,y=r*th,w=(c===cols-1)?img.naturalWidth-x:tw,h=(r===rows-1)?img.naturalHeight-y:th;
+    var tc=document.createElement('canvas');tc.width=w;tc.height=h;
+    tc.getContext('2d').drawImage(img,x,y,w,h,0,0,w,h);
+    var name='tile-r'+(r+1)+'-c'+(c+1)+'.png';
+    tiles.push({canvas:tc,name:name});
+    (function(t,n,ww,hh){
+      var row=document.createElement('div');
+      var span=document.createElement('span');span.textContent=n+' — '+ww+'×'+hh+' px';
+      var btn=document.createElement('button');btn.type='button';btn.className='btn btn-small btn-secondary';btn.textContent='Download';
+      btn.addEventListener('click',function(){downloadCanvas(t,n);});
+      row.appendChild(span);row.appendChild(btn);list.appendChild(row);
+    })(tc,name,w,h);
+  }}
+  $('sp-all').disabled=false;
+  render();
+  showMsg($('sp-msg'),'Split into '+tiles.length+' tiles ('+rows+' rows × '+cols+' columns).',true);
+}
+$('sp-file').addEventListener('change',function(){hideMsg($('sp-msg'));$('sp-tiles').innerHTML='';tiles=[];$('sp-all').disabled=true;loadImageFile(this.files[0]).then(function(im){img=im;render();}).catch(function(e){showMsg($('sp-msg'),e.message,false);});});
+['sp-rows','sp-cols'].forEach(function(id){$(id).addEventListener('input',render);});
+$('sp-split').addEventListener('click',split);
+$('sp-all').addEventListener('click',function(){
+  if(!tiles.length)return;
+  tiles.forEach(function(t,i){setTimeout(function(){downloadCanvas(t.canvas,t.name);},i*400);});
+  showMsg($('sp-msg'),'Downloading '+tiles.length+' tiles one by one. If your browser asks, allow multiple downloads from this page.',true);
+});
+render();
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>

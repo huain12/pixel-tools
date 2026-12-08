@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Trim Image – Remove Borders Online Free</title>
+<meta name="description" content="Trim empty borders from your images automatically for free. Upload a photo and download the tightly cropped result in seconds.">
+<meta name="keywords" content="trim image borders, auto crop whitespace, remove image borders">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/auto-trim-image.html">
+<meta property="og:title" content="Auto Trim Image – Remove Borders Online Free">
+<meta property="og:description" content="Trim empty borders from your images automatically for free. Upload a photo and download the tightly cropped result in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/auto-trim-image.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Auto Trim Image – Remove Borders Online Free">
+<meta name="twitter:description" content="Trim empty borders from your images automatically for free. Upload a photo and download the tightly cropped result in seconds.">
+<meta name="pth-tool" content="Auto Trim Image" data-href="/pixel-tools/tools/auto-trim-image.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.px-canvas{max-width:100%;height:auto;display:block;border:1px solid #555;border-radius:8px}
+.checkerboard{background-image:conic-gradient(#9aa0a6 25%,#fff 0 50%,#9aa0a6 0 75%,#fff 0);background-size:20px 20px}
+.canvas-wrap{overflow:auto;max-height:75vh;border-radius:8px}
+.canvas-wrap canvas{display:block}
+.slider-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
+.slider-row output{min-width:3.5em;font-weight:700}
+.preset-grid{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.preset-grid button{border:2px solid #555;border-radius:8px;padding:4px;cursor:pointer;background:#222;color:#fff}
+.preset-grid button.active{border-color:#a855f7}
+.preset-grid canvas{width:90px;height:90px;object-fit:cover;border-radius:6px;display:block}
+.preset-grid span{font-size:12px}
+.file-list{list-style:none;padding:0;margin:8px 0}
+.file-list li{padding:5px 0;border-bottom:1px solid #444;display:flex;justify-content:space-between;gap:8px;align-items:center}
+pre.codeblock{white-space:pre-wrap;word-break:break-all;background:#111;color:#d6ffd6;padding:12px;border-radius:8px;font-size:13px;overflow:auto;max-height:320px}
+.meta-table{width:100%;border-collapse:collapse;margin:10px 0}
+.meta-table td,.meta-table th{border:1px solid #444;padding:6px 8px;text-align:left;font-size:14px;word-break:break-word}
+.meta-table th{background:#222}
+.hint{font-size:13px;opacity:.85}
+canvas{cursor:crosshair}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Auto Trim Image","url":"https://huain12.github.io/pixel-tools/tools/auto-trim-image.html","applicationCategory":"Image Optimization","operatingSystem":"Any","description":"Trim empty borders from your images automatically for free. Upload a photo and download the tightly cropped result in seconds.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Optimization","item":"https://huain12.github.io/pixel-tools/categories/image-optimization.html"},{"@type":"ListItem","position":3,"name":"Auto Trim Image","item":"https://huain12.github.io/pixel-tools/tools/auto-trim-image.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-optimization.html">Image Optimization</a> &raquo; Auto Trim Image</nav>
+<h1>Auto Trim Image</h1>
+<p class="page-intro">Automatically trim empty whitespace or transparent borders from your images. The tool scans every edge, finds the real content, and crops to it.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+
+<div class="field"><label for="file">Upload an image (JPG, PNG or WebP)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></div>
+<div class="slider-row"><label for="tol">Tolerance</label>
+<input type="range" id="tol" min="0" max="100" value="12"><output id="tol-out">12</output>
+<span class="hint">How different a pixel may be from the border colour and still count as empty.</span></div>
+<div class="row"><button class="btn btn-primary" id="trim-btn" type="button" disabled>Trim borders</button>
+<button class="btn" id="reset-btn" type="button" disabled>Reset</button>
+<button class="btn btn-primary" id="dl-btn" type="button" disabled>Download trimmed image</button></div>
+<div class="alert alert-warn hidden" id="alert" role="alert"></div>
+<div class="output hidden" id="out"><div class="stat-grid" id="stats"></div></div>
+<div class="canvas-wrap checkerboard"><canvas id="cv"></canvas></div>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload an image with empty whitespace or transparent borders.</li><li>Set the tolerance — raise it if the border has slight shading or compression noise.</li><li>Click Trim borders. The tool scans in from every edge until it finds real content.</li><li>Download the tightly cropped image as a PNG.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>How does the tool know what is border?</h3><p>It takes the top-left corner pixel as the border colour, then scans in from each edge until it finds pixels that differ by more than the tolerance. Fully transparent pixels always count as empty.</p></div><div class="faq-item"><h3>Why is there still a thin border left?</h3><p>The border may have shading or JPEG noise. Raise the tolerance a little and trim again.</p></div><div class="faq-item"><h3>Does trimming lose quality?</h3><p>No — cropping only removes pixels. The remaining image is saved as a lossless PNG.</p></div><div class="faq-item"><h3>What if my image has no border at all?</h3><p>Then nothing is removed, and the tool tells you the image is already tightly cropped.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a class="tool-card" href="image-metadata-remover.html"><span class="tool-icon">🔒</span><span class="cat">Image Optimization</span><strong>Image Metadata Remover</strong><span>Strip EXIF and GPS data from your images before sharing.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="image-sprite-generator.html"><span class="tool-icon">🧩</span><span class="cat">Image Optimization</span><strong>Image Sprite Generator</strong><span>Combine images into one sprite sheet with CSS code.</span><span class="open-tool">Open Tool &rarr;</span></a><a class="tool-card" href="srcset-generator.html"><span class="tool-icon">📱</span><span class="cat">Image Optimization</span><strong>Srcset Generator</strong><span>Generate responsive srcset code for your images.</span><span class="open-tool">Open Tool &rarr;</span></a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">𝕏</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var fileEl = document.getElementById('file'), cv = document.getElementById('cv'),
+    ctx = cv.getContext('2d'), alertEl = document.getElementById('alert'),
+    outEl = document.getElementById('out'), statsEl = document.getElementById('stats'),
+    tolEl = document.getElementById('tol'), tolOut = document.getElementById('tol-out'),
+    trimBtn = document.getElementById('trim-btn'), resetBtn = document.getElementById('reset-btn'),
+    dlBtn = document.getElementById('dl-btn');
+  var orig = null, fileName = 'image', trimmed = null, origW = 0, origH = 0, fullImg = null;
+  function showErr(m) { alertEl.textContent = m; alertEl.classList.remove('hidden'); }
+  function hideErr() { alertEl.classList.add('hidden'); }
+  tolEl.addEventListener('input', function () { tolOut.textContent = tolEl.value; });
+  function loadFile(f) {
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { showErr('Please choose a JPG, PNG or WebP image.'); return; }
+    hideErr(); fileName = f.name.replace(/\.[^.]+$/, '');
+    var url = URL.createObjectURL(f), img = new Image();
+    img.onload = function () {
+      fullImg = img; origW = img.width; origH = img.height;
+      cv.width = img.width; cv.height = img.height;
+      ctx.drawImage(img, 0, 0);
+      orig = ctx.getImageData(0, 0, cv.width, cv.height);
+      trimmed = null;
+      trimBtn.disabled = false; resetBtn.disabled = false; dlBtn.disabled = true;
+      outEl.classList.add('hidden');
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { showErr('That file could not be read as an image.'); URL.revokeObjectURL(url); };
+    img.src = url;
+  }
+  fileEl.addEventListener('change', function () { loadFile(fileEl.files[0]); });
+  function isEmpty(d, i, bg, tol) {
+    if (d[i + 3] < 10) return true;
+    var dr = d[i] - bg[0], dg = d[i + 1] - bg[1], db = d[i + 2] - bg[2];
+    return Math.sqrt(dr * dr + dg * dg + db * db) <= tol;
+  }
+  trimBtn.addEventListener('click', function () {
+    if (!orig) return;
+    var w = orig.width, h = orig.height, d = orig.data, tol = +tolEl.value;
+    var bg = [d[0], d[1], d[2]];
+    var left = 0, right = w - 1, top = 0, bottom = h - 1, x, y, idx, found;
+    found = false;
+    for (x = 0; x < w && !found; x++) { for (y = 0; y < h; y++) { idx = (y * w + x) * 4; if (!isEmpty(d, idx, bg, tol)) { left = x; found = true; break; } } }
+    found = false;
+    for (x = w - 1; x >= 0 && !found; x--) { for (y = 0; y < h; y++) { idx = (y * w + x) * 4; if (!isEmpty(d, idx, bg, tol)) { right = x; found = true; break; } } }
+    found = false;
+    for (y = 0; y < h && !found; y++) { for (x = 0; x < w; x++) { idx = (y * w + x) * 4; if (!isEmpty(d, idx, bg, tol)) { top = y; found = true; break; } } }
+    found = false;
+    for (y = h - 1; y >= 0 && !found; y--) { for (x = 0; x < w; x++) { idx = (y * w + x) * 4; if (!isEmpty(d, idx, bg, tol)) { bottom = y; found = true; break; } } }
+    var tw = right - left + 1, th = bottom - top + 1;
+    if (tw <= 0 || th <= 0) { showErr('The whole image looks empty at this tolerance — try a lower tolerance.'); return; }
+    var c = document.createElement('canvas');
+    c.width = tw; c.height = th;
+    var ccx = c.getContext('2d');
+    ccx.putImageData(orig, -left, -top);
+    trimmed = c;
+    cv.width = tw; cv.height = th;
+    ctx.drawImage(c, 0, 0);
+    statsEl.innerHTML =
+      '<div class="stat"><strong>Original</strong><span>' + origW + ' x ' + origH + '</span></div>' +
+      '<div class="stat"><strong>Trimmed</strong><span>' + tw + ' x ' + th + '</span></div>' +
+      '<div class="stat"><strong>Border removed</strong><span>left ' + left + ' px, top ' + top + ' px, right ' + (origW - 1 - right) + ' px, bottom ' + (origH - 1 - bottom) + ' px</span></div>';
+    outEl.classList.remove('hidden');
+    dlBtn.disabled = false;
+  });
+  resetBtn.addEventListener('click', function () {
+    if (!orig) return;
+    cv.width = orig.width; cv.height = orig.height;
+    ctx.putImageData(orig, 0, 0);
+    trimmed = null; dlBtn.disabled = true; outEl.classList.add('hidden');
+  });
+  dlBtn.addEventListener('click', function () {
+    if (!trimmed) return;
+    trimmed.toBlob(function (b) {
+      if (!b) { showErr('Could not create the trimmed image.'); return; }
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(b); a.download = fileName + '-trimmed.png'; a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    }, 'image/png');
+  });
+
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>

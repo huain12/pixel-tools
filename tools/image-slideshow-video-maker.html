@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Slideshow Video Maker – Images to Video</title>
+<meta name="description" content="Turn your photos into a slideshow video for free. Add images, set the timing, and download a WebM video to share.">
+<meta name="keywords" content="photo slideshow video maker, images to video, slideshow maker online">
+<link rel="canonical" href="https://huain12.github.io/pixel-tools/tools/image-slideshow-video-maker.html">
+<meta property="og:title" content="Photo Slideshow Video Maker – Images to Video">
+<meta property="og:description" content="Turn your photos into a slideshow video for free. Add images, set the timing, and download a WebM video to share.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/pixel-tools/tools/image-slideshow-video-maker.html">
+<meta property="og:site_name" content="Pixel Tools Hub">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Photo Slideshow Video Maker – Images to Video">
+<meta name="twitter:description" content="Turn your photos into a slideshow video for free. Add images, set the timing, and download a WebM video to share.">
+<meta name="pth-tool" content="Image Slideshow Video Maker" data-href="/pixel-tools/tools/image-slideshow-video-maker.html">
+<script>try{var t=localStorage.getItem('pth-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Image Slideshow Video Maker","url":"https://huain12.github.io/pixel-tools/tools/image-slideshow-video-maker.html","applicationCategory":"Image Format Tools","operatingSystem":"Any","description":"Turn your photos into a slideshow video for free. Add images, set the timing, and download a WebM video to share.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/pixel-tools/"},{"@type":"ListItem","position":2,"name":"Image Format Tools","item":"https://huain12.github.io/pixel-tools/categories/image-format-tools.html"},{"@type":"ListItem","position":3,"name":"Image Slideshow Video Maker","item":"https://huain12.github.io/pixel-tools/tools/image-slideshow-video-maker.html"}]}
+</script>
+<!-- Ad placement (reserved — no ad script installed) -->
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html"><span class="logo-mark">P</span> Pixel Tools <span>Hub</span><small>Create. Edit. Optimize.</small></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#categories">Categories</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy-policy.html">Privacy</a><a href="../terms.html">Terms</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../categories/image-format-tools.html">Image Format Tools</a> &raquo; Image Slideshow Video Maker</nav>
+<h1>Image Slideshow Video Maker</h1>
+<p class="page-intro">Turn your photos into a real slideshow video. Add images, set how long each slide shows, and download a WebM video.</p>
+<!-- Ad placement (reserved — no ad script installed) -->
+<div class="tool-box">
+<div class="field"><label for="files">Upload images (2 or more)</label>
+<input type="file" id="files" accept="image/*" multiple></div>
+<div id="err"></div>
+<div id="frames"></div>
+<div class="row">
+<div class="field"><label for="dur">Seconds per slide</label>
+<input type="number" id="dur" min="1" max="10" step="0.5" value="3"></div>
+<div class="field"><label for="size">Video size</label>
+<select id="size"><option value="720">720p (1280×720)</option><option value="480" selected>480p (854×480)</option><option value="360">360p (640×360)</option></select></div></div>
+<div class="row"><button class="btn btn-primary" id="make" type="button">Create video</button>
+<button class="btn" id="dl" type="button" disabled>Download video (.webm)</button>
+<button class="btn" id="clear" type="button">Clear all</button></div>
+<p class="hint" id="status"></p>
+<div id="preview" style="display:none;margin-top:12px"><p class="hint">Your slideshow video</p>
+<video id="vid" controls style="max-width:100%;border-radius:8px"></video></div>
+<canvas id="cv" style="display:none"></canvas>
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Upload two or more images in the order you want them shown.</li><li>Set how many seconds each slide stays on screen and pick a video size.</li><li>Click “Create video” — the slideshow is recorded in your browser.</li><li>Preview it and download the WebM video file.</li></ol>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>What format is the video?</h3><p>WebM (VP8/VP9 video). It plays in Chrome, Firefox, Edge and most modern players and can be shared directly.</p></div>
+<div class="faq-item"><h3>Is there any sound?</h3><p>No. This tool makes a silent slideshow video from your images.</p></div>
+<div class="faq-item"><h3>Why is my browser's MediaRecorder needed?</h3><p>The slideshow is drawn on a canvas and recorded live with MediaRecorder, so the video is created entirely on your device.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="animated-gif-maker.html">Animated GIF Maker</a><a href="apng-maker.html">APNG Maker</a><a href="gif-frame-extractor.html">GIF Frame Extractor</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Pixel Tools Hub</h4>
+<p>60+ free image &amp; design tools. Edit, enhance and transform your images right in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Categories</h4><ul>
+<li><a href="../categories/background-editing.html">Background Editing</a></li>
+<li><a href="../categories/image-optimization.html">Image Optimization</a></li>
+<li><a href="../categories/photo-effects.html">Photo Effects</a></li>
+<li><a href="../categories/image-color-tools.html">Image Color Tools</a></li>
+<li><a href="../categories/image-format-tools.html">Image Format Tools</a></li>
+</ul></div>
+<div><h4>More Categories</h4><ul>
+<li><a href="../categories/svg-tools.html">SVG Tools</a></li>
+<li><a href="../categories/typography-design.html">Typography &amp; Design</a></li>
+<li><a href="../categories/social-image-design.html">Social Image Design</a></li>
+<li><a href="../categories/image-analysis.html">Image Analysis</a></li>
+<li><a href="../categories/advanced-image-utilities.html">Advanced Image Utilities</a></li>
+</ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="follow-us"><span>Follow Us:</span>
+<a class="follow-yt" href="#" aria-label="YouTube">&#9654;</a>
+<a class="follow-fb" href="#" aria-label="Facebook">f</a>
+<a class="follow-x" href="#" aria-label="X">&#120143;</a>
+<a class="follow-ig" href="#" aria-label="Instagram">&#128247;</a></div>
+<div class="footer-bottom"><span>&copy; <span id="year">2026</span> Pixel Tools Hub. All rights reserved.</span><span>Made with &#10084; for Smart Users</span></div></footer>
+<script src="../js/main.js"></script>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var frames = [], vidBlob = null, vidUrl = null;
+  function err(m) { $("err").innerHTML = m ? '<div class="alert alert-warn">' + m + "</div>" : ""; }
+  function renderList() {
+    var box = $("frames"); box.innerHTML = "";
+    frames.forEach(function (fr, i) {
+      var row = document.createElement("div");
+      row.className = "row"; row.style.alignItems = "center"; row.style.marginBottom = "8px";
+      var im = document.createElement("img");
+      im.src = fr.url; im.alt = "Slide " + (i + 1); im.style.width = "72px"; im.style.height = "72px"; im.style.objectFit = "cover"; im.style.borderRadius = "6px";
+      var lab = document.createElement("span"); lab.textContent = "Slide " + (i + 1) + " — " + fr.img.naturalWidth + "×" + fr.img.naturalHeight;
+      var up = document.createElement("button"); up.type = "button"; up.className = "btn btn-small"; up.textContent = "↑";
+      up.disabled = i === 0;
+      up.addEventListener("click", function () { var t = frames[i - 1]; frames[i - 1] = frames[i]; frames[i] = t; renderList(); });
+      var dn = document.createElement("button"); dn.type = "button"; dn.className = "btn btn-small"; dn.textContent = "↓";
+      dn.disabled = i === frames.length - 1;
+      dn.addEventListener("click", function () { var t = frames[i + 1]; frames[i + 1] = frames[i]; frames[i] = t; renderList(); });
+      var rm = document.createElement("button"); rm.type = "button"; rm.className = "btn btn-small"; rm.textContent = "Remove";
+      rm.addEventListener("click", function () { URL.revokeObjectURL(fr.url); frames.splice(i, 1); renderList(); });
+      row.appendChild(im); row.appendChild(lab); row.appendChild(up); row.appendChild(dn); row.appendChild(rm);
+      box.appendChild(row);
+    });
+    $("status").textContent = frames.length ? frames.length + " slide(s) ready." : "";
+  }
+  $("files").addEventListener("change", function () {
+    var list = this.files; if (!list || !list.length) return;
+    err("");
+    for (var k = 0; k < list.length; k++) {
+      (function (f) {
+        if (!f.type || f.type.indexOf("image/") !== 0) { err("Only image files can be used as slides."); return; }
+        var url = URL.createObjectURL(f);
+        var im = new Image();
+        im.onload = function () { frames.push({ img: im, url: url }); renderList(); };
+        im.onerror = function () { err("One file could not be read as an image."); URL.revokeObjectURL(url); };
+        im.src = url;
+      })(list[k]);
+    }
+    this.value = "";
+  });
+  $("clear").addEventListener("click", function () {
+    frames.forEach(function (fr) { URL.revokeObjectURL(fr.url); });
+    frames = []; renderList();
+    if (vidUrl) { URL.revokeObjectURL(vidUrl); vidUrl = null; }
+    vidBlob = null; $("dl").disabled = true; $("preview").style.display = "none";
+  });
+  function drawSlide(cctx, w, h, im) {
+    cctx.fillStyle = "#000000"; cctx.fillRect(0, 0, w, h);
+    var s = Math.min(w / im.naturalWidth, h / im.naturalHeight);
+    var dw = Math.round(im.naturalWidth * s), dh = Math.round(im.naturalHeight * s);
+    cctx.drawImage(im, Math.round((w - dw) / 2), Math.round((h - dh) / 2), dw, dh);
+  }
+  $("make").addEventListener("click", function () {
+    if (frames.length < 2) { err("Add at least 2 images to make a slideshow."); return; }
+    var cv = $("cv");
+    if (typeof cv.captureStream !== "function" || typeof MediaRecorder === "undefined") {
+      err("Your browser does not support canvas video recording (MediaRecorder). Try a recent Chrome, Edge or Firefox."); return;
+    }
+    err("");
+    var h = parseInt($("size").value, 10);
+    var w = h === 720 ? 1280 : h === 480 ? 854 : 640;
+    cv.width = w; cv.height = h;
+    var cctx = cv.getContext("2d");
+    var perSlide = Math.max(1, Math.min(10, parseFloat($("dur").value) || 3));
+    var totalMs = frames.length * perSlide * 1000;
+    var mime = "video/webm";
+    if (MediaRecorder.isTypeSupported("video/webm;codecs=vp9")) mime = "video/webm;codecs=vp9";
+    else if (MediaRecorder.isTypeSupported("video/webm;codecs=vp8")) mime = "video/webm;codecs=vp8";
+    var stream = cv.captureStream(30);
+    var rec;
+    try { rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 5000000 }); }
+    catch (e) { err("Could not start the video recorder: " + e.message); return; }
+    var chunks = [];
+    rec.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
+    rec.onstop = function () {
+      vidBlob = new Blob(chunks, { type: "video/webm" });
+      if (vidUrl) URL.revokeObjectURL(vidUrl);
+      vidUrl = URL.createObjectURL(vidBlob);
+      $("vid").src = vidUrl;
+      $("preview").style.display = "block";
+      $("dl").disabled = false;
+      $("status").textContent = "Done — " + (vidBlob.size / 1024).toFixed(0) + " KB, " + w + "×" + h + ", " + (totalMs / 1000).toFixed(1) + " seconds.";
+      $("make").disabled = false;
+    };
+    $("make").disabled = true;
+    $("status").textContent = "Recording slideshow… (" + (totalMs / 1000).toFixed(1) + " seconds, please keep this tab open)";
+    var idx = 0;
+    drawSlide(cctx, w, h, frames[0].img);
+    rec.start(250);
+    var timer = setInterval(function () {
+      idx++;
+      if (idx >= frames.length) { clearInterval(timer); rec.stop(); return; }
+      drawSlide(cctx, w, h, frames[idx].img);
+    }, perSlide * 1000);
+  });
+  $("dl").addEventListener("click", function () {
+    if (!vidBlob) return;
+    var a = document.createElement("a");
+    a.href = vidUrl; a.download = "slideshow.webm";
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">&uarr;</button>
+</body>
+</html>
